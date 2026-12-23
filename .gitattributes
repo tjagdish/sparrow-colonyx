@@ -1,0 +1,11 @@
+# The original handoff checks are byte-exact on every operating system.
+* -text
+*.m4s binary
+*.mp4 binary
+*.woff2 binary
+*.webp binary
+*.jpg binary
+*.png binary
+*.zip binary
+*.wav binary
+*.bin binary

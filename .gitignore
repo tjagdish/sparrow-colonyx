@@ -1,0 +1,13 @@
+/dist/
+/gift-preview/
+/.sparrow-build-*/
+*.partial
+/Sparrow-4K.mp4
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+node_modules/
+/review/
+/social-kit/reels/export/
