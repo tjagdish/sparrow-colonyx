@@ -1,0 +1,3 @@
+# Give your agent this prompt
+
+> Help me launch my Sparrow website from https://github.com/tjagdish/sparrow-colonyx. Use my source ZIP if I attach one. Keep the repository private. Read README.md and docs/PUBLISH.md, verify the checkout and build the reader site. Show me a working preview on desktop and mobile. Check the trailer, book links, tours and downloads. Keep the social gallery and recipes out of the reader site. Identify my current host, preserve the old site and explain how to roll back. Ask me before publishing, changing DNS, enabling search indexing, paying for anything or posting to social media. Once I approve, deploy only dist/ and verify the live site.

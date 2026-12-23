@@ -1,0 +1,49 @@
+# Sparrow by Dan English
+
+This is the complete reader website for the first ColonyX novel. It includes the trailer, the two 360° scenes, the reading guide and press downloads. The separate gift preview adds two short films, five portrait stills and the four widescreen images in *Beyond Earth*. All of the media travels with the repository.
+
+**For Dan.** Give [this prompt](AGENT-PROMPT.md) to an agent with access to the repository. Ask to see the reader edition on a phone and computer before changing the existing site.
+
+## Preview the website on your computer
+
+Use Python 3.9 or later. No package installation, account, build service or media host is required after checkout. Run these commands from the repository root.
+
+```sh
+python3 verify.py
+python3 build.py
+python3 preview.py
+```
+
+Open [the local website](http://127.0.0.1:8000/). Press Space or tap **Play trailer** to start. Press Space to pause, F for full screen or M to mute. Choose Auto to let the player adapt, or choose 4K on a fast connection. Stop the local server with Control+C.
+
+## Browse the social examples
+
+Run the following commands, then visit [the social gallery](http://127.0.0.1:8001/social.html).
+
+```sh
+python3 build.py --gift
+python3 preview.py --gift --port 8001
+```
+
+[Browse the posts, captions and photos on GitHub](social-kit/POSTS.md). The gallery files stay in [gift/](gift/). The [social kit](social-kit/README.md) includes research, editable recipes and their sources. This mode writes only to `gift-preview/`. None of the scripts post to social media.
+
+## Keep a copy of the movie
+
+```sh
+python3 restore.py
+```
+
+This reconstructs `Sparrow-4K.mp4` in the repository root. It reorders the original packets without re-encoding them and verifies the exact file against the original SHA-256. Allow about 500 MB for the MP4.
+
+## Put the reader site online
+
+Publish **only the contents of `dist/`**. Keep the repository private. The default build discourages search indexing while the site is under review. The [launch guide](docs/PUBLISH.md) covers staging, search settings, domain changes and rollback. The [source notes](docs/ORIGINS.md) identify the files to edit and their origins.
+
+| Folder | What it holds |
+| --- | --- |
+| [site/](site/) | Editable pages, fonts, player, press kit, panoramas and all three video streams |
+| [gift/](gift/) | Preview-only files and menu changes |
+| [social-kit/](social-kit/) | Research and production materials for future posts |
+| [master/](master/) | Original MP4 container, packet order and file inventories |
+| `dist/` | Generated reader site, ready for an approved host |
+| `gift-preview/` | Generated local preview including the gallery |

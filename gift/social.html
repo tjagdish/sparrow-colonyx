@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#090c10">
+<title>Social media | Sparrow by Dan English</title>
+<meta name="description" content="Two short films and nine stills from the world of Sparrow by Dan English.">
+<link rel="icon" href="media/icon.webp" type="image/webp">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="social.css">
+<script src="social.js" defer></script>
+</head>
+<body class="inner social">
+<a href="#main" class="skip">Skip to gallery</a>
+<svg width="0" height="0" id="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="s-play" viewBox="0 0 24 24"><path class="solid" d="M6 3Q6 1 8 2L22 11Q23.7 12 22 13L8 22Q6 23 6 21Z"/></symbol>
+ <symbol id="s-pics" viewBox="0 0 24 24"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12q0 2 2 2h12"/></symbol>
+ <symbol id="s-save" viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M3 16v3q0 2 2 2h14q2 0 2-2v-3"/></symbol>
+ <symbol id="s-x" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+ <symbol id="s-arrow" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></symbol>
+ <symbol id="s-expand" viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></symbol>
+</defs></svg>
+<header id="mast">
+ <a href="index.html" class="brand" aria-label="ColonyX home">Colony<span>X</span></a>
+ <a class="btn small light" href="index.html">Back to Sparrow</a>
+</header>
+<main id="main">
+ <div class="collection">
+  <div class="lead">
+   <h1>Social media</h1>
+   <p>Preview a reel or browse the photos, then download the files and copy a caption.</p>
+  </div>
+  <div class="library">
+   <a href="silence.mp4" class="piece" data-item="silence" aria-haspopup="dialog" aria-label="Play The silence, 12 seconds">
+    <div class="art"><img src="silence.jpg" width="1080" height="1920" alt="A bright blue reactor glows at the bottom of a pool. The words read “Three years underground.”"><span class="bubble"><svg aria-hidden="true"><use href="#s-play"/></svg></span></div>
+    <h2>The silence</h2><p>Reel · 12 seconds</p>
+   </a>
+   <a href="one-way.mp4" class="piece" data-item="one-way" aria-haspopup="dialog" aria-label="Play One way, 15 seconds">
+    <div class="art"><img src="one-way.jpg" width="1080" height="1920" alt="A rocket climbs through the clouds as sunlight breaks over its shoulder. The words read “Would you go?”"><span class="bubble"><svg aria-hidden="true"><use href="#s-play"/></svg></span></div>
+    <h2>One way</h2><p>Reel · 15 seconds</p>
+   </a>
+   <a href="Sparrow-Carousel.zip" class="piece album" data-item="photos" aria-haspopup="dialog" aria-label="Browse A last look at Earth, five photographs">
+    <div class="art"><img src="Sparrow-01-Manhattan.jpg" width="1080" height="1350" alt="Smoke rises above flooded streets in Lower Manhattan."><span class="bubble"><svg aria-hidden="true"><use href="#s-pics"/></svg></span></div>
+    <h2>A last look at Earth</h2><p>Carousel · 5 photos</p>
+   </a>
+   <a href="Sparrow-Orbit.zip" class="piece orbit" data-item="orbit" aria-haspopup="dialog" aria-label="Browse Beyond Earth, four widescreen stills">
+    <div class="art"><img src="Sparrow-Orbit-01.jpg" width="3840" height="1600" loading="lazy" alt="City lights through the window of the Eagle."><span class="bubble"><svg aria-hidden="true"><use href="#s-pics"/></svg></span></div>
+    <h2>Beyond Earth</h2><p>Widescreen · 4 stills in 4K</p>
+   </a>
+  </div>
+  <noscript><p>Open a reel in your browser or select a collection to download the photos. Enable JavaScript to preview captions and save individual photos.</p></noscript>
+  <footer><a href="index.html">Watch the trailer</a><span>© 2026 Dan English</span></footer>
+ </div>
+</main>
+<dialog id="preview" aria-labelledby="piece-title">
+ <div class="viewer">
+  <div class="viewer-head">
+   <h2 id="piece-title"></h2>
+   <button id="dismiss" type="button" aria-label="Close preview" autofocus><svg aria-hidden="true"><use href="#s-x"/></svg></button>
+  </div>
+  <div class="stage">
+   <video playsinline controls preload="none" id="reel" hidden></video>
+   <div id="photos" hidden>
+    <button type="button" id="zoom-in" aria-label="Enlarge photo" aria-haspopup="dialog"><img id="slide" width="1080" height="1350" alt=""><span><svg aria-hidden="true"><use href="#s-expand"/></svg></span></button>
+    <div class="strip-controls">
+     <button type="button" data-step="-1" aria-label="Previous photo"><svg aria-hidden="true"><use href="#s-arrow"/></svg></button>
+     <span id="photo-name" aria-live="polite" aria-atomic="true"></span>
+     <button type="button" data-step="1" aria-label="Next photo"><svg aria-hidden="true"><use href="#s-arrow"/></svg></button>
+    </div>
+   </div>
+  </div>
+  <div class="notes">
+   <p class="meta" id="format"></p>
+   <div class="saves">
+    <a class="btn light" download id="download"><svg aria-hidden="true"><use href="#s-save"/></svg><span></span></a>
+    <a class="btn rim" download id="single" hidden>Save this photo</a>
+    <a class="btn rim" download id="poster" hidden>Save cover</a>
+   </div>
+   <p id="hint"></p>
+   <section class="caption">
+    <div class="cap-head"><h3>Caption</h3><button type="button" class="copy-action" aria-live="polite" data-copy="caption">Copy caption</button></div>
+    <p id="caption" tabindex="-1"></p>
+   </section>
+   <section class="caption" id="description" hidden>
+    <div class="cap-head"><h3>Alt text</h3><button type="button" class="copy-action" aria-live="polite" data-copy="alt-text">Copy alt text</button></div>
+    <p id="alt-text" tabindex="-1"></p>
+   </section>
+   <p id="feedback" role="status"></p>
+  </div>
+ </div>
+</dialog>
+<dialog id="enlarged" aria-label="Full photo">
+ <img id="full-size" alt="">
+ <button id="close-photo" aria-label="Return to photos" type="button" autofocus><svg aria-hidden="true"><use href="#s-x"/></svg></button>
+ <div class="strip-controls">
+  <button type="button" data-step="-1" aria-label="Previous photo"><svg aria-hidden="true"><use href="#s-arrow"/></svg></button>
+  <span id="position" aria-live="polite" aria-atomic="true"></span>
+  <button type="button" data-step="1" aria-label="Next photo"><svg aria-hidden="true"><use href="#s-arrow"/></svg></button>
+ </div>
+</dialog>
+</body>
+</html>
