@@ -1,0 +1,51 @@
+{
+  "photos": [
+    [
+      "Sparrow-01-Manhattan.jpg",
+      "Manhattan",
+      "In a fictional New York in 2126, smoke drifts over a flooded Lower Manhattan. Water surrounds the bases of the towers."
+    ],
+    [
+      "Sparrow-02-New-Mexico.jpg",
+      "New Mexico",
+      "Three growing domes cast long shadows across the New Mexico desert at sunset."
+    ],
+    [
+      "Sparrow-03-Convoy.jpg",
+      "The convoy",
+      "A line of yellow school buses races toward a towering wall of dust on a desert road."
+    ],
+    [
+      "Sparrow-04-Liftoff.jpg",
+      "Liftoff",
+      "A transport rocket marked C-14 rises beside its launch tower, trailing a column of fire through the steam."
+    ],
+    [
+      "Sparrow-05-Night-Sky.jpg",
+      "Night sky",
+      "A lantern lights a rock under the Milky Way. Above it are a silver bird and the words “Sparrow, A ColonyX Series, Dan English.”"
+    ]
+  ],
+  "orbit": [
+    [
+      "Sparrow-Orbit-01.jpg",
+      "The window",
+      "A pair of crutches rests against the wall beside a round window. Lights along the Gulf Coast shine through clouds on the dark side of Earth."
+    ],
+    [
+      "Sparrow-Orbit-02.jpg",
+      "The Eagle",
+      "As dawn reaches Earth’s curved horizon, the Eagle fires its seven engines. Four radiators spread out behind the rotating rings."
+    ],
+    [
+      "Sparrow-Orbit-03.jpg",
+      "The loop",
+      "A thin circle of amber and blue light opens onto a dense band of stars in a dark sky."
+    ],
+    [
+      "Sparrow-Orbit-04.jpg",
+      "Departure",
+      "Seen from behind, the Eagle accelerates toward the open loop. Blue exhaust lights up its hull."
+    ]
+  ]
+}

@@ -158,7 +158,7 @@ dialog[open]{animation:appear .22s ease-out}
 #retail{width:min(510px,92vw);border-radius:12px;padding:clamp(36px,4vw,56px) clamp(23px,3.2vw,47px);max-height:92dvh}
 #retail h2{font-size:clamp(2.45rem,4vw,3.4rem);margin-bottom:1.9rem}
 
-.retailer{border-block-start:1px solid var(--rule);padding:1.5rem 0;font-size:1.84rem;letter-spacing:-.03em}
+.retailer{border-block-start:1px solid var(--rule);padding:clamp(.82rem,2.2svh,1.35rem) 0;font-size:1.84rem;letter-spacing:-.03em}
 .retailer:hover{color:#8c5d3c}
 .retailer small,#isbn{font:400 .965rem/1.5 DM,Arial,sans-serif;letter-spacing:0;color:#54565a}
 .retailer small{display:block;margin-top:.4rem}

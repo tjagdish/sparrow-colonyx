@@ -1,76 +1,568 @@
-# Four posts for Sparrow
+# A month of posts for Sparrow
 
-The captions below match the gift gallery. Review the film, crop and wording before posting.
+Read the [sales plan](plan/market.md). Check the store link on a phone. Review the wording and the full media before posting. The handoff includes a pair of optional Stories.
 
-| The silence | One way | A last look at Earth | Beyond Earth |
-| --- | --- | --- | --- |
-| <a href="../gift/silence.mp4"><img src="../gift/silence.jpg" width="170" alt="The silence"></a> | <a href="../gift/one-way.mp4"><img src="../gift/one-way.jpg" width="170" alt="One way"></a> | <a href="../gift/Sparrow-Carousel.zip"><img src="../gift/Sparrow-01-Manhattan.jpg" width="170" alt="A last look at Earth"></a> | <a href="../gift/Sparrow-Orbit.zip"><img src="../gift/Sparrow-Orbit-01.jpg" width="170" alt="Beyond Earth"></a> |
+Use the private preview to copy individual captions, open the calendar and compare results. This folder stays separate from the reader site.
+
+## Week 1 · Start with one family.
+
+Save the first film’s results. After the poll, note the reasons readers give for waiting or boarding.
+
+- Tuesday · [Four names](#four-names)
+- Thursday · [Under the desert](#underground)
+- Sunday · [Get the book](#read)
+- Optional Stories · [The vote](#poll) on Wednesday, then [The sample link](#sample) on Thursday
+
+## Week 2 · Test the threat from within.
+
+Compare the two opening films on the same channel. Reply to a real engineering question.
+
+- Tuesday · [Inside job](#inside-job)
+- Thursday · [The engineer](#engineer)
+- Sunday · [The clover](#clover)
+
+## Week 3 · Give readers a reason to try it.
+
+Which prompts lead to store visits? Offer a book club host the pocket game and reading guide.
+
+- Tuesday · [The silence](#silence)
+- Thursday · [The starred review](#review)
+- Sunday · [One small thing](#keepsake)
+
+## Week 4 · Help one reader bring another.
+
+Follow up with an interested host. Look for store orders after the reporting window closes.
+
+- Tuesday · [One way](#one-way)
+- Thursday · [A last look at Earth](#photos)
+- Sunday · [Beyond Earth](#orbit)
+
+<a id="four-names"></a>
+
+## Four names
+
+Start here. Test the family story first. Use the same store and placement for Inside job.
+
+<a href="../gift/four-names.mp4"><img src="../gift/four-names.jpg" width="230" alt="Four names are scratched on a stone. A train passes, rockets wait and a window looks down on Earth. Will David leave without Janet?"></a>
+
+[Reel · 16 seconds](../gift/four-names.mp4) · [Reel cover](../gift/four-names.jpg)
+
+**Facebook**
+
+```text
+Eric scratches four names into a rock in the New Mexico desert. His father is right there. So is his sister. His mother is hundreds of miles away.
+
+If Janet misses the flight off Earth, should David take their children without her?
+
+Sparrow by Dan English · ColonyX
+
+Read a sample. https://www.amazon.com/dp/B0HTK7MTTF
+```
+
+**Instagram**
+
+```text
+There are four names on the rock. Only three members of the family are standing beside it.
+
+How long would you wait for the fourth?
+
+Sparrow by Dan English · ColonyX
+Read the opening pages through the link in my profile.
+
+#SciFiBooks #Bookstagram
+```
+
+**TikTok**
+
+```text
+He included his mother’s name. She might never see it. Would you take the kids without her? Find the free sample on Kindle.
+
+Sparrow by Dan English · ColonyX
+#BookTok #SciFiBooks
+```
+
+<a id="inside-job"></a>
+
+## Inside job
+
+Compare with Four names on the same weekday. This time the danger comes from inside the mission.
+
+<a href="../gift/inside-job.mp4"><img src="../gift/inside-job.jpg" width="230" alt="Yellow buses race toward a dust storm. An explosion follows. The next shipment is water. Who knew the route?"></a>
+
+[Reel · 16 seconds](../gift/inside-job.mp4) · [Reel cover](../gift/inside-job.jpg)
+
+**Facebook**
+
+```text
+The ambush was too well timed. Someone knew exactly where to wait for the convoy.
+
+In two days, another one has to leave Las Cruces. This time it’s carrying the water. Would you send it?
+
+Sparrow by Dan English · ColonyX
+
+Read a sample. https://www.amazon.com/dp/B0HTK7MTTF
+```
+
+**Instagram**
+
+```text
+Someone knew the route. Someone knew the hour. The next shipment is water.
+
+What do you change first?
+
+Sparrow by Dan English · ColonyX
+Read the opening pages through the link in my profile.
+
+#SciFiBooks #Bookstagram
+```
+
+**TikTok**
+
+```text
+A city of 2,000 people needs water. Someone just gave away the last convoy’s route. Would you risk another one? Try the Kindle sample.
+
+Sparrow by Dan English · ColonyX
+#BookTok #SciFiBooks
+```
+
+<a id="silence"></a>
 
 ## The silence
 
-12 seconds · MP4 · 1080 × 1920 · [Open film](../gift/silence.mp4) · [Cover](../gift/silence.jpg)
+Follow the tour with the sound of a system failing. The text works even with the sound off.
+
+<a href="../gift/silence.mp4"><img src="../gift/silence.jpg" width="230" alt="A blue reactor and underground corridor give way to a sudden loss of power in the settlement."></a>
+
+[Reel · 12 seconds](../gift/silence.mp4) · [Reel cover](../gift/silence.jpg)
+
+**Facebook**
 
 ```text
-Three years underground and you’ve learned to sleep through the hum of the air vents. Then one morning the hum stops. How long would it take you to notice?
+Try it tonight. Listen for the machine in your house that runs so often you forget it’s there. A refrigerator. A fan. The furnace.
 
-Sparrow by Dan English · Book one of ColonyX
+Now imagine that sound is the only way you know a city of two thousand people can still breathe.
 
-#BookTok #SciFiBooks #DystopianFiction
+Sparrow by Dan English · ColonyX
+
+Read a sample. https://www.amazon.com/dp/B0HTK7MTTF
 ```
+
+**Instagram**
+
+```text
+Three years underground. You can sleep through the sound of the vents.
+
+What wakes you up is the silence.
+
+Sparrow by Dan English · ColonyX
+Read the opening pages through the link in my profile.
+
+#SciFiBooks #Bookstagram
+```
+
+**TikTok**
+
+```text
+In an underground city, the sound that wakes you up is silence. A science fiction thriller. Read a sample on Kindle.
+
+Sparrow by Dan English · ColonyX
+#BookTok #SciFiBooks
+```
+
+<a id="one-way"></a>
 
 ## One way
 
-15 seconds · MP4 · 1080 × 1920 · [Open film](../gift/one-way.mp4) · [Cover](../gift/one-way.jpg)
+Use this as a hypothetical question. Let the replies suggest the next topic.
+
+<a href="../gift/one-way.mp4"><img src="../gift/one-way.jpg" width="230" alt="An evacuation crosses the desert. A rocket launches as the question “Would you go?” appears."></a>
+
+[Reel · 15 seconds](../gift/one-way.mp4) · [Reel cover](../gift/one-way.jpg)
+
+**Facebook**
 
 ```text
-You have a seat on a one-way flight off Earth. The person you love is staying. Do you board?
+Suppose your name made the passenger list. Someone you love says they’re staying.
 
-Sparrow by Dan English · Book one of ColonyX
+You have until tomorrow to decide. What would you need to hear from them before you could leave?
 
-#BookTok #ScienceFiction #SpaceBooks
+Sparrow by Dan English · ColonyX
 ```
+
+**Instagram**
+
+```text
+You get a seat on a one-way flight off Earth. The person you love wants to stay.
+
+What would you say to each other tonight?
+
+Sparrow by Dan English · ColonyX
+
+#SciFiBooks #Bookstagram
+```
+
+**TikTok**
+
+```text
+Your seat is confirmed. The person you love says they’re staying. Would you still go?
+
+Sparrow by Dan English · ColonyX
+#BookTok #SciFiBooks
+```
+
+<a id="underground"></a>
+
+## Under the desert
+
+Give readers who like the closed world of Wool a concrete reason to try this one.
+
+<a href="../gift/Sparrow-Underground.zip"><img src="../gift/Sparrow-Underground-01.jpg" width="230" alt="At sunset a cluster of domes looks tiny against the New Mexico mesas. Where do 2,000 people hide in a desert? Sparrow by Dan English."></a>
+
+[Carousel · 5 slides](../gift/Sparrow-Underground.zip)
+
+**Facebook**
+
+```text
+If you drive across this part of New Mexico in 2126, you might miss a city of two thousand people. The first clues are the growing domes.
+
+Follow the stairs all the way down. The people in charge of keeping everyone alive start their day here.
+
+Sparrow by Dan English · ColonyX
+
+Read a sample. https://www.amazon.com/dp/B0HTK7MTTF
+```
+
+**Instagram**
+
+```text
+Swipe down a hundred steps beneath the New Mexico desert. The crops are upstairs. The city’s heartbeat is at the bottom.
+
+Sparrow by Dan English · ColonyX
+Read the opening pages through the link in my profile.
+
+#Worldbuilding #ScienceFiction
+```
+
+| Picture | Alt text |
+| --- | --- |
+| [New Mexico](../gift/Sparrow-Underground-01.jpg) | At sunset a cluster of domes looks tiny against the New Mexico mesas. Where do 2,000 people hide in a desert? Sparrow by Dan English. |
+| [Growing dome](../gift/Sparrow-Underground-02.jpg) | Inside a growing dome, trays of plants line a long aisle under a transparent roof. Start in the growing domes. Rows of crops rise and fall so each gets a turn in the sun. Sparrow by Dan English. |
+| [Underground](../gift/Sparrow-Underground-03.jpg) | Lights recede down a long underground corridor. Blue strips run along the floor. Take the stairs. A hundred steps. Welcome to Sparrow. The lights come on as you walk. Sparrow by Dan English. |
+| [The reactor](../gift/Sparrow-Underground-04.jpg) | Looking down into a blue reactor pool, a bright grid glows beneath the water. Keep the reactor running. If it shuts down, it can’t restart. A new one could take a year. Sparrow by Dan English. |
+| [In orbit](../gift/Sparrow-Underground-05.jpg) | The spacecraft Eagle circles Earth. The book cover shows a bird, tower and domes. Three years underground. All to prepare for a one-way trip off Earth. Sparrow by Dan English. |
+
+<a id="engineer"></a>
+
+## The engineer
+
+Use Dan’s own photo. Pick a real reader question for a short follow-up in his own words.
+
+<a href="../gift/Sparrow-Engineer.jpg"><img src="../gift/Sparrow-Engineer.jpg" width="230" alt="Dan English seated beside a lamp and books. The question reads “How do you keep a city breathing underground?”"></a>
+
+[Photo · 4∶5](../gift/Sparrow-Engineer.jpg)
+
+**Facebook**
+
+```text
+When a city is underground, who gets the lowest floor?
+
+In Sparrow, it goes to the equipment. Air, water, power. Up on the surface, the desert looks almost empty.
+
+I spent my career in electrical engineering. If you could inspect one part of this city, where would you start?
+
+Sparrow by Dan English · ColonyX
+```
+
+**Instagram**
+
+```text
+A hundred steps below the desert, the machines have a floor of their own.
+
+I’m Dan English, an electrical engineer. Ask me about the city under New Mexico.
+
+Sparrow by Dan English · ColonyX
+
+#MeetTheAuthor #ScienceFiction
+```
+
+| Picture | Alt text |
+| --- | --- |
+| [The engineer](../gift/Sparrow-Engineer.jpg) | Dan English seated beside a lamp and books. The question reads “How do you keep a city breathing underground?” |
+
+<a id="review"></a>
+
+## The starred review
+
+Use the complete attributed line on the artwork. The link goes to the book. The review is available under Strategy.
+
+<a href="../gift/Sparrow-Review.jpg"><img src="../gift/Sparrow-Review.jpg" width="230" alt="A flooded Manhattan beneath the BlueInk starred review. “The ever-increasing tension and intrigue are exceptional.” Sparrow by Dan English."></a>
+
+[Photo · 4∶5](../gift/Sparrow-Review.jpg)
+
+**Facebook**
+
+```text
+BlueInk gave Sparrow a starred review. The part of the review I’d point you to is about David Webb. It takes a whole city to get a ship off Earth, and all he needs is for one person to come home.
+
+Sparrow by Dan English · ColonyX
+
+Read a sample. https://www.amazon.com/dp/B0HTK7MTTF
+```
+
+**Instagram**
+
+```text
+The countdown is the same for everyone in Sparrow. For David Webb, every hour is another chance for Janet to come home.
+
+A starred review from BlueInk.
+
+Sparrow by Dan English · ColonyX
+Read the opening pages through the link in my profile.
+
+#SciFiBooks #Bookstagram
+```
+
+| Picture | Alt text |
+| --- | --- |
+| [The starred review](../gift/Sparrow-Review.jpg) | A flooded Manhattan beneath the BlueInk starred review. “The ever-increasing tension and intrigue are exceptional.” Sparrow by Dan English. |
+
+<a id="read"></a>
+
+## Get the book
+
+Pin this where a curious visitor will find it. The paperback listing also lets readers switch formats.
+
+<a href="../gift/Sparrow-Read.jpg"><img src="../gift/Sparrow-Read.jpg" width="230" alt="The paperback cover of Sparrow by Dan English against the Milky Way. “Would you leave Earth without her?”"></a>
+
+[Photo · 4∶5](../gift/Sparrow-Read.jpg)
+
+**Facebook**
+
+```text
+Janet went to look after her sick brother. David stayed behind with the children. Now the ship is nearly ready to leave Earth, and Janet still hasn’t made it back.
+
+If you like a long science fiction novel told from several points of view, start here.
+
+Sparrow by Dan English · ColonyX
+
+Choose an edition. https://www.amazon.com/dp/B0HP8L5YHB
+```
+
+**Instagram**
+
+```text
+Two thousand people are getting ready to leave Earth. David Webb is waiting for one person to come home.
+
+A science fiction novel in six voices, and the first book in the ColonyX series.
+
+Sparrow by Dan English · ColonyX
+Find the paperback or ebook through the link in my profile.
+
+#SciFiBooks #Bookstagram
+```
+
+| Picture | Alt text |
+| --- | --- |
+| [Get the book](../gift/Sparrow-Read.jpg) | The paperback cover of Sparrow by Dan English against the Milky Way. “Would you leave Earth without her?” |
+
+<a id="keepsake"></a>
+
+## One small thing
+
+Give a club host a ready opening activity. The discussion guide has eight more questions.
+
+<a href="../gift/Sparrow-Keepsake.zip"><img src="../gift/Sparrow-Keepsake-01.jpg" width="230" alt="Sunrise over the curve of Earth, above a cream page. If Earth had to fit in your pocket, what would you take? Sparrow by Dan English."></a>
+
+[Carousel · 5 slides](../gift/Sparrow-Keepsake.zip)
+
+**Facebook**
+
+```text
+Try this before your next book club vote. You have one minute to pick something that would fit in a pocket. It’s the last thing you’ll take from Earth.
+
+Write it down. Now guess what the person next to you chose. Read the answers aloud. Keep them until you’ve finished the book.
+
+Sparrow by Dan English · ColonyX
+```
+
+**Instagram**
+
+```text
+If Earth had to fit in your pocket, what would you take?
+
+Pick yours before you swipe. Save the answers for the night your book club finishes Sparrow.
+
+Sparrow by Dan English · ColonyX
+
+#BookClub #BookClubQuestions
+```
+
+| Picture | Alt text |
+| --- | --- |
+| [One pocket](../gift/Sparrow-Keepsake-01.jpg) | Sunrise over the curve of Earth, above a cream page. If Earth had to fit in your pocket, what would you take? Sparrow by Dan English. |
+| [A seed](../gift/Sparrow-Keepsake-02.jpg) | Violet desert willow flowers rise against a pink sky. A seed from the tree you grew up under? Sparrow by Dan English. |
+| [A shell](../gift/Sparrow-Keepsake-03.jpg) | Sunlight breaks through the water above a whale. A shell from the beach where you met? Sparrow by Dan English. |
+| [A key](../gift/Sparrow-Keepsake-04.jpg) | A round cabin window frames the lights of Earth. A key to a door you’ll never open again? Sparrow by Dan English. |
+| [One last question](../gift/Sparrow-Keepsake-05.jpg) | A small lantern shines under the Milky Way. Below, the cover of Sparrow. What would you leave behind for someone to find? Sparrow by Dan English. |
+
+<a id="clover"></a>
+
+## The clover
+
+Invite specific memories. Reply in your own words and ask before sharing anyone’s story.
+
+<a href="../gift/Sparrow-Clover.jpg"><img src="../gift/Sparrow-Clover.jpg" width="230" alt="A small clover in a growing dome. “What would you grow just because you missed it?” Sparrow by Dan English."></a>
+
+[Photo · 4∶5](../gift/Sparrow-Clover.jpg)
+
+**Facebook**
+
+```text
+Renee has two thousand people to feed. She grows beans, kale and tomatoes. And then there’s the little pot of clover.
+
+If you had room for just one plant from home, what would it be? I’d love to know where it grew.
+
+Sparrow by Dan English · ColonyX
+```
+
+**Instagram**
+
+```text
+A greenhouse can keep you fed. A pot of something from home might do something else entirely.
+
+Which plant would you want on your windowsill?
+
+Sparrow by Dan English · ColonyX
+
+#SciFiBooks #Bookstagram
+```
+
+| Picture | Alt text |
+| --- | --- |
+| [The clover](../gift/Sparrow-Clover.jpg) | A small clover in a growing dome. “What would you grow just because you missed it?” Sparrow by Dan English. |
+
+<a id="photos"></a>
 
 ## A last look at Earth
 
-5 photos · JPG · 1080 × 1350 · [Download photos](../gift/Sparrow-Carousel.zip)
+Let people supply the sixth photograph in words. The five stills tell a short story in order.
+
+<a href="../gift/Sparrow-Carousel.zip"><img src="../gift/Sparrow-01-Manhattan.jpg" width="230" alt="In a fictional New York in 2126, smoke drifts over a flooded Lower Manhattan. Water surrounds the bases of the towers."></a>
+
+[Carousel · 5 slides](../gift/Sparrow-Carousel.zip)
+
+**Facebook**
 
 ```text
-If you could take one last photograph of Earth, where would you point the camera?
+Five images from the Sparrow trailer, starting above the flooded streets of Manhattan in 2126.
 
-In my novel Sparrow, two thousand people are preparing to leave Earth for good. These five stills from the trailer show the world they’ll remember, starting with Lower Manhattan in 2126.
+If you could take a single photograph before leaving Earth, where would you stand? Which way would you face?
 
-#Bookstagram #ScienceFiction #SciFiBooks
+Sparrow by Dan English · ColonyX
 ```
 
-| Photo | Alt text |
+**Instagram**
+
+```text
+You can take one last photo of Earth. Which place would you want to remember exactly as it was?
+
+Sparrow by Dan English · ColonyX
+
+#SciFiBooks #Bookstagram
+```
+
+| Picture | Alt text |
 | --- | --- |
-| <a href="../gift/Sparrow-01-Manhattan.jpg"><img src="../gift/Sparrow-01-Manhattan.jpg" width="150" alt="Manhattan"></a> | In a fictional New York in 2126, smoke drifts over a flooded Lower Manhattan. Water surrounds the bases of the towers. |
-| <a href="../gift/Sparrow-02-New-Mexico.jpg"><img src="../gift/Sparrow-02-New-Mexico.jpg" width="150" alt="New Mexico"></a> | Three growing domes cast long shadows across the New Mexico desert at sunset. |
-| <a href="../gift/Sparrow-03-Convoy.jpg"><img src="../gift/Sparrow-03-Convoy.jpg" width="150" alt="The convoy"></a> | A line of yellow school buses races toward a towering wall of dust on a desert road. |
-| <a href="../gift/Sparrow-04-Liftoff.jpg"><img src="../gift/Sparrow-04-Liftoff.jpg" width="150" alt="Liftoff"></a> | A transport rocket marked C-14 rises beside its launch tower, trailing a column of fire through the steam. |
-| <a href="../gift/Sparrow-05-Night-Sky.jpg"><img src="../gift/Sparrow-05-Night-Sky.jpg" width="150" alt="Night sky"></a> | A lantern lights a rock under the Milky Way. Above it are a silver bird and the words “Sparrow, A ColonyX Series, Dan English.” |
+| [Manhattan](../gift/Sparrow-01-Manhattan.jpg) | In a fictional New York in 2126, smoke drifts over a flooded Lower Manhattan. Water surrounds the bases of the towers. |
+| [New Mexico](../gift/Sparrow-02-New-Mexico.jpg) | Three growing domes cast long shadows across the New Mexico desert at sunset. |
+| [The convoy](../gift/Sparrow-03-Convoy.jpg) | A line of yellow school buses races toward a towering wall of dust on a desert road. |
+| [Liftoff](../gift/Sparrow-04-Liftoff.jpg) | A transport rocket marked C-14 rises beside its launch tower, trailing a column of fire through the steam. |
+| [Night sky](../gift/Sparrow-05-Night-Sky.jpg) | A lantern lights a rock under the Milky Way. Above it are a silver bird and the words “Sparrow, A ColonyX Series, Dan English.” |
+
+<a id="orbit"></a>
 
 ## Beyond Earth
 
-4 stills · JPG · 3840 × 1600 · [Download photos](../gift/Sparrow-Orbit.zip)
+Use one full-width still in a reader letter, or all four on Facebook. Check the crop on a phone.
+
+<a href="../gift/Sparrow-Orbit.zip"><img src="../gift/Sparrow-Orbit-01.jpg" width="230" alt="A pair of crutches rests against the wall beside a round window. Lights along the Gulf Coast shine through clouds on the dark side of Earth."></a>
+
+[4 widescreen stills](../gift/Sparrow-Orbit.zip)
+
+**Facebook**
 
 ```text
-From up here, the lights are still on.
+Imagine looking down through that round window on your last night near Earth. Somewhere in those lights is a street you know by heart.
 
-Imagine looking out this window, knowing you’ll never see Earth again. What would you look for?
+What would you look for first?
 
-Sparrow by Dan English · Book one of ColonyX
-
-#ScienceFiction #SpaceBooks #Sparrow
+Sparrow by Dan English · ColonyX
 ```
 
-These four 3840 × 1600 images preserve the full width of the space sequence. Check the crop before posting.
+**Newsletter**
 
-| Photo | Alt text |
+```text
+On the last night near Earth, the lights are still on. Four widescreen stills from the Sparrow trailer, starting at the window of the Eagle.
+
+Sparrow by Dan English · ColonyX
+https://books.apple.com/us/book/sparrow/id6847891972
+```
+
+| Picture | Alt text |
 | --- | --- |
-| <a href="../gift/Sparrow-Orbit-01.jpg"><img src="../gift/Sparrow-Orbit-01.jpg" width="320" alt="The window"></a> | A pair of crutches rests against the wall beside a round window. Lights along the Gulf Coast shine through clouds on the dark side of Earth. |
-| <a href="../gift/Sparrow-Orbit-02.jpg"><img src="../gift/Sparrow-Orbit-02.jpg" width="320" alt="The Eagle"></a> | As dawn reaches Earth’s curved horizon, the Eagle fires its seven engines. Four radiators spread out behind the rotating rings. |
-| <a href="../gift/Sparrow-Orbit-03.jpg"><img src="../gift/Sparrow-Orbit-03.jpg" width="320" alt="The loop"></a> | A thin circle of amber and blue light opens onto a dense band of stars in a dark sky. |
-| <a href="../gift/Sparrow-Orbit-04.jpg"><img src="../gift/Sparrow-Orbit-04.jpg" width="320" alt="Departure"></a> | Seen from behind, the Eagle accelerates toward the open loop. Blue exhaust lights up its hull. |
+| [The window](../gift/Sparrow-Orbit-01.jpg) | A pair of crutches rests against the wall beside a round window. Lights along the Gulf Coast shine through clouds on the dark side of Earth. |
+| [The Eagle](../gift/Sparrow-Orbit-02.jpg) | As dawn reaches Earth’s curved horizon, the Eagle fires its seven engines. Four radiators spread out behind the rotating rings. |
+| [The loop](../gift/Sparrow-Orbit-03.jpg) | A thin circle of amber and blue light opens onto a dense band of stars in a dark sky. |
+| [Departure](../gift/Sparrow-Orbit-04.jpg) | Seen from behind, the Eagle accelerates toward the open loop. Blue exhaust lights up its hull. |
 
-The gallery uses [social.js](../gift/social.js) for captions and alt text. Keep this sheet in sync after edits.
+<a id="poll"></a>
+
+## The vote
+
+Add a poll sticker below the title. Use the two options on either side of the slash. Ask the follow-up when you share the result.
+
+<a href="../gift/Sparrow-Poll.jpg"><img src="../gift/Sparrow-Poll.jpg" width="230" alt="Domes at sunset. “The ship is leaving. Your wife isn’t back. Do you take the kids?” Sparrow by Dan English."></a>
+
+[Story · 9∶16](../gift/Sparrow-Poll.jpg)
+
+**Sticker text**
+
+```text
+Take them / Wait for her
+```
+
+**Follow-up**
+
+```text
+What would make you change your mind?
+```
+
+| Picture | Alt text |
+| --- | --- |
+| [The vote](../gift/Sparrow-Poll.jpg) | Domes at sunset. “The ship is leaving. Your wife isn’t back. Do you take the kids?” Sparrow by Dan English. |
+
+<a id="sample"></a>
+
+## The sample link
+
+Place a link sticker below the cover and label it with the text below. Paste the Kindle or Apple Books link into the sticker.
+
+<a href="../gift/Sparrow-Sample.jpg"><img src="../gift/Sparrow-Sample.jpg" width="230" alt="The book cover floats above Earth with the words “Read the opening pages.”"></a>
+
+[Story · 9∶16](../gift/Sparrow-Sample.jpg)
+
+**Sticker text**
+
+```text
+Read a sample
+```
+
+**Follow-up**
+
+```text
+Yesterday’s question was David’s. Here’s where his story begins.
+```
+
+| Picture | Alt text |
+| --- | --- |
+| [The sample link](../gift/Sparrow-Sample.jpg) | The book cover floats above Earth with the words “Read the opening pages.” |

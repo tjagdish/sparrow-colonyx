@@ -48,14 +48,15 @@ function mark(){
 addEventListener('scroll',mark,{passive:true});mark();
 addEventListener('resize',()=>{if(innerWidth>960)showMenu(false);else menuOpen(false);mark()});
 for(const el of all('[data-close]'))el.onclick=()=>el.closest('dialog').close();
-const retail=$('#retail'), paperback=$('#paperback'), ebook=$('#ebook');
+const retail=$('#retail'), paperback=$('#paperback'), kindle=$('#kindle'), ebook=$('#ebook');
 function buy(sample){
  $('#retailtitle').textContent=sample?'Read a sample':'Get the book';
- paperback.href='https://www.amazon.com/dp/B0HP8L5YHB'+(sample?'#pbooksReadSample':'');
- paperback.querySelector('small').textContent=sample?'On a computer, choose “Read sample” below the cover.':'Paperback';
+ kindle.querySelector('small').textContent=sample?'Choose “Read sample” or look inside the cover.':'Digital edition';
  ebook.querySelector('small').textContent=sample?'Open in the Books app and choose “Sample”.':'Digital edition';
+ paperback.hidden=sample&&matchMedia('(pointer:coarse), (max-width: 760px)').matches;
+ paperback.querySelector('small').textContent=sample?'Choose “Read sample” below the paperback cover.':'Paperback';
  $('#isbn').hidden=sample;
- retail.insertBefore(sample&&matchMedia('(pointer:coarse)').matches?ebook:paperback,$('#retailtitle').nextSibling);
+ retail.insertBefore(sample?kindle:paperback,$('#retailtitle').nextSibling);
  retail.showModal();
 }
 retail.addEventListener('click',e=>{
@@ -66,6 +67,15 @@ retail.addEventListener('click',e=>{
 });
 for(const el of all('[data-get]'))el.onclick=()=>buy(false);
 $('[data-sample]').onclick=()=>buy(true);
+function bookLink(){
+ if(!['#sample','#buy'].includes(location.hash)||document.querySelector('dialog[open]'))return;
+ buy(location.hash==='#sample');
+}
+retail.addEventListener('close',()=>{
+ if(location.hash==='#sample'||location.hash==='#buy')history.replaceState(null,'',location.pathname+location.search);
+});
+window.addEventListener('hashchange',bookLink);
+bookLink();
 $('#copyisbn').onclick=async()=>{
  const msg=$('#copyisbn b');
  try{await navigator.clipboard.writeText('9798164662578');msg.textContent='Copied'}

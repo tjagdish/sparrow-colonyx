@@ -1,6 +1,6 @@
 # Sparrow by Dan English
 
-This is the complete reader website for the first ColonyX novel. It includes the trailer, the two 360° scenes, the reading guide and press downloads. The separate gift preview adds two short films, five portrait stills and the four widescreen images in *Beyond Earth*. All of the media travels with the repository.
+This is the complete reader website for the first ColonyX novel. It includes the trailer, the two 360° scenes, the reading guide and press downloads. The separate gift preview adds a [marketing plan](social-kit/plan/market.md), four short films, four albums, four individual posts and two Stories. All of the media travels with the repository.
 
 **For Dan.** Give [this prompt](AGENT-PROMPT.md) to an agent with access to the repository. Ask to see the reader edition on a phone and computer before changing the existing site.
 
@@ -16,7 +16,7 @@ python3 preview.py
 
 Open [the local website](http://127.0.0.1:8000/). Press Space or tap **Play trailer** to start. Press Space to pause, F for full screen or M to mute. Choose Auto to let the player adapt, or choose 4K on a fast connection. Stop the local server with Control+C.
 
-## Browse the social examples
+## Plan a month of posts
 
 Run the following commands, then visit [the social gallery](http://127.0.0.1:8001/social.html).
 

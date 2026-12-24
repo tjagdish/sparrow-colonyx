@@ -11,3 +11,7 @@ __pycache__/
 node_modules/
 /review/
 /social-kit/reels/export/
+
+/social-kit/*/work/
+/social-kit/*/export/
+/social-kit/*/proof.jpg

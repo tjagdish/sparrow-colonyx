@@ -1,0 +1,17 @@
+{
+  "name": "sparrow-reading-cards",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "render": "node compose.mjs",
+    "proof": "node compose.mjs --proof"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "wawoff2": "2.0.1"
+  }
+}

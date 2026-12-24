@@ -1,0 +1,17 @@
+{
+  "name": "sparrow-cards",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs",
+    "proof": "node render.mjs --proof"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "wawoff2": "2.0.1"
+  }
+}

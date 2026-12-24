@@ -3,9 +3,17 @@
 [Open the post sheet](POSTS.md) to browse the examples, captions and descriptions without running the website.
 
 1. Run `python3 build.py --gift`, then `python3 preview.py --gift --port 8001` from the repository root.
-2. Open [the gallery](http://127.0.0.1:8001/social.html) on the same computer. Review each short film with sound and muted. Browse both albums one image at a time.
+2. Open [the gallery](http://127.0.0.1:8001/social.html) on the same computer. Review each short film with sound and muted. Browse all four albums one image at a time.
 3. Choose a film or the image set and copy its suggested caption. The originals sit in [gift/](../gift/). Upload the MP4 or the numbered photographs in sequence. The ZIP is a download container.
 4. Check the crop, title, caption, accessibility text, links and audio permissions in the destination app. Get the author's approval before posting.
+
+## Plan and measure a month of content
+
+Start with the [market review and retail priorities](plan/market.md). The gift preview contains four views at social.html, social.html#strategy, social.html#calendar and social.html#measure. The campaign holds twelve posts, two additional Stories and nine writing drafts. The calendar and tracking sheet download as CSV. The comparison form runs entirely in the browser. Keep actual figures and reader details out of version control.
+
+The [family and convoy films](shorts/README.md), [two illustrated slide sets](slides/README.md) and [six still designs](cards/README.md) have separate reproducible recipes. Their finished media is in gift/. Run the new films against the restored v9 master. The original reels use their own existing material. Retain the original files if the exact compressed bytes matter.
+
+Edit plan/posts.mjs for captions, plan/letters.mjs for the additional drafts and plan/strategy.html for the guide. From the repository root run `node social-kit/plan/build.mjs ../../review/campaign`. Output paths are relative to social-kit/plan. Review the three generated files before copying them to gift/. Rebuild the preview. Update the handoff's post index if you change copy.
 
 ## Beyond Earth
 

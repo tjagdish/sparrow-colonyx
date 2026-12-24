@@ -105,12 +105,16 @@ def check():
     links(gift)
     require('social.html' in gift['index.html'].read_text(encoding='utf-8'), 'Missing gallery link')
     extras = gift.keys() - reader.keys()
-    for reel in ('silence','one-way'):
+    for reel in ('silence','one-way','four-names','inside-job'):
         require({reel + '.mp4', reel + '.jpg'} <= extras, f'Missing reel or cover: {reel}')
     pictures = {name for name in extras if re.fullmatch(r'Sparrow-0[1-5]-[A-Za-z0-9-]+[.]jpg', name)}
     orbit = {f'Sparrow-Orbit-{i:02}.jpg' for i in range(1, 5)}
     albums = {'Sparrow-Carousel.zip': pictures, 'Sparrow-Orbit.zip': orbit}
-    require(len(pictures) == 5 and orbit <= extras and albums.keys() <= extras, 'Expected nine images and both ZIP files.')
+    for topic in ('Underground','Keepsake'):
+        albums[f'Sparrow-{topic}.zip']={f'Sparrow-{topic}-{n:02d}.jpg' for n in range(1,6)}
+        require(albums[f'Sparrow-{topic}.zip']<=extras,topic)
+    require({f'Sparrow-{key}.jpg' for key in ('Clover','Engineer','Poll','Read','Review','Sample')} <= extras,'Missing image')
+    require(len(pictures) == 5 and orbit <= extras and albums.keys() <= extras, 'Missing original images or gallery ZIP files.')
     require(not any(s in reader for s in ('social.html','social.css','social.js')), 'Gallery in public pages')
     for scene in ('dome', 'tower'):
         for scale in ('hi', 'half'):
@@ -129,7 +133,7 @@ def check():
                     for f in z.namelist():
                         if f in gift:
                             require(z.read(f) == gift[f].read_bytes(), f)
-    print('Checked both navigation trees, press materials, both reels, both albums, nine images and 24 cube faces.')
+    print('Checked both navigation trees, press materials, four reels, four albums, six individual images and 24 cube faces.')
     streaming(reader)
     recover()
 
