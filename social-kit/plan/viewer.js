@@ -8,9 +8,33 @@
   const photoView = $('enlarged');
   const notes = preview.querySelector('.notes');
   let current = 0;
+  const films = [...document.querySelectorAll('[data-kind="Reels"]')];
+  const next = $('next-reel');
+  const start = $('start-reel');
+  start.addEventListener('click',()=>{
+    video.controls=true;
+    video.play().then(()=>video.focus({preventScroll:true})).catch(()=>{
+      $('feedback').textContent='Use the player controls or save the MP4 to watch the film.';
+    });
+    start.hidden=true;
+  });
+  let reelIndex = -1, entry = '', landing = false;
+  next.addEventListener('click', () => {
+    films[(reelIndex+1) % films.length].click();
+  });
+  function fromAddress(){
+    const film = films.find(card=>'#'+card.dataset.item===location.hash);
+    if(!film)return;
+    entry = '#posts';
+    landing = true;
+    film.click();
+    landing = false;
+  }
+  addEventListener('hashchange',fromAddress);
+  addEventListener('DOMContentLoaded',fromAddress);
   const download = (id, file) => {
     $(id).setAttribute('href',file);
-    $(id).setAttribute('download',file);
+    $(id).setAttribute('download',file.split('?')[0]);
   };
   function changePhoto(number) {
     current = (number + slides.length) % slides.length;
@@ -34,6 +58,16 @@
       const key = card.dataset.item;
       const post=posts[key], album=!post.reel;
       slides=post.slides;
+      next.hidden=album;
+      start.hidden=album||!landing;
+      video.controls=!landing;
+      start.setAttribute('aria-label','Play '+post.title);
+      if(!album){
+        if(!landing&&!preview.open)entry=location.hash;
+        reelIndex=films.indexOf(card);
+        next.setAttribute('aria-label','Next film, '+posts[films[(reelIndex+1)%films.length].dataset.item].title);
+        history.replaceState(null,'','#'+key);
+      }
       const single=slides.length===1;
       preview.classList.toggle('cinemascope',!!post.wide);
       preview.classList.toggle('vertical-photo',post.story);
@@ -59,7 +93,7 @@
       }
       $('networks').firstChild.click();
       preview.querySelector('.copylinks').open=false;
-      download('download',post.href);
+      download('download',card.getAttribute('href'));
       $('download').querySelector('span').textContent=post.reel?'Download reel':single?'Save image':post.wide?'Save all four (ZIP)':'Save all five (ZIP)';
       $('photos').hidden=$('description').hidden=!album;
       $('single').hidden=single||!album;
@@ -71,12 +105,13 @@
       } else {
         video.setAttribute('aria-label', $('piece-title').textContent + ' reel');
         download('poster',card.querySelector('img').getAttribute('src'));
+        video.setAttribute('aria-description',post.alt);
         video.poster = card.querySelector('img').src;
         video.src = card.href;
       }
-      preview.showModal();
+      if(!preview.open)preview.showModal();
       preview.scrollTop = notes.scrollTop = 0;
-      if (!album) video.play().catch(() => {
+      if (!album && !landing) video.play().catch(() => {
         if (preview.open && !video.hidden && video.error) $('feedback').textContent = 'This browser could not play the reel. Download the MP4 to open it on your device.';
       });
     });
@@ -117,6 +152,11 @@
   });
   $('dismiss').addEventListener('click',()=>preview.close());
   preview.addEventListener('close',()=>{
+    if(reelIndex!==-1&&location.hash==='#'+films[reelIndex].dataset.item){
+      history.replaceState(null,'',location.pathname+location.search+entry);
+    }
+    start.hidden=true;
+    reelIndex=-1;
     video.pause();
     video.removeAttribute('src');
     video.removeAttribute('poster');

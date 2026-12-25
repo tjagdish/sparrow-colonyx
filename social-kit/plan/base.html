@@ -10,8 +10,8 @@
 <meta name="description" content="Two short films and nine stills from the world of Sparrow by Dan English.">
 <link rel="icon" href="media/mark.png" type="image/png">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="social.css">
-<script src="social.js" defer></script>
+<link rel="stylesheet" href="social.css?v=3">
+<script src="social.js?v=3" defer></script>
 </head>
 <body class="inner social">
 <a href="#main" class="skip">Skip to gallery</a>
@@ -60,10 +60,12 @@
  <div class="viewer">
   <div class="viewer-head">
    <h2 id="piece-title"></h2>
+   <button type="button" id="next-reel" hidden>Next film <svg aria-hidden="true"><use href="#s-arrow"/></svg></button>
    <button id="dismiss" type="button" aria-label="Close preview" autofocus><svg aria-hidden="true"><use href="#s-x"/></svg></button>
   </div>
   <div class="stage">
-   <video playsinline controls preload="none" id="reel" hidden></video>
+   <video playsinline controls preload="metadata" id="reel" hidden></video>
+   <button type="button" id="start-reel" aria-label="Play film" hidden><svg aria-hidden="true"><use href="#s-play"/></svg></button>
    <div id="photos" hidden>
     <button type="button" id="zoom-in" aria-label="Enlarge photo" aria-haspopup="dialog"><img id="slide" width="1080" height="1350" alt=""><span><svg aria-hidden="true"><use href="#s-expand"/></svg></span></button>
     <div class="strip-controls">

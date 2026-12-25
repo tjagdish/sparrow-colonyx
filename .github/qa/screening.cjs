@@ -32,6 +32,67 @@ async function run(profile){
     await p.locator('body').waitFor();
     await p.evaluate(()=>document.fonts.ready);
   }
+  async function playReel(id,direct=false){
+    const card=p.locator('[data-item="'+id+'"]'),video=p.locator('#reel');
+    const title=(await card.locator('h3').innerText()).trim();
+    assert(title,'Missing reel title');
+    const file=new URL(id+'.mp4',base).pathname;
+    assert.equal(await card.evaluate(a=>new URL(a.href).pathname),file);
+    if(!direct)await card.click();
+    await p.locator('#preview[open] #reel').waitFor();
+    assert.equal((await p.locator('#piece-title').innerText()).trim(),title);
+    assert.equal(await p.locator('#download').evaluate(a=>new URL(a.href).pathname),file);
+    // A seek updates currentTime immediately. Require decoded playback past
+    // the requested position, then let the final fraction play to completion.
+    async function playingFrom(position){
+      await p.waitForFunction(start=>{
+        const v=document.querySelector('#reel');
+        if(v.error)throw new Error(v.error.message||'Media error '+v.error.code);
+        return !v.paused&&!v.seeking&&v.readyState>=2&&v.currentTime>start+.2;
+      },position);
+    }
+    if(direct){
+      assert(await video.evaluate(v=>v.paused),'No autoplay on a shared link');
+      const play=p.locator('#start-reel');
+      if(mobile)await play.tap();else await play.click();
+    }
+    await playingFrom(0);
+    const info=await video.evaluate(v=>({
+      file:new URL(v.currentSrc).pathname,duration:v.duration,width:v.videoWidth,height:v.videoHeight
+    }));
+    note(direct?'direct reel':'reel',id,title,info);
+    assert.equal(info.file,file);
+    if(direct){
+      await p.locator('#next-reel').click();
+      await playingFrom(0);
+      assert.equal(new URL(p.url()).hash,'#four-names');
+      assert.equal(await video.evaluate(v=>new URL(v.currentSrc).pathname),new URL('four-names.mp4',base).pathname);
+      await p.locator('#dismiss').click();
+      await p.locator('#preview').waitFor({state:'hidden'});
+      return;
+    }
+    assert.deepEqual([info.width,info.height],[1080,1920]);
+    assert(info.duration>=14&&info.duration<=22,'Unexpected duration '+info.duration);
+    for(const selector of ['#reel','#dismiss']){
+      const box=await p.locator(selector).boundingBox();
+      const {width,height}=options.viewport;
+      assert(box&&box.x>=-1&&box.y>=-1&&box.x+box.width<=width+1&&box.y+box.height<=height+1,
+        selector+' outside viewport '+JSON.stringify(box));
+    }
+    await video.evaluate(v=>{v.currentTime=v.duration/2});
+    await playingFrom(info.duration/2);
+    await shot('reel-'+id);
+    assert(await video.evaluate(v=>{v.pause();return v.paused&&!v.ended}),'Cannot pause at midpoint');
+    await video.evaluate(v=>{v.currentTime=v.duration-1;return v.play()});
+    await playingFrom(info.duration-1);
+    await p.waitForFunction(()=>document.querySelector('#reel').ended);
+    await p.locator('#dismiss').click();
+    await p.waitForFunction(()=>{
+      const v=document.querySelector('#reel');
+      return !document.querySelector('#preview').open&&v.paused&&!v.hasAttribute('src');
+    });
+    note('reel complete',id,'played, sought, paused, ended and released');
+  }
   try{
     await part('home',async()=>{
       await home(); await p.locator('#start').waitFor();
@@ -103,10 +164,24 @@ async function run(profile){
         await p.locator('[data-page='+tab+']').waitFor();
         await p.waitForTimeout(350); await shot(tab);await check(tab);
       }
+      await p.locator('[data-filter=Reels]').click();
+      await p.locator('[data-kind=Reels]').first().evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));
+      await shot('gallery');
+      for(const id of ['four-names','inside-job','silence','one-way']){
+        await part('reel-'+id,()=>playReel(id));
+        // Keep a broken player from hiding every subsequent result.
+        if(await p.locator('#preview[open]').count())await p.keyboard.press('Escape');
+      }
+      await p.locator('[data-filter=All]').click();
       await p.locator('[data-item=orbit]').click();await p.locator('dialog[open]').first().waitFor();await p.waitForTimeout(500);await shot('album');
     });
     for(const name of ['guide','press'])await part(name,async()=>{
       await home(name+'.html');await check(name);await p.waitForTimeout(350);await shot(name);
+    });
+    if(profile!=='small')await part('direct-reel',async()=>{
+      // Navigate from a different document so the initial hash is tested.
+      await home('social.html#one-way');
+      await playReel('one-way',true);
     });
   }finally{
     note('errors',errors);

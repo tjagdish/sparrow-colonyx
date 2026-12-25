@@ -2,7 +2,7 @@
 
 This is the complete reader website for the first ColonyX novel. It includes the trailer, the two 360° scenes, the reading guide and press downloads. The separate gift preview adds a [marketing plan](social-kit/plan/market.md), four short films, four albums, four individual posts and two Stories. All of the media travels with the repository.
 
-[Open Sparrow on GitHub Pages](https://tjagdish.github.io/sparrow-colonyx/) · [Social strategy](https://tjagdish.github.io/sparrow-colonyx/social.html#strategy) · [Handoff and removal instructions](docs/PUBLISH.md)
+[Open Sparrow on GitHub Pages](https://tjagdish.github.io/sparrow-colonyx/) · [Watch the four reels](https://tjagdish.github.io/sparrow-colonyx/social.html) · [Edit the reels](social-kit/reels/README.md) · [Social strategy](https://tjagdish.github.io/sparrow-colonyx/social.html#strategy) · [Handoff and removal instructions](docs/PUBLISH.md)
 
 This repository is temporarily public for the author handoff. Anyone can read the files, including the film production sources and social examples. Keep credentials, reader details and real sales data outside this project.
 

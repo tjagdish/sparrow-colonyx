@@ -4,8 +4,10 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "render": "node render.mjs",
-    "proof": "node render.mjs proof"
+    "render": "node cinema.mjs",
+    "proof": "node cinema.mjs proof",
+    "legacy": "node render.mjs",
+    "legacy-proof": "node render.mjs proof"
   },
   "engines": {
     "node": ">=20"

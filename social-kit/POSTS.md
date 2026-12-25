@@ -2,7 +2,7 @@
 
 Read the [sales plan](plan/market.md). Check the store link on a phone. Review the wording and the full media before posting. The handoff includes a pair of optional Stories.
 
-Use the private preview to copy individual captions, open the calendar and compare results. This folder stays separate from the reader site.
+[Save the four films, covers and captions](../gift/Sparrow-Reels.zip). Use the gift gallery to copy individual captions, open the calendar and compare results. This folder stays separate from the reader site.
 
 ## Week 1 · Start with one family.
 
@@ -17,7 +17,7 @@ Save the first film’s results. After the poll, note the reasons readers give f
 
 Compare the two opening films on the same channel. Reply to a real engineering question.
 
-- Tuesday · [Inside job](#inside-job)
+- Tuesday · [Mile 208](#inside-job)
 - Thursday · [The engineer](#engineer)
 - Sunday · [The clover](#clover)
 
@@ -33,7 +33,7 @@ Which prompts lead to store visits? Offer a book club host the pocket game and r
 
 Follow up with an interested host. Look for store orders after the reporting window closes.
 
-- Tuesday · [One way](#one-way)
+- Tuesday · [Seventeen](#one-way)
 - Thursday · [A last look at Earth](#photos)
 - Sunday · [Beyond Earth](#orbit)
 
@@ -41,18 +41,20 @@ Follow up with an interested host. Look for store orders after the reporting win
 
 ## Four names
 
-Start here. Test the family story first. Use the same store and placement for Inside job.
+Ask for the first line of David’s message. Let readers answer before you tell them what you would write.
 
-<a href="../gift/four-names.mp4"><img src="../gift/four-names.jpg" width="230" alt="Four names are scratched on a stone. A train passes, rockets wait and a window looks down on Earth. Will David leave without Janet?"></a>
+<a href="../gift/four-names.mp4"><img src="../gift/four-names.jpg" width="230" alt="A child counts the days until Mom comes home. Rockets wait on the pad. The light catches the last of four names carved in stone. It reads Janet. Dad can send her one message."></a>
 
 [Reel · 16 seconds](../gift/four-names.mp4) · [Reel cover](../gift/four-names.jpg)
 
 **Facebook**
 
 ```text
-Eric scratches four names into a rock in the New Mexico desert. His father is right there. So is his sister. His mother is hundreds of miles away.
+Janet went to Illinois to take care of her brother. She expects to be home in two weeks.
 
-If Janet misses the flight off Earth, should David take their children without her?
+This morning her husband learned he has four days to get their children on the road to Houston. From there, they’re leaving Earth for good.
+
+He has permission to send Janet one message. What’s the first sentence?
 
 Sparrow by Dan English · ColonyX
 
@@ -62,20 +64,20 @@ Read a sample. https://www.amazon.com/dp/B0HTK7MTTF
 **Instagram**
 
 ```text
-There are four names on the rock. Only three members of the family are standing beside it.
+Eric carved all four names into the rock. Dad had promised they’d wait for Mom.
 
-How long would you wait for the fourth?
+Now Dad gets one message to tell her the departure date has changed. Write his first line.
 
 Sparrow by Dan English · ColonyX
 Read the opening pages through the link in my profile.
 
-#SciFiBooks #Bookstagram
+#Bookstagram #SciFiBooks #BookClubReads
 ```
 
 **TikTok**
 
 ```text
-He included his mother’s name. She might never see it. Would you take the kids without her? Find the free sample on Kindle.
+Your wife is due home in 14 days. You leave in 4. You’re allowed one message. What do you type first?
 
 Sparrow by Dan English · ColonyX
 #BookTok #SciFiBooks
@@ -83,20 +85,22 @@ Sparrow by Dan English · ColonyX
 
 <a id="inside-job"></a>
 
-## Inside job
+## Mile 208
 
-Compare with Four names on the same weekday. This time the danger comes from inside the mission.
+Post a week after Four names, at the same time. See which story sends more readers to the sample.
 
-<a href="../gift/inside-job.mp4"><img src="../gift/inside-job.jpg" width="230" alt="Yellow buses race toward a dust storm. An explosion follows. The next shipment is water. Who knew the route?"></a>
+<a href="../gift/inside-job.mp4"><img src="../gift/inside-job.jpg" width="230" alt="Fresh tire tracks curve away through blowing sand. Thirty school buses head into a dust storm. At mile 208 the order comes to pull over. An explosion erupts behind the buses."></a>
 
 [Reel · 16 seconds](../gift/inside-job.mp4) · [Reel cover](../gift/inside-job.jpg)
 
 **Facebook**
 
 ```text
-The ambush was too well timed. Someone knew exactly where to wait for the convoy.
+The scout car reports an empty road. From the first of thirty school buses, Lieutenant Rizzo can see tire tracks turning off into the desert.
 
-In two days, another one has to leave Las Cruces. This time it’s carrying the water. Would you send it?
+He calls it in. His commander wants every bus to pull over. Right here.
+
+You’re sitting beside the driver. What do you tell him?
 
 Sparrow by Dan English · ColonyX
 
@@ -106,20 +110,20 @@ Read a sample. https://www.amazon.com/dp/B0HTK7MTTF
 **Instagram**
 
 ```text
-Someone knew the route. Someone knew the hour. The next shipment is water.
+The wind is filling in the tire tracks. Whoever turned off the road can’t be far away.
 
-What do you change first?
+Then the order comes to stop all thirty buses. Would you give that order to the driver?
 
 Sparrow by Dan English · ColonyX
 Read the opening pages through the link in my profile.
 
-#SciFiBooks #Bookstagram
+#ThrillerBooks #SciFiBooks #Bookstagram
 ```
 
 **TikTok**
 
 ```text
-A city of 2,000 people needs water. Someone just gave away the last convoy’s route. Would you risk another one? Try the Kindle sample.
+Thirty buses full of civilians. Fresh tracks where the scouts saw no traffic. Your commander tells you to pull over. Do you?
 
 Sparrow by Dan English · ColonyX
 #BookTok #SciFiBooks
@@ -129,18 +133,20 @@ Sparrow by Dan English · ColonyX
 
 ## The silence
 
-Follow the tour with the sound of a system failing. The text works even with the sound off.
+Leave the soundtrack as it is. The gap after the first question is deliberate. Ask readers what noise they stopped noticing at home.
 
-<a href="../gift/silence.mp4"><img src="../gift/silence.jpg" width="230" alt="A blue reactor and underground corridor give way to a sudden loss of power in the settlement."></a>
+<a href="../gift/silence.mp4"><img src="../gift/silence.jpg" width="230" alt="The lights go out in an underground corridor. The hum cuts out. Two thousand people rely on the vents, and the vents have stopped. Blue emergency lights lead to a child’s toy rabbit."></a>
 
-[Reel · 12 seconds](../gift/silence.mp4) · [Reel cover](../gift/silence.jpg)
+[Reel · 16 seconds](../gift/silence.mp4) · [Reel cover](../gift/silence.jpg)
 
 **Facebook**
 
 ```text
-Try it tonight. Listen for the machine in your house that runs so often you forget it’s there. A refrigerator. A fan. The furnace.
+You can sleep through a fan running all night. Then the power goes out and you’re wide awake.
 
-Now imagine that sound is the only way you know a city of two thousand people can still breathe.
+That’s how Janet knows something is wrong. The fans she listens for move air for two thousand people underground.
+
+What sound in your house would you notice the instant it stopped?
 
 Sparrow by Dan English · ColonyX
 
@@ -150,20 +156,20 @@ Read a sample. https://www.amazon.com/dp/B0HTK7MTTF
 **Instagram**
 
 ```text
-Three years underground. You can sleep through the sound of the vents.
+Play this with the sound on.
 
-What wakes you up is the silence.
+Janet knows the sound of a sleeping city. She also knows how far it is from the couch to the children’s beds in the dark.
 
 Sparrow by Dan English · ColonyX
 Read the opening pages through the link in my profile.
 
-#SciFiBooks #Bookstagram
+#SciFiThriller #Bookstagram #SuspenseBooks
 ```
 
 **TikTok**
 
 ```text
-In an underground city, the sound that wakes you up is silence. A science fiction thriller. Read a sample on Kindle.
+Turn your sound on. You’re about to hear the exact moment two thousand people underground are in trouble.
 
 Sparrow by Dan English · ColonyX
 #BookTok #SciFiBooks
@@ -171,40 +177,45 @@ Sparrow by Dan English · ColonyX
 
 <a id="one-way"></a>
 
-## One way
+## Seventeen
 
-Use this as a hypothetical question. Let the replies suggest the next topic.
+Lead with Sophie’s voice. Save the detail about the boy in New York for a reply if someone asks why she wants to stay.
 
-<a href="../gift/one-way.mp4"><img src="../gift/one-way.jpg" width="230" alt="An evacuation crosses the desert. A rocket launches as the question “Would you go?” appears."></a>
+<a href="../gift/one-way.mp4"><img src="../gift/one-way.jpg" width="230" alt="Smoke rises over New York. A teenager’s parents put her on a flight off Earth. She asks to stay. The engines ignite as she wonders whether she will turn eighteen in time."></a>
 
-[Reel · 15 seconds](../gift/one-way.mp4) · [Reel cover](../gift/one-way.jpg)
+[Reel · 19 seconds](../gift/one-way.mp4) · [Reel cover](../gift/one-way.jpg)
 
 **Facebook**
 
 ```text
-Suppose your name made the passenger list. Someone you love says they’re staying.
+Sophie’s parents got her a seat on a ship leaving Earth forever. They think it’s the best thing they’ve ever done for her.
 
-You have until tomorrow to decide. What would you need to hear from them before you could leave?
+The boy she grew up with in New York couldn’t get a seat. When Sophie filed a petition to stay behind, she got a therapist.
+
+Now she’s rooting for a launch delay. Her eighteenth birthday is coming.
 
 Sparrow by Dan English · ColonyX
+
+Read a sample. https://www.amazon.com/dp/B0HTK7MTTF
 ```
 
 **Instagram**
 
 ```text
-You get a seat on a one-way flight off Earth. The person you love wants to stay.
+Her parents are counting down to launch. Sophie is counting down to her eighteenth birthday.
 
-What would you say to each other tonight?
+She needs one launch delay.
 
 Sparrow by Dan English · ColonyX
+Read the opening pages through the link in my profile.
 
-#SciFiBooks #Bookstagram
+#Bookstagram #DystopianBooks #SciFiBooks
 ```
 
 **TikTok**
 
 ```text
-Your seat is confirmed. The person you love says they’re staying. Would you still go?
+Your parents sign you up to leave Earth forever. You ask to stay. They get you a therapist. Your birthday wish? A launch delay.
 
 Sparrow by Dan English · ColonyX
 #BookTok #SciFiBooks

@@ -4,7 +4,7 @@ const {photos,orbit}=load('./albums.json')
 const {underground,keepsake}=load('../slides/posts.json')
 export const store={Kindle:'https://www.amazon.com/dp/B0HTK7MTTF',Paperback:'https://www.amazon.com/dp/B0HP8L5YHB','Apple Books':'https://books.apple.com/us/book/sparrow/id6847891972'}
 export const groups=[
- ['meet','Catch a reader’s attention','Open with one choice. Each short film gives someone a different reason to try the book.'],
+ ['meet','Four short films','Pick a story to watch. Each film has a cover and separate captions for Instagram, TikTok and Facebook.'],
  ['sample','Invite readers to try the book','Show the author, the world and the book itself. Give interested readers a direct way to sample it.'],
  ['share','Give readers something to share','Invite someone to name a place, start a discussion or nominate the book for a club.'],
  ['story','Follow up with a Story','Run the poll after Four names. Share the sample card the following day, while people still remember the question.']
@@ -29,22 +29,22 @@ function add(id,group,title,asset,alt,long,short,why,options={}){
  if(wide)post.captions={Facebook:post.captions.Facebook,Newsletter:short+sign+'\n'+store['Apple Books']}
  posts[id]=post
 }
-add('four-names','meet','Four names',16,'Four names are scratched on a stone. A train passes, rockets wait and a window looks down on Earth. Will David leave without Janet?',
-'Eric scratches four names into a rock in the New Mexico desert. His father is right there. So is his sister. His mother is hundreds of miles away.\n\nIf Janet misses the flight off Earth, should David take their children without her?',
-'There are four names on the rock. Only three members of the family are standing beside it.\n\nHow long would you wait for the fourth?',
-'Start here. Test the family story first. Use the same store and placement for Inside job.',{link:'Kindle',tiktok:'He included his mother’s name. She might never see it. Would you take the kids without her? Find the free sample on Kindle.'})
-add('inside-job','meet','Inside job',16,'Yellow buses race toward a dust storm. An explosion follows. The next shipment is water. Who knew the route?',
-'The ambush was too well timed. Someone knew exactly where to wait for the convoy.\n\nIn two days, another one has to leave Las Cruces. This time it’s carrying the water. Would you send it?',
-'Someone knew the route. Someone knew the hour. The next shipment is water.\n\nWhat do you change first?',
-'Compare with Four names on the same weekday. This time the danger comes from inside the mission.',{link:'Kindle',tiktok:'A city of 2,000 people needs water. Someone just gave away the last convoy’s route. Would you risk another one? Try the Kindle sample.'})
-add('silence','meet','The silence',12,'A blue reactor and underground corridor give way to a sudden loss of power in the settlement.',
-'Try it tonight. Listen for the machine in your house that runs so often you forget it’s there. A refrigerator. A fan. The furnace.\n\nNow imagine that sound is the only way you know a city of two thousand people can still breathe.',
-'Three years underground. You can sleep through the sound of the vents.\n\nWhat wakes you up is the silence.',
-'Follow the tour with the sound of a system failing. The text works even with the sound off.',{link:'Kindle',tiktok:'In an underground city, the sound that wakes you up is silence. A science fiction thriller. Read a sample on Kindle.'})
-add('one-way','meet','One way',15,'An evacuation crosses the desert. A rocket launches as the question “Would you go?” appears.',
-'Suppose your name made the passenger list. Someone you love says they’re staying.\n\nYou have until tomorrow to decide. What would you need to hear from them before you could leave?',
-'You get a seat on a one-way flight off Earth. The person you love wants to stay.\n\nWhat would you say to each other tonight?',
-'Use this as a hypothetical question. Let the replies suggest the next topic.',{tiktok:'Your seat is confirmed. The person you love says they’re staying. Would you still go?'})
+add('four-names','meet','Four names',16,'A child counts the days until Mom comes home. Rockets wait on the pad. The light catches the last of four names carved in stone. It reads Janet. Dad can send her one message.',
+'Janet went to Illinois to take care of her brother. She expects to be home in two weeks.\n\nThis morning her husband learned he has four days to get their children on the road to Houston. From there, they’re leaving Earth for good.\n\nHe has permission to send Janet one message. What’s the first sentence?',
+'Eric carved all four names into the rock. Dad had promised they’d wait for Mom.\n\nNow Dad gets one message to tell her the departure date has changed. Write his first line.',
+'Ask for the first line of David’s message. Let readers answer before you tell them what you would write.',{link:'Kindle',tiktok:'Your wife is due home in 14 days. You leave in 4. You’re allowed one message. What do you type first?',tags:'#Bookstagram #SciFiBooks #BookClubReads'})
+add('inside-job','meet','Mile 208',16,'Fresh tire tracks curve away through blowing sand. Thirty school buses head into a dust storm. At mile 208 the order comes to pull over. An explosion erupts behind the buses.',
+'The scout car reports an empty road. From the first of thirty school buses, Lieutenant Rizzo can see tire tracks turning off into the desert.\n\nHe calls it in. His commander wants every bus to pull over. Right here.\n\nYou’re sitting beside the driver. What do you tell him?',
+'The wind is filling in the tire tracks. Whoever turned off the road can’t be far away.\n\nThen the order comes to stop all thirty buses. Would you give that order to the driver?',
+'Post a week after Four names, at the same time. See which story sends more readers to the sample.',{link:'Kindle',tiktok:'Thirty buses full of civilians. Fresh tracks where the scouts saw no traffic. Your commander tells you to pull over. Do you?',tags:'#ThrillerBooks #SciFiBooks #Bookstagram'})
+add('silence','meet','The silence',16,'The lights go out in an underground corridor. The hum cuts out. Two thousand people rely on the vents, and the vents have stopped. Blue emergency lights lead to a child’s toy rabbit.',
+'You can sleep through a fan running all night. Then the power goes out and you’re wide awake.\n\nThat’s how Janet knows something is wrong. The fans she listens for move air for two thousand people underground.\n\nWhat sound in your house would you notice the instant it stopped?',
+'Play this with the sound on.\n\nJanet knows the sound of a sleeping city. She also knows how far it is from the couch to the children’s beds in the dark.',
+'Leave the soundtrack as it is. The gap after the first question is deliberate. Ask readers what noise they stopped noticing at home.',{link:'Kindle',tiktok:'Turn your sound on. You’re about to hear the exact moment two thousand people underground are in trouble.',tags:'#SciFiThriller #Bookstagram #SuspenseBooks'})
+add('one-way','meet','Seventeen',19,'Smoke rises over New York. A teenager’s parents put her on a flight off Earth. She asks to stay. The engines ignite as she wonders whether she will turn eighteen in time.',
+'Sophie’s parents got her a seat on a ship leaving Earth forever. They think it’s the best thing they’ve ever done for her.\n\nThe boy she grew up with in New York couldn’t get a seat. When Sophie filed a petition to stay behind, she got a therapist.\n\nNow she’s rooting for a launch delay. Her eighteenth birthday is coming.',
+'Her parents are counting down to launch. Sophie is counting down to her eighteenth birthday.\n\nShe needs one launch delay.',
+'Lead with Sophie’s voice. Save the detail about the boy in New York for a reply if someone asks why she wants to stay.',{link:'Kindle',tiktok:'Your parents sign you up to leave Earth forever. You ask to stay. They get you a therapist. Your birthday wish? A launch delay.',tags:'#Bookstagram #DystopianBooks #SciFiBooks'})
 add('underground','sample','Under the desert',underground,null,
 'If you drive across this part of New Mexico in 2126, you might miss a city of two thousand people. The first clues are the growing domes.\n\nFollow the stairs all the way down. The people in charge of keeping everyone alive start their day here.',
 'Swipe down a hundred steps beneath the New Mexico desert. The crops are upstairs. The city’s heartbeat is at the bottom.',

@@ -107,6 +107,7 @@ def check():
     extras = gift.keys() - reader.keys()
     for reel in ('silence','one-way','four-names','inside-job'):
         require({reel + '.mp4', reel + '.jpg'} <= extras, f'Missing reel or cover: {reel}')
+    require('Sparrow-Reels.zip' in extras, 'Missing reel handoff')
     pictures = {name for name in extras if re.fullmatch(r'Sparrow-0[1-5]-[A-Za-z0-9-]+[.]jpg', name)}
     orbit = {f'Sparrow-Orbit-{i:02}.jpg' for i in range(1, 5)}
     albums = {'Sparrow-Carousel.zip': pictures, 'Sparrow-Orbit.zip': orbit}
@@ -124,7 +125,19 @@ def check():
         if name.endswith('.zip'):
             with zipfile.ZipFile(path) as z:
                 require(z.testzip() is None, f'Corrupt archive: {name}')
-                if name == 'press/Sparrow-Press-Kit.zip':
+                if name == 'Sparrow-Reels.zip':
+                    code = gift['social.js'].read_text(encoding='utf-8')
+                    content = json.JSONDecoder().raw_decode(code.split('const campaign=', 1)[1])[0]
+                    films = [p for p in content['posts'].values() if p['reel']]
+                    require(len(films) == 4 and len(z.namelist()) == 12, name)
+                    for i, film in enumerate(films, 1):
+                        stem = f"{i:02d} " + film['title']
+                        base = stem + '/' + stem
+                        for ext, key in [('mp4', 'href'), ('jpg', 'thumb')]:
+                            require(z.read(base + '.' + ext) == gift[film[key]].read_bytes(), stem)
+                        text = z.read(base + '.txt').decode('utf-8')
+                        require(film['alt'] in text and all(c in text for c in film['captions'].values()), stem)
+                elif name == 'press/Sparrow-Press-Kit.zip':
                     for image in ('Dan-English.jpg', 'Sparrow-Dan-English.png'):
                         require(z.read(image) == reader['press/' + image].read_bytes(), image)
                 else:

@@ -60,7 +60,7 @@
  }
  const form=$('numbers')
  const fields=all('#numbers input')
- const names=['Four names','Inside job']
+ const names=['Four names','Mile 208']
  const pct=r=>r==null?'No rate yet':(100*r).toLocaleString('en-US',{maximumFractionDigits:2})+'%'
  function compare(){
    const rows=names.map((name,i)=>{

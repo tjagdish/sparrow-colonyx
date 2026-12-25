@@ -1,11 +1,15 @@
-# Two ways into Sparrow
+# Previous family and convoy cuts
+
+This folder preserves the earlier experiments. The four current exports, story copy, sound mix and rebuild instructions are in [the portrait editor](../reels/README.md). The original notes below pertain to the superseded edits.
+
+## Two ways into Sparrow
 
 Start with one short on the channel where readers already answer Dan. Give them a way to read a sample on the same device. Test the other short with the same link placement and a similar posting window. The clips run for 16 seconds each. Both end on the actual book cover.
 
 | Film | File | Poster | Reader question |
 | --- | --- | --- | --- |
-| Four names | [MP4](../../gift/four-names.mp4) | [JPG](../../gift/four-names.jpg) | What would a parent do? |
-| Inside job | [MP4](../../gift/inside-job.mp4) | [JPG](../../gift/inside-job.jpg) | What would a mission leader risk? |
+| Four names | [MP4](export/four-names.mp4) | [JPG](export/four-names.jpg) | What would a parent do? |
+| Inside job | [MP4](export/inside-job.mp4) | [JPG](export/inside-job.jpg) | What would a mission leader risk? |
 
 ## Four names
 

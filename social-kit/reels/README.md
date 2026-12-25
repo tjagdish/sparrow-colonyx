@@ -1,80 +1,46 @@
-# Two vertical films for Sparrow
+# Sparrow in portrait
 
-You can post either film on its own. Each MP4 contains the full sound mix, story text, title and author credit. The matching JPEG is the cover. Both are 1080 × 1920 in portrait format.
+[Watch the four films](https://tjagdish.github.io/sparrow-colonyx/social.html) or [save the set](../../gift/Sparrow-Reels.zip). Each folder in the ZIP contains a video, a matching cover and a text file with three caption options and a visual description. Dan can use one without posting the others.
 
-| Film | Use this file | Length | Cover |
-| --- | --- | --- | --- |
-| One way | `one-way.mp4` | 15 seconds | `one-way.jpg` |
-| The silence | `silence.mp4` | 12 seconds | `silence.jpg` |
+| Film | Duration | Creative direction |
+| --- | --- | --- |
+| [Four names](../../gift/four-names.mp4) | 16 s | Two dates from a child’s point of view. Let the reader write Dad’s first line. |
+| [Mile 208](../../gift/inside-job.mp4) | 16 s | Follow the tracks, find the buses, hear the order. Leave the instant of the blast clear. |
+| [The silence](../../gift/silence.mp4) | 16 s | Cut the room tone after the question. The child’s rabbit is the last thing we see before the book. |
+| [Seventeen](../../gift/one-way.mp4) | 18⅔ s | The delay Sophie wants for her birthday. The last shot returns to the city she wants to keep. |
 
-Start with **One way** if you want a conversation. **The silence** gives readers a taste of living inside Sparrow. The gallery offers the finished files and suggested captions. [The posting notes](research.md) explain what to try next.
+These are promotional adaptations told from the characters’ points of view. Avoid presenting them as book excerpts. The convoy at mile 208 is carrying civilians. The earlier attack on the resupply route is a different incident.
 
-## One way
+## Make a new cut
 
-Smoke rises above a flooded city. A spacecraft turns over the edge of Earth. The lettering clears as the engines lift the transporter, then a question appears in the opening beside it.
-
-> You have a seat on a flight off Earth. The person you love is staying. There’s no going back. Would you go?
-
-Suggested caption
-
-> You have a seat on a one-way flight off Earth. The person you love is staying. Do you board?
->
-> Sparrow by Dan English · Book one of ColonyX
->
-> #BookTok #ScienceFiction #SpaceBooks
-
-Cover description
-
-> A rocket climbs through the clouds past a pale sun. Beside it are the words “Would you go?”
-
-## The silence
-
-A blue reactor glows underwater. The camera descends an elevator shaft. One by one, lights shut off down a long hallway. The ventilation noise cuts out. Blue emergency strips light the floor.
-
-> Three years underground. Every night, the vents hum you to sleep. This morning, silence.
-
-Suggested caption
-
-> Three years underground and you’ve learned to sleep through the hum of the air vents. Then one morning the hum stops. How long would it take you to notice?
->
-> Sparrow by Dan English · Book one of ColonyX
->
-> #BookTok #SciFiBooks #DystopianFiction
-
-Cover description
-
-> A blue reactor glows at the bottom of a pool. The words read “Three years underground.”
-
-Both films close on the Sparrow emblem, the title, “A ColonyX Novel” and “Dan English.” The story text is written for these videos. It paraphrases an experience or asks the reader to imagine a choice. It should be shared as promotional copy, outside quotation marks.
-
-## Make another edit
-
-Run these commands from the repository root with Node.js 20 or newer, npm, FFmpeg with libx264, and ffprobe. Dependency installation needs internet access. The renderer then works locally.
+Install Node 20 or later, FFmpeg with libx264, and unzip. From the repository root run
 
 ```sh
 cd social-kit/reels
-npm ci --ignore-scripts
+npm ci
+npm run proof
 npm run render
 ```
 
-The results go to `export/` and overwrite matching names in that directory. To review another version without changing these exports, set `REEL_OUT` to an empty folder. Relative output paths start at `social-kit/reels/`.
+Add one or more file stems to work on selected films, e.g. `npm run render -- one-way`. All inputs are in this checkout. No stock accounts, manuscript, external render farm or new full-length movie render are required. Temporary frames go into `work/portrait`. Proof sheets, MP4s and cover images go to `export`. The scripts leave the gallery alone.
+
+Use [cinema.mjs](cinema.mjs) to change the shot order, title timing, crops, book finish and four sound mixes. The shot in/out indices refer to 24 fps source frames. Cuts, captions and cover selections use a 30 fps timeline. A vertical bar creates a line break. Test the opening with the sound off, then check the blackout and the convoy blast with sound. Captions are burned in. The final files are 1080 × 1920 H.264 with 48 kHz stereo AAC.
+
+- Film plates come from [the trailer](../../production/out/reprise/parts/) and the clean footage in [media](media/). The production score and effects are in [film/audio](../../production/film/audio/).
+- Open [hardback.blend](hardback.blend) in Blender 5.3 to edit the cover reveal. Frames 0–59 run at 24 fps. The cover is packed. The binding is a visual mockup. Render to transparent 760 × 1040 PNGs named `frame-000.png` through `frame-059.png`. Run `zip -j -0 media/book.zip renders/frame-*.png` from this folder. The compositor reads that archive. To rebuild the model itself, run `python bake-book.py` in a Python environment with bpy 5.3.1. This replaces the local Blender project, so keep any edits separately.
+- [tracks.cpp](tracks.cpp) builds the windblown sand shot in 3D. Its first lines give the compiler and FFmpeg commands. Copy the resulting `tracks.mp4` into `media/`. The animated route diagram is an illustration in the compositor.
+- The older `render.mjs` files here and in `../shorts` are retained for reference. They reproduce the earlier edits.
+
+## Update the handoff
+
+Copy approved MP4 and JPEG pairs from `export` to `../../gift`. The original file stems preserve old links. Change public titles and captions in [posts.mjs](../plan/posts.mjs). From the repository root run
 
 ```sh
-REEL_OUT=proofs npm run proof
-REEL_OUT=variant node render.mjs one-way
-REEL_OUT=variant node render.mjs silence
+node social-kit/plan/build.mjs ../../review/campaign
+cp review/campaign/social.{html,css,js} gift/
+python3 social-kit/plan/pack.py
+python3 -B verify.py --edited
+python3 -B build.py --gift
 ```
 
-The `recipes` object in `render.mjs` controls the captions, cover and credits. Each cue gives the first frame, end frame, vertical center, type size, lines, shading strength, delay between lines and an optional style. The first frame counts as zero. The end frame belongs to the next cue.
-
-- To test a stronger opening, edit the first cue and leave the rest intact. If you change the question, check the cover and suggested caption too.
-- For a different scene, replace the corresponding text-free picture track. Use the same duration and 30 fps with square pixels. A full replacement should keep the final fade into the book artwork.
-- The WAV files are separate 48 kHz stereo effects mixes. They came from the film’s original effects track, including relay clicks, circulating air, water and engines. No score or speech is present.
-- The renderer reads `site/fonts/{dm,news}.woff2` and `site/media/{bird.webp,wordmark.webp,dawn.jpg,stars.webp}`. Set `SPARROW_SITE` to another site folder if you move the recipe.
-- Keep the social files in the author kit. Review the MP4 and its cover before replacing any gallery assets. A social edit is independent of the reader website and the full trailer.
-
-## Checking the result
-
-The renderer verifies frame counts, size, format and audio length. Watch at phone size with sound, then again on mute. Confirm that the platform preview leaves the lettering clear of the controls.
-
-Both supplied exports decoded fully at 30 fps with stereo AAC. The levels measured approximately −16 LUFS. **The silence** deliberately goes almost black for a third of a second as the main lights fail. Its audio drops out from about 6.8 to 8.6 seconds. Let that pause stand.
+Check the [post sheet](../POSTS.md) against any changes. Bump the shared asset version in the gallery template and builder on subsequent releases. The gift page accepts a direct link using a film’s filename without its extension after the hash, e.g. `social.html#one-way`. It waits for a tap. A reader-only build omits all of these materials.
