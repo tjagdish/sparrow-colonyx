@@ -1,0 +1,17 @@
+"""The names a boy scratched into the stone (ch 90), as depth: every stroke is gone over four to six times with the point of another rock, pressing harder in the middle. -> site/names_depth.npy (0..1), site/names_fresh.png (where the rock is newly broken)"""
+import re, random, numpy as np; from scipy.ndimage import gaussian_filter as gf; from PIL import Image
+src = open('film/last.py').read(); G = eval('dict(' + re.search(r"    G = dict\((.*)\)\n", src).group(1) + ')'); NM = eval(re.search(r"for name, x0, y0, h_, sl in (\(\(.*?\)\)):", src).group(1)); H, W = 1500, 2400; q = random.Random(8); n = np.random.default_rng(8); D = np.zeros((H, W), np.float32)
+wob = np.stack([gf(n.standard_normal((H // 4, W // 4)), 5) for _ in range(2)]); wob = np.stack([np.asarray(Image.fromarray(w.astype(np.float32)).resize((W, H), Image.BICUBIC)) for w in wob]); wob /= wob.std(); fine = gf(n.standard_normal((H, W)), 1.7); fine /= fine.std(); mid = gf(n.standard_normal((H, W)), 5); mid /= mid.std()
+def scratch(P, w0, dep):
+    P = np.array(P); d = np.hypot(*np.diff(P, axis=0).T); s = np.r_[0, np.cumsum(d)]; L = s[-1]; t = np.linspace(0, L, max(6, int(L / 9))); X = np.stack([np.interp(t, s, P[:, i]) for i in (0, 1)], 1); u = t / L; j = np.cumsum(n.normal(0, .55, X.shape), 0); j -= np.outer(u, j[-1]); X = X + j; pr = np.clip(np.minimum(u / .10 + .25, (1 - u) / .16 + .15), 0, 1) * (1 + .16 * np.sin(u * L / 23 + q.random() * 6)); m = w0 + 8; x0, y0 = np.maximum((X.min(0) - m).astype(int), 0); x1, y1 = np.minimum((X.max(0) + m).astype(int) + 1, (W, H)); yy, xx = np.mgrid[y0:y1, x0:x1].astype(np.float32); xx = xx + wob[0][y0:y1, x0:x1] * 1.5; yy = yy + wob[1][y0:y1, x0:x1] * 1.5; best = np.zeros(xx.shape, np.float32)
+    for (ax, ay), (bx, by), pa, pb in zip(X, X[1:], pr, pr[1:]):
+        i0, i1, j0, j1 = [int(v) for v in (max(min(ay, by) - m - y0, 0), max(ay, by) + m - y0 + 1, max(min(ax, bx) - m - x0, 0), max(ax, bx) + m - x0 + 1)]; a, b = xx[i0:i1, j0:j1], yy[i0:i1, j0:j1]; vx, vy = bx - ax, by - ay; k = np.clip(((a - ax) * vx + (b - ay) * vy) / (vx * vx + vy * vy + 1e-6), 0, 1); r = np.hypot(a - ax - k * vx, b - ay - k * vy); p = pa + (pb - pa) * k; best[i0:i1, j0:j1] = np.maximum(best[i0:i1, j0:j1], dep * p * np.clip(1 - r / (w0 * (.55 + .45 * p)), 0, 1))
+    D[y0:y1, x0:x1] = np.maximum(D[y0:y1, x0:x1], best) * .86 + np.minimum(D[y0:y1, x0:x1], best) * .30
+for name, x0, y0, h_, sl in NM:
+    x = x0
+    for ch in name:
+        wd = max(pt[0] for st in G[ch] for pt in st)
+        for st in G[ch]:
+            for k in range(q.randint(4, 6)): ox, oy = q.gauss(0, 3.0), q.gauss(0, 3.0); e = q.uniform(-.02, .05); pts = [(x + px * h_ + ox + q.gauss(0, 2.4), y0 + py * h_ + (x - x0) * sl + oy + q.gauss(0, 2.4)) for px, py in st]; a, b = np.array(pts[-2]), np.array(pts[-1]); pts[-1] = tuple(b + (b - a) * e); scratch(pts, q.uniform(8, 15), q.uniform(.55, 1.0))
+        x += (wd + .20) * h_
+D = np.clip(D, 0, 1.15); m = D > .03; D = D * (1 + .16 * fine + .14 * mid) * m; ed = gf(m.astype(np.float32), 4); chip = np.clip((mid - 1.35) * .55, 0, .5) * (ed > .10) * (ed < .75); D = gf(np.maximum(D, chip), .8); np.save('site/names_depth.npy', D.astype(np.float16)); f = np.clip(D * 2.6, 0, 1) * (.86 + .14 * np.clip(fine, -1, 1)); dust = np.clip(gf(m.astype(np.float32), 15) * .55 * (1 + .7 * mid), 0, .30); Image.fromarray((np.clip(np.maximum(f, dust), 0, 1) * 255).astype(np.uint8)).save('site/names_fresh.png'); print('depth max', D.max().round(2))

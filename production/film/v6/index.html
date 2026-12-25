@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Sparrow · A ColonyX Novel by Dan English</title>
+<link rel="icon" href="./mark.png" type="image/png">
+<link rel="preload" as="image" href="./dawn.jpg">
+<style>
+:root{color-scheme:dark;background:#000;font:500 15px/1.25 'Avenir Next',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#f8f6f2}
+*{box-sizing:border-box}
+body,h1,p{margin:0}
+body{overflow:hidden;overscroll-behavior:none;-webkit-font-smoothing:antialiased}
+button,input{color:inherit;font:inherit;touch-action:manipulation;cursor:pointer}
+button{appearance:none;border:none;background:none;display:inline-flex;align-items:center;justify-content:center;padding:0;-webkit-tap-highlight-color:transparent}
+button:focus-visible,input:focus-visible{outline:2px solid #fde5c9;outline-offset:5px}
+button:hover{color:white}
+svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+svg .solid{fill:currentColor;stroke:none}
+[hidden]{display:none!important}
+main{width:100%;height:100vh;height:100dvh;position:relative;overflow:hidden;background:#000;user-select:none;-webkit-user-select:none}
+main.clean{cursor:none}
+#feature{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100%;height:100%;max-width:240vh;max-width:240dvh;object-fit:contain;background:#000;display:block;cursor:inherit}
+@media(min-aspect-ratio:16/9){#feature{object-fit:cover}}
+#cover{position:absolute;inset:0;overflow:hidden;display:grid;isolation:isolate;place-items:center;background:#03050b}
+#cover::before{position:absolute;content:"";z-index:-1;left:0;right:0;top:0;bottom:0;background:url(./dawn.jpg) 50% 73.7% / cover no-repeat}
+#cover::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(0deg,rgba(0,2,5,.94) 0%,rgba(0,1,6,.49) 11%,transparent 26%);pointer-events:none}
+#nameplate{position:absolute;mix-blend-mode:screen;width:100%;top:33%;transform:translateY(-50%);display:flex;align-items:center;flex-direction:column;text-align:center}
+#bird{display:block;width:min(13vw,20vh);mix-blend-mode:screen;pointer-events:none}
+h1{margin-top:2.1vh;mix-blend-mode:screen;width:min(61vw,100vh);line-height:0}
+h1 img{width:100%;display:block;pointer-events:none}
+.signature{font-size:clamp(10px,min(1.13vw,1.92vh),28px);letter-spacing:.48em;padding-left:.48em;text-transform:uppercase;color:#e0dedd;font-weight:500;margin-top:2.9vh;text-shadow:0 1px 16px #000}
+.signature strong{font-size:1.4em;display:block;letter-spacing:.37em;padding-left:.03em;font-weight:500;margin-top:.92em;color:#fff}
+#front{display:flex;align-items:center;position:absolute;bottom:max(6.3%,calc(env(safe-area-inset-bottom) + 18px));gap:17px;flex-direction:column}
+#start{gap:14px;padding:8px 14px;min-height:50px;white-space:nowrap;font-size:clamp(14px,1.22vw,22px);letter-spacing:.03em;text-shadow:0 1px 10px #000}
+.circle{border-radius:50%;border:1px solid #fff9;width:clamp(42px,3.4vw,66px);aspect-ratio:1;display:grid;place-items:center;background:#0708084d;transition:background .2s ease,border-color .2s ease,color .2s ease}
+.circle svg{width:42%;height:42%;margin-left:6%}
+#start:hover .circle,#start:focus-visible .circle{border-color:white;background:#fff;color:#141619}
+kbd{display:inline-block;border:1px solid #ffffff7a;padding:.12em .62em .17em;margin:0 .14em;border-radius:5px;font:inherit;letter-spacing:.025em;line-height:1.25;background:#06090a66}
+#spec{text-transform:uppercase;font-size:clamp(10px,.77vw,15px);letter-spacing:.23em;word-spacing:.2em;color:#e0e0e0cc;font-variant-numeric:tabular-nums}
+#spec span{color:#fff9;padding:0 .36em}
+.touch{display:none}
+#cover.done{animation:quiet 1.75s .65s both}
+@keyframes quiet{from{opacity:0}to{opacity:1}}
+#wide{position:absolute;top:max(calc(env(safe-area-inset-top) + 8px),2.5vh);right:max(calc(env(safe-area-inset-right) + 10px),2.5vw);width:48px;height:48px;border-radius:50%;opacity:.77}
+#wide:hover{opacity:1;background:#fff1}
+#bar{position:absolute;inset:auto 0 0;padding:58px max(3vw,env(safe-area-inset-right),20px) max(2vh,env(safe-area-inset-bottom),12px) max(3vw,env(safe-area-inset-left),20px);background:linear-gradient(transparent,#000d);display:flex;gap:16px;align-items:center;transition:opacity .25s ease}
+#bar button{flex:none;width:38px;height:42px;color:#eee}
+#bar button:hover{color:white}
+#bar input{height:26px;appearance:none;background:none;flex:1;min-width:20px;margin:0;--track:linear-gradient(to right,#fff var(--at),#ffffff48 var(--at))}
+#bar input::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:var(--track)}
+#bar input::-webkit-slider-thumb{appearance:none;background:#fff;margin-top:-4px;width:11px;height:11px;border-radius:50%}
+#bar input::-moz-range-track{height:3px;background:var(--track)}
+#bar input::-moz-range-thumb{border:none;background:#fff;width:11px;height:11px;border-radius:50%}
+#clock,#length{font:500 13px/1.2 -apple-system,BlinkMacSystemFont,sans-serif;font-variant-numeric:tabular-nums;color:#fff;white-space:nowrap}
+#length{color:#ccc}
+.clean #bar{opacity:0;pointer-events:none}
+#alert{position:absolute;top:63%;left:5%;right:5%;text-align:center;font-size:14px;line-height:1.5;pointer-events:none}
+#alert span{padding:.5em 1em;background:#000c;display:inline-block}
+@media(pointer:coarse),(max-width:580px){.touch{display:inline}.keys{display:none}}
+@media(max-aspect-ratio:1/1){
+ #nameplate{top:36%}#bird{width:27vw}h1{width:88vw;margin-top:2.6vh}
+ .signature{font-size:clamp(9px,2.56vw,17px);letter-spacing:.39em;margin-top:3.2vh}
+ .signature strong{margin-top:1.15em}
+ #front{bottom:max(6%,calc(env(safe-area-inset-bottom) + 16px));gap:12px}
+ #cover::after{background:linear-gradient(transparent 73%,#0008 86%,#000f 100%)}
+ #start{font-size:16px}
+}
+@media(max-width:650px){#bar{gap:6px;padding-inline:12px}#bar button{width:34px}#length{display:none}#bar input{margin:0 5px}}
+@media(max-height:520px) and (orientation:landscape){
+ #nameplate{top:32%}#front{gap:0;bottom:max(2%,env(safe-area-inset-bottom))}#start{min-height:40px;font-size:14px}.circle{width:34px}
+ #spec{display:none}.signature{font-size:9px;margin-top:2vh}.signature strong{margin-top:.6em}
+ #bar{padding-top:14px;padding-bottom:max(4px,env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0">
+<defs>
+<symbol id="go" viewBox="0 0 24 24"><path class="solid" d="M5 3Q5 1 7 2L22 11Q23.7 12 22 13L7 22Q5 23 5 21Z"/></symbol>
+<symbol id="stop" viewBox="0 0 24 24"><path class="solid" d="M5 3H10V21H5ZM14 3H19V21H14Z"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M2 9H6L11 5V19L6 15H2ZM15 8A6 6 0 0 1 15 16M18 5A10 10 0 0 1 18 19"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M2 9H6L11 5V19L6 15H2ZM16 9L22 15M16 15L22 9"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></symbol>
+<symbol id="reduce" viewBox="0 0 24 24"><path d="M4 9H9V4M15 4V9H20M20 15H15V20M9 20V15H4"/></symbol>
+</defs>
+</svg>
+<main id="screen" aria-label="Sparrow private screening">
+<video id="feature" preload="metadata" playsinline disablepictureinpicture disableremoteplayback src="./Sparrow-4K.mp4" aria-label="Sparrow by Dan English, book trailer"></video>
+<section id="cover" aria-label="Title">
+ <div id="nameplate">
+   <img id="bird" src="./mark.png" alt="">
+   <h1><img src="./sparrow.png" alt="Sparrow"></h1>
+   <p class="signature">A ColonyX Novel<strong>Dan English</strong></p>
+ </div>
+ <div id="front">
+   <button id="start" aria-label="Play trailer" aria-keyshortcuts="Space Enter"><span class="circle"><svg aria-hidden="true"><use href="#go"/></svg></span><span class="keys">Press <kbd>Space</kbd> to play</span><span class="touch">Play trailer</span></button>
+   <p id="spec">4K UHD <span>·</span> 1:36</p>
+ </div>
+ <button id="wide" aria-label="Enter full screen" title="Full screen (F)"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+</section>
+<div id="bar" role="group" aria-label="Playback" hidden>
+ <button id="toggle" aria-label="Play" aria-keyshortcuts="Space"><svg aria-hidden="true"><use href="#go"/></svg></button>
+ <span id="clock">0:00</span>
+ <input id="seek" aria-label="Position" type="range" min="0" max="96" step=".04" value="0" style="--at:0%">
+ <span id="length">1:36</span>
+ <button id="volume" aria-label="Mute" title="Mute (M)"><svg aria-hidden="true"><use href="#sound"/></svg></button>
+ <button id="full" aria-label="Enter full screen" title="Full screen (F)"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+</div>
+<div id="alert" role="status" hidden><span></span></div>
+</main>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), screenArea=$('#screen'),cover=$('#cover'),v=$('#feature'),seek=$('#seek'),bar=$('#bar');
+let idle,started=false,dragging=false;
+const time=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+function displayButton(sel,label,icon){
+  const el=$(sel);el.setAttribute('aria-label',label);el.querySelector('use').setAttribute('href','#'+icon);
+}
+function alertText(msg){$('#alert span').textContent=msg;$('#alert').hidden=!msg}
+function restore(){
+  clearTimeout(idle);screenArea.classList.remove('clean');
+  if(!v.paused&&!dragging&&started) idle=setTimeout(()=>{if(!v.paused&&!dragging)screenArea.classList.add('clean')},2100);
+}
+function progress(){
+  let d=Number.isFinite(v.duration)?v.duration:96;
+  seek.max=d;if(!dragging)seek.value=v.currentTime;
+  seek.style.setProperty('--at',(100*seek.value/d)+'%');
+  seek.setAttribute('aria-valuetext',time(+seek.value)+' of '+time(d));
+  $('#clock').textContent=time(+seek.value);$('#length').textContent=time(d);
+}
+function begin(){
+  if(v.ended||cover.classList.contains('done'))v.currentTime=0;
+  alertText('');
+  const attempt=v.play();
+  if(attempt)attempt.catch(e=>{
+    if(e.name!=='AbortError')alertText('Couldn’t start the film. Keep Sparrow-4K.mp4 beside index.html and try again.');
+  });
+}
+function press(){if(!started||v.paused)begin();else v.pause()}
+function ended(){
+  started=false;restore();bar.hidden=true;cover.hidden=false;cover.classList.add('done');
+  $('#start .keys').innerHTML='Press <kbd>Space</kbd> to replay';$('#start .touch').textContent='Replay';
+  $('#start').setAttribute('aria-label','Replay');
+  $('#start').focus({preventScroll:true});
+}
+function playing(){
+  if(v.paused||v.ended)return;
+  started=true;cover.hidden=true;bar.hidden=false;cover.classList.remove('done');alertText('');
+  displayButton('#toggle','Pause','stop');
+  clearTimeout(idle);screenArea.classList.add('clean');
+}
+function fullscreenState(){
+  const active=document.fullscreenElement||document.webkitFullscreenElement;
+  for(const s of ['#wide','#full'])displayButton(s,active?'Exit full screen':'Enter full screen',active?'reduce':'expand');
+}
+async function fullscreen(){
+  try{
+    if(document.fullscreenElement)await document.exitFullscreen();
+    else if(document.webkitFullscreenElement)document.webkitExitFullscreen();
+    else if(screenArea.requestFullscreen)await screenArea.requestFullscreen();
+    else if(screenArea.webkitRequestFullscreen)screenArea.webkitRequestFullscreen();
+    else if(started&&v.webkitEnterFullscreen)v.webkitEnterFullscreen();
+  }catch(e){restore()}
+}
+function mute(){v.muted=!v.muted;restore()}
+if(!screenArea.requestFullscreen&&!screenArea.webkitRequestFullscreen){$('#wide').hidden=true;if(!v.webkitEnterFullscreen)$('#full').hidden=true}
+$('#start').onclick=begin;$('#toggle').onclick=press;$('#volume').onclick=mute;
+$('#wide').onclick=fullscreen;$('#full').onclick=fullscreen;v.onclick=press;
+v.addEventListener('playing',playing);
+v.addEventListener('pause',()=>{displayButton('#toggle','Play','go');restore()});
+v.addEventListener('ended',ended);
+v.addEventListener('loadedmetadata',progress);
+v.addEventListener('timeupdate',progress);
+v.addEventListener('volumechange',()=>displayButton('#volume',v.muted?'Unmute':'Mute',v.muted?'mute':'sound'));
+v.addEventListener('error',()=>alertText('The film is unavailable. Keep Sparrow-4K.mp4 in the same folder as this page.'));
+seek.onpointerdown=()=>{dragging=true;restore()};
+window.addEventListener('pointerup',()=>{if(dragging){dragging=false;restore()}});
+seek.oninput=()=>{v.currentTime=Number(seek.value);progress();restore()};
+for(const e of ['fullscreenchange','webkitfullscreenchange'])document.addEventListener(e,fullscreenState);
+for(const e of ['pointermove','pointerdown','focusin'])screenArea.addEventListener(e,restore);
+window.addEventListener('pagehide',()=>v.pause());
+document.addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey)return;
+  if(e.code==='Space'||e.key===' '){e.preventDefault();if(!e.repeat)press();return}
+  if(e.key==='Enter'&&!e.target.closest('button,input')){e.preventDefault();if(!e.repeat)press();return}
+  if(e.key.toLowerCase()==='f'){if(!e.repeat)fullscreen();return}
+  if(!started)return;
+  if(e.key.toLowerCase()==='m'){if(!e.repeat)mute();return}
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+     e.preventDefault();v.currentTime=Math.min(v.duration,Math.max(0,v.currentTime+(e.key==='ArrowRight'?5:-5)));restore()
+  }
+});
+</script>
+</body>
+</html>

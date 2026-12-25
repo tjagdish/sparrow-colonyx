@@ -1,0 +1,15 @@
+"""sim_fire.py <name> <resolution> <last frame> : a real gas simulation (Mantaflow), saved as OpenVDB for the shots to load. name: depot | test"""
+import bpy, sys, os, math, time, random
+W = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); name, res, last = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]); D = f'{W}/out/film/sim/{name}'; os.makedirs(D, exist_ok=True); r = random.Random(5)
+bpy.ops.wm.read_factory_settings(use_empty=True); s = bpy.context.scene; s.frame_start = 1; s.frame_end = last; s.render.fps = 24
+def cube(n, lo, hi): bpy.ops.mesh.primitive_cube_add(size=1, location=[(a + b) / 2 for a, b in zip(lo, hi)]); o = bpy.context.object; o.name = n; o.scale = [b - a for a, b in zip(lo, hi)]; bpy.ops.object.transform_apply(location=False, scale=True); return o
+# one fire, about 30 m across at the foot and 75 m of column, at 1/10 scale so the solver's own units behave
+dom = cube('dom', (-2.7, -2.1, 0), (3.6, 2.1, 7.6)); m = dom.modifiers.new('f', 'FLUID'); m.fluid_type = 'DOMAIN'; d = m.domain_settings; d.domain_type = 'GAS'; d.resolution_max = res; d.cache_directory = D; d.cache_type = 'ALL'; d.cache_data_format = 'OPENVDB'; d.cache_frame_start = 1; d.cache_frame_end = last
+d.use_adaptive_timesteps = True; d.timesteps_max = 3; d.timesteps_min = 1; d.cfl_condition = 5; d.vorticity = .28; d.alpha = .6; d.beta = 2.6; d.burning_rate = .55; d.flame_smoke = 1.3; d.flame_vorticity = .55; d.flame_ignition = 1.4; d.flame_max_temp = 3.2; d.flame_smoke_color = (.05, .045, .04); d.use_dissolve_smoke = True; d.dissolve_speed = 90; d.use_noise = False; d.time_scale = .85; d.openvdb_cache_compress_type = 'ZIP'
+for k in ('x_min', 'x_max', 'y_min', 'y_max', 'z_min', 'z_max'): setattr(d, 'use_collision_border_' + {'x_min': 'left', 'x_max': 'right', 'y_min': 'front', 'y_max': 'back', 'z_min': 'bottom', 'z_max': 'top'}[k], k == 'z_min')
+for i, (x, y, w, h) in enumerate(((-1.15, .1, .52, .22), (-.35, -.15, .60, .26), (.45, .12, .58, .24), (1.15, -.05, .46, .20))):
+    o = cube(f'burn{i}', (x - w / 2, y - .42, .42), (x + w / 2, y + .42, .42 + h)); q = o.modifiers.new('f', 'FLUID'); q.fluid_type = 'FLOW'; f = q.flow_settings; f.flow_type = 'BOTH'; f.flow_behavior = 'INFLOW'; f.fuel_amount = 1.15; f.temperature = 1.6; f.density = .35; f.surface_distance = .6; f.use_initial_velocity = True; f.velocity_coord = (.10, 0, .55)
+    t = bpy.data.textures.new(f't{i}', 'CLOUDS'); t.noise_scale = .28; f.use_texture = True; f.noise_texture = t; f.texture_size = 1.0; t.contrast = 1.7
+    for fr, v in ((1, 0), (last, 6.0)): f.texture_offset = v; f.keyframe_insert('texture_offset', frame=fr)
+bpy.ops.object.effector_add(type='WIND', location=(-4, 0, 2), rotation=(0, math.radians(90), 0)); bpy.context.object.field.strength = .55; bpy.ops.object.effector_add(type='TURBULENCE', location=(0, 0, 2)); bpy.context.object.field.strength = 1.3; bpy.context.object.field.size = .8
+bpy.context.view_layer.objects.active = dom; dom.select_set(True); t0 = time.time(); print(bpy.ops.fluid.bake_all(), round(time.time() - t0), 's'); print(sorted(os.listdir(D)), len(os.listdir(D + '/data')) if os.path.isdir(D + '/data') else None)

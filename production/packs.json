@@ -1,0 +1,1992 @@
+{
+  "textures": {
+    "bytes": 388436774,
+    "sha256": "f2174c078578993938ec775761313bb42f6df7eb58a7c3540f8460ebaf7d4455",
+    "files": {
+      "site/body_col.png": [
+        2874835,
+        "249284a8dc67e4574caa6f7b2bde968b443874c5215eb00f72ad79b2f7a83529"
+      ],
+      "site/body_hgt.png": [
+        951756,
+        "65d16c97aaca4ce5f35a0ffef749689e5319dc9e3f9240e0685b79178507b21b"
+      ],
+      "site/body_rgh.png": [
+        683838,
+        "a380bc3c5c7bf53ec719f578fc0554b6cd69bb8a6325ab5768533b94c713f6fc"
+      ],
+      "site/boxes.txt": [
+        312,
+        "e75be80205d698454b508da00db9cf89a6761b6ca90e4daab480a26a2becb8e7"
+      ],
+      "site/core93.png": [
+        56619,
+        "54c63a72ba7dbf30bee3714966bf112e92fcae75b8c56442a7ce29ba55d2517d"
+      ],
+      "site/core94.png": [
+        48450,
+        "c95ef5417cfae71b8d53ed094288faa27395593d4eca5d266339ce3da9a23c01"
+      ],
+      "site/core95.png": [
+        51961,
+        "ee9b54d31274fbdaf01cd85384f1e46b72d4765290a6f10d750cf5090af2db54"
+      ],
+      "site/covers/New-Sparrow-Cover-2.png": [
+        2347522,
+        "90321ba87e732b517e7f66fa800527738223da7596431e230c1c56abc73ade28"
+      ],
+      "site/covers/Sparrow-Emblem-only.png": [
+        2460075,
+        "a00a5f6fb9b030abc760e4aad89765c4318d954fd73f4dc73d3d5aa36fff10ab"
+      ],
+      "site/dem_far.npy": [
+        4000128,
+        "7f49446e09ce8c3ad3aa2bef53d34aaf2a553aecbba44b7bb90ccc6da0ffc907"
+      ],
+      "site/dem_far.tif": [
+        4195937,
+        "76f61aaa748eb361fcd3bf925ae43e530d61d5fcc2ccde7633694602cd05d378"
+      ],
+      "site/dem_mid.npy": [
+        4000128,
+        "264582cd85c3d9d438dfe1c17250259b56874cc7974937a2195c5537983b2088"
+      ],
+      "site/dem_mid.tif": [
+        4195937,
+        "e65b7997538a0b6b82bb0b07bc32880554b3eb43bed538f0e401d9beb8521df4"
+      ],
+      "site/dem_near.npy": [
+        4000128,
+        "e4a70502fe1e6244d58d1309d93e106a25b7d72b1a255283bdb0ad22f82dffa0"
+      ],
+      "site/dem_near.tif": [
+        4195937,
+        "e81d60394f017589d2ea73b588357d703bf0c80f7b1c3e96b4fda639b770b293"
+      ],
+      "site/earth/clouds.png": [
+        15808296,
+        "3fd3b4f46a24a4fd91c4c0b9f8a9db3f04d61ef68086a8b21c16232c05b53858"
+      ],
+      "site/earth/day.jpg": [
+        2368022,
+        "eb28cbd9241efd75efa280073e660ba4e7b03f84a939f634b93eddbd715f0aeb"
+      ],
+      "site/earth/night.jpg": [
+        1287174,
+        "b443ba7cbb005cb904ff20d300d36b32582c623fe0979dcb2c41e13e4eea5ba2"
+      ],
+      "site/earth/viirs.jpg": [
+        7549272,
+        "b5ec07dec3b29174b54c9cf3cf4551df78296d43e6382fd7922434798fd3262d"
+      ],
+      "site/emblem.png": [
+        2887301,
+        "94deb8373305f7e836b01217e6680df7330406f0c80f935a9465420fa21d22d8"
+      ],
+      "site/galaxy.npy": [
+        113246336,
+        "45a30ef234b225351bacba53ee33bd8dafec164fbd7fcf4014f57963ae462987"
+      ],
+      "site/hull_col.png": [
+        5151241,
+        "e42ffc6663f2294b48389c7b5f8c7859f9be54594b66c1fc2c62cb958e3bd6df"
+      ],
+      "site/hull_hgt.png": [
+        2087181,
+        "8810e5d0376bc6ebac02e94482de1b6beb8f334304abe71f4f8f4d4b223d3b83"
+      ],
+      "site/hull_rgh.png": [
+        1332398,
+        "9192d4b7328c1af529594ff1792991e277ace55139777160f2df36665714cdba"
+      ],
+      "site/img_far.jpg": [
+        1999865,
+        "843a4404eb2c23f05c1938c0679425077e0c496ffe7c64f0dba845142d91e515"
+      ],
+      "site/img_mid.jpg": [
+        5016211,
+        "b252a4a6b95972e7663dbf7da4c18ca3a525470d5612d707a3829bbbc017c785"
+      ],
+      "site/img_near.jpg": [
+        1776520,
+        "4053990565eed6e22b4d0c71ee24157dcf6996d3e52ee2ee73b8768f225834f9"
+      ],
+      "site/moon.png": [
+        1176678,
+        "6bf9cb622d8f1433dcedc40101c5ae6bba1e92b6c9cba2af572688de86e063b8"
+      ],
+      "site/names.png": [
+        205381,
+        "26750ae27960dcfad23281e3de45c3b07c360d44cfa09cf8b394d67404939ea3"
+      ],
+      "site/names_depth.npy": [
+        7200128,
+        "eadd1b2e10227a387fdd48299c6b409f810c851786a73ae4b73cd97e2e23bddd"
+      ],
+      "site/names_fresh.png": [
+        619508,
+        "12984674436e0e35ac3ca8d5af353bccd9d303f1c5fe38330b8d86a47da3e49c"
+      ],
+      "site/nasa/ldem_4_uint.tif": [
+        91517,
+        "a7ec253f05346679cb145d55c5b08cc462a046db2a02bcb544ee377c81e89b82"
+      ],
+      "site/nasa/lroc_color_poles_2k.tif": [
+        158438,
+        "34a04d5a6cc9c9d30e41b46eca58c954c09c7229d41a02a12a1ec02b54864be7"
+      ],
+      "site/nasa/milkyway_2020_4k_gal.exr": [
+        34771211,
+        "fad63b36aa632c691d521cd9d8b828de9d29b4c2784276eec44e54c6cb159a49"
+      ],
+      "site/nasa/mw.npy": [
+        50331776,
+        "4070140287e326f9d4e62173fa9aa469cc5972ff0c898bbaccb812fc8cf18dfa"
+      ],
+      "site/nyc/b0.json": [
+        2538892,
+        "e0bc01688d6309889a292c05957de07e43f8c53304faa781304bd92c1d7cf739"
+      ],
+      "site/nyc/b10000.json": [
+        200277,
+        "0f0e73b9cade39431cbc1e0eb92ea42558588bbe00397e49f98eb24600e7ea9a"
+      ],
+      "site/nyc/b5000.json": [
+        2577702,
+        "fa3acb63b0d4b87744f85a0d124266880a5e8723a443002cdf3ec094ef2cb4bc"
+      ],
+      "site/nyc/f0_col.png": [
+        1129717,
+        "eb81955e105e54920a69c54cb36efd8b6a6c67fbf293d37be6a41277adcee762"
+      ],
+      "site/nyc/f0_hgt.png": [
+        10835,
+        "52a9f3358f634350b6283a95a43530f0755d1f461e8a4dac28152f45d89941e8"
+      ],
+      "site/nyc/f0_rgh.png": [
+        259611,
+        "b4f595b652080fc14a432171058bacea919064cd94b8322d5a90f79fd48e777e"
+      ],
+      "site/nyc/f1_col.png": [
+        1121725,
+        "fcd16f1cbb3a5839cd142a0b5235fb4507ac75c816e4f0351a49a2bed2acd831"
+      ],
+      "site/nyc/f1_hgt.png": [
+        22091,
+        "17556a137725c4aec6e6ecf807402d77fc0187a5ecc81e32022641e6dda78c12"
+      ],
+      "site/nyc/f1_rgh.png": [
+        276873,
+        "46e8dd85d4fe459187c93771acd02cd127ddea3262cb4c127a4ceab00c9b6f67"
+      ],
+      "site/nyc/f2_col.png": [
+        1185272,
+        "dbb97f54031e61b21cf2ed99b9468c1b2cd97320a4817a4b606ddcf2d89ce47b"
+      ],
+      "site/nyc/f2_hgt.png": [
+        10675,
+        "e3b6ab6ac48ce7c1cd1de59863986d12af1f166fe0f1bb0b47c4013241b6dc40"
+      ],
+      "site/nyc/f2_rgh.png": [
+        262631,
+        "77b33bce7b5109f93aa89fffb82539b69ef25697915ec07bfdbd01e0fa21d97c"
+      ],
+      "site/nyc/f3_col.png": [
+        258259,
+        "af08fb74db277ad95765a260d19291b2fe05aa19c3fd8fd5de6630f6774f6788"
+      ],
+      "site/nyc/f3_hgt.png": [
+        10321,
+        "60d8b906385c4271353624dfd07d9120f96d55e1682caf06cf65f074af3f84c0"
+      ],
+      "site/nyc/f3_rgh.png": [
+        119729,
+        "8e429f00ca87341ebc55ac422b9d7426421f5aeaed1c83139d2b9918f65215d6"
+      ],
+      "site/origin.json": [
+        61,
+        "856baf8e2b2ec095c2eaaeb21bf488b34858376d4fdf380f62a369046fec741c"
+      ],
+      "site/pad.png": [
+        12933,
+        "d181d6e36e1884849e01d6c2afbc838505cb7750ca2ea0645ac6e04944da6d76"
+      ],
+      "site/petal.png": [
+        759213,
+        "4c60632cdcddf96ee25899de0b9e7e58aca876ba674f1205e8093d3d0dcc3a9a"
+      ],
+      "site/petal_h.png": [
+        566857,
+        "688d21406650ba427c3829e49db2ca5d70d31fdec1a0b0653cf4c8bc65395613"
+      ],
+      "site/scan/aerial_beach_01_col.jpg": [
+        457152,
+        "1803d7e2861b304bea6d2e124dcd4c657fcb93843b84c17bb2db98ce48a87e4e"
+      ],
+      "site/scan/aerial_beach_01_hgt.jpg": [
+        514856,
+        "73c4795adc4232511b1810995eb6740295ff6d713df5b57573f9413565231f20"
+      ],
+      "site/scan/aerial_beach_01_nor.jpg": [
+        863847,
+        "0f35185b7225fe2027897bb7e4586c7deb048817524f1ed104fdae7ce80bdc06"
+      ],
+      "site/scan/aerial_beach_01_rgh.jpg": [
+        505596,
+        "318b440c109de7411f9e7443f38ae3cf873f34e90afd762c931bae3b23426da2"
+      ],
+      "site/scan/asphalt_02_col.jpg": [
+        3075676,
+        "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c"
+      ],
+      "site/scan/asphalt_02_hgt.jpg": [
+        1131595,
+        "943f254ed5e1504131547b35afe3798771cdda33842b7fdc6c0288b8312a44b0"
+      ],
+      "site/scan/asphalt_02_nor.jpg": [
+        4943950,
+        "ffe49db71a0fd34c1e259625df66a302a237597d6ef655307987ec4e45bc6f21"
+      ],
+      "site/scan/asphalt_02_rgh.jpg": [
+        2230457,
+        "b9a516b61b7040a9245ac206642d5f767ad9589a0169c4a1668221429e8a998c"
+      ],
+      "site/scan/assets.json": [
+        863132,
+        "c00c0f182aad822cb8df604853570d8bc54e0af00d65b8683a057206d632f479"
+      ],
+      "site/scan/bark_willow_col.jpg": [
+        3154082,
+        "d87e97687eb0abd61031161f2895ab7eafc241c850380e978d011ef98a45a67b"
+      ],
+      "site/scan/bark_willow_hgt.jpg": [
+        1212681,
+        "6a7c4c7a28b3b4a5910a1d525dd21633abbae4509664b63efa511d08dd1ce6ac"
+      ],
+      "site/scan/bark_willow_nor.jpg": [
+        5586193,
+        "2984fe9d23f2cfb9b235fc50eea85f514b27be3f4addc7c7142afba077c9970e"
+      ],
+      "site/scan/bark_willow_rgh.jpg": [
+        1629349,
+        "fc3cc861befbd9dcaec295d7ddb54b41c68ecf153a49a18fc8460c25b3f57c49"
+      ],
+      "site/scan/blue_metal_plate_nor.jpg": [
+        948237,
+        "4cd3069a918cf891295b369b26f47c0a0631c634d0fd1006b6b7412a8f2b3550"
+      ],
+      "site/scan/concrete_floor_worn_001_col.jpg": [
+        482906,
+        "e29b45cdcd6d02fae3c087c456196ffa750779a9b62e7071aa3831dc322a0cc4"
+      ],
+      "site/scan/concrete_floor_worn_001_hgt.jpg": [
+        666150,
+        "793a833047c28b17344ca7543c32de39fb5d86d17e33ab380cf8639040d3a637"
+      ],
+      "site/scan/concrete_floor_worn_001_nor.jpg": [
+        870609,
+        "3b782137e34d63fd59b2e92b4e27b2ee4d082caf9dd23f00dc7ab4da5513daef"
+      ],
+      "site/scan/concrete_floor_worn_001_rgh.jpg": [
+        735249,
+        "b904992f0d75da2c41edf832bbb838622cca076f48f7913065a152c3b640690e"
+      ],
+      "site/scan/concrete_layers_02_nor.jpg": [
+        3389363,
+        "6985e0782adb226423d81cdd080b0e06012fdfb20eb3952d2459218fdd3977e9"
+      ],
+      "site/scan/concrete_wall_003_col.jpg": [
+        1083378,
+        "751ac658d1335d0903f198176253a2cbd06457bbb1f549dc2fa04e4b96f915c3"
+      ],
+      "site/scan/concrete_wall_003_hgt.jpg": [
+        165652,
+        "3216087234493719092b700438d7d93b4440edd331e4c34c1c5dd49bb67be149"
+      ],
+      "site/scan/concrete_wall_003_nor.jpg": [
+        978992,
+        "89c0d14f348510bcf6c33b13dda78e403ff5169c44dda48f8d38589b319c1f11"
+      ],
+      "site/scan/concrete_wall_003_rgh.jpg": [
+        1043780,
+        "54221ff7528b2060745fe62643daa75d32db4064fe99a4c94b5f2e65140bae43"
+      ],
+      "site/scan/container_side_col.jpg": [
+        1833036,
+        "f6d88ea2c1f7e6edb3d969af5610017bc8ccf455ef45f99ba5bac60a3963fda4"
+      ],
+      "site/scan/container_side_hgt.jpg": [
+        644811,
+        "329deeee15357f7060765d1aca8144857d7f8727f4986da887bbd7dd563a9d91"
+      ],
+      "site/scan/container_side_nor.jpg": [
+        2632795,
+        "5bf3d7b304d98bec2065ad2501926cf880e014442bd1457a6a60df79be3a4d34"
+      ],
+      "site/scan/container_side_rgh.jpg": [
+        1131927,
+        "fb6cdbebffb5214729e9e56dc3800544e29ff534200feb77e5d7ea2d92f9c99f"
+      ],
+      "site/scan/gravelly_sand_hgt.jpg": [
+        1266994,
+        "1708db581f6a915b25af3711a923e4b7e7da79ba0828f113797e42d4bd308a08"
+      ],
+      "site/scan/gravelly_sand_nor.jpg": [
+        5955314,
+        "191985454de9403961aab2a6ffd33b6ca1e4c2715712e03f3c928a8140322719"
+      ],
+      "site/scan/gravelly_sand_rgh.jpg": [
+        1825952,
+        "da39087ed3beced52f7ca68f77610ecaa048113c33e49a47cb6e7d930733fcaa"
+      ],
+      "site/scan/green_metal_rust_col.jpg": [
+        787402,
+        "727515554ffb6410be82d3625a2837fe46612cb186ec391f77c50bd52c4d7ab2"
+      ],
+      "site/scan/green_metal_rust_hgt.jpg": [
+        1013126,
+        "5bc582398111393bcf470e870c666db1439118825978dc5b1b075a478066dfca"
+      ],
+      "site/scan/green_metal_rust_nor.jpg": [
+        357436,
+        "45ec5d256c91ccf4a87dd4c4a90f6c58b460f3862287f014bfde432055ece239"
+      ],
+      "site/scan/green_metal_rust_rgh.jpg": [
+        690649,
+        "0a691b35df773ab86dbbc86b787f8efaa81497780820abec0832b1e7aac309a6"
+      ],
+      "site/scan/metal_plate_02_nor.jpg": [
+        565185,
+        "1da6ddb0f455d53636754b3b629942e6aec2f77fafaf6a53cee102ec107854c1"
+      ],
+      "site/scan/metal_plate_col.jpg": [
+        2670774,
+        "864c9a653acd1f5034c9bbe7f955b18cc9687a81bbdfa805e7a2319939676910"
+      ],
+      "site/scan/metal_plate_hgt.jpg": [
+        1067841,
+        "c4ba1bc602d25bdd4725d856bbe5713373fa08456543d4d0168d9ff4e37c5f52"
+      ],
+      "site/scan/metal_plate_nor.jpg": [
+        2516654,
+        "146f8c00874a584bcc4a184643e72f160da2a7568d469198e02b26c9ff93cf43"
+      ],
+      "site/scan/metal_plate_rgh.jpg": [
+        3045988,
+        "3cdc139df4ec5b304dd986278c1fb026c67c42e6623f0ee5caa7f373d51c7bef"
+      ],
+      "site/scan/red_laterite_soil_stones_hgt.jpg": [
+        2169376,
+        "b11389ea93d9bc56ce534ed7361eefb432e796eb4d5b1e9be9a9566ff3c7c83b"
+      ],
+      "site/scan/red_laterite_soil_stones_nor.jpg": [
+        5924499,
+        "1b2e238e375c31719169428b318916a8c9ba72b5202d2f36eac46b3d861319b6"
+      ],
+      "site/scan/red_laterite_soil_stones_rgh.jpg": [
+        2819770,
+        "b273fa011a704f23e293658ab4e06d924253cb07b3b2eff24366d5d87b120c69"
+      ],
+      "site/scan/rock_boulder_dry_col.jpg": [
+        3437626,
+        "c66de7f7b48ef1ba542c17af780787ca6d43da2160a46ff3544dd9fcdf65ca30"
+      ],
+      "site/scan/rock_boulder_dry_hgt.jpg": [
+        785931,
+        "e8ef6d94411f6b8396425426c08d9848feb0c81ac29c4a6acae28342786f17a1"
+      ],
+      "site/scan/rock_boulder_dry_nor.jpg": [
+        3307320,
+        "72a3c96d563fc17ac36c568802e106222e6480512d98e07318e1f431cea33dd6"
+      ],
+      "site/scan/rock_boulder_dry_rgh.jpg": [
+        2706723,
+        "63bb4105e6f60b5968da785afc292b94026a5afa6f18388e98b00232e9e2c433"
+      ],
+      "site/scan/rock_face_03_col.jpg": [
+        3814362,
+        "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece"
+      ],
+      "site/scan/rock_face_03_hgt.jpg": [
+        798149,
+        "5d24ec5a7f4f7333bcf9c158f63d0059d9a3ba234eeff7570a5f6cf2f4522cd5"
+      ],
+      "site/scan/rock_face_03_nor.jpg": [
+        4473242,
+        "a498cef4ba6191f6959b6d03fb835263c77271948264a289af24497ab7111dec"
+      ],
+      "site/scan/rock_face_03_rgh.jpg": [
+        2601552,
+        "9ca3e9e196685f702328f24d66f039b72f5330fc35cf2a2c265cfa50a7916301"
+      ],
+      "site/scan/rocks_ground_05_col.jpg": [
+        2880723,
+        "7a719374e628507e05961f26215052d892ed5b23d69d0b5b635e09e5dbacbcfc"
+      ],
+      "site/scan/rocks_ground_05_hgt.jpg": [
+        455106,
+        "7a849562eb093761fce9bd40ffde04fbf1d11265cb16e922a039e7efaa1bf928"
+      ],
+      "site/scan/rocks_ground_05_nor.jpg": [
+        5212576,
+        "7566bbd0a130171d307292b150501122cbdb02b2d1feff21f35aec61c4a7b843"
+      ],
+      "site/scan/rocks_ground_05_rgh.jpg": [
+        1828175,
+        "40b53dc37bb28f2d738e2533678e5e4fec92cc5bd1def3fdba39e836a34b034f"
+      ],
+      "site/scan/rusty_metal_02_nor.jpg": [
+        1307478,
+        "a7aa9c3e4b6859c723c8e9dc5b96d7ed6eed863271358a91641c727555da75ce"
+      ],
+      "site/scan/rusty_painted_metal_col.jpg": [
+        1930544,
+        "883118fafabb56304f9e33ea2da3c183379b1c1b1c5a4702fdc335b0cf84614f"
+      ],
+      "site/scan/rusty_painted_metal_hgt.jpg": [
+        649694,
+        "350df3c04eeb9a8eee0c4164d5887c79b4d17a21006b8ee77dec928b15fadd66"
+      ],
+      "site/scan/rusty_painted_metal_nor.jpg": [
+        2293576,
+        "2289c10422d5082aea3cf37661008b281c4aec20f6d0b574df6d7887573eb70c"
+      ],
+      "site/scan/rusty_painted_metal_rgh.jpg": [
+        1342923,
+        "17e6a4cab6d42576ce0bffecc53ba364d18a40b5d941471273b947e6f347a3b5"
+      ],
+      "site/scan/sandstone_cracks_col.jpg": [
+        2870078,
+        "6d3f99604c85a818277150db784ac66e67a4d91ddc255dabf61b3e956564090d"
+      ],
+      "site/scan/sandstone_cracks_hgt.jpg": [
+        658141,
+        "6cfefa6461a06c2c8ddc8a4fbb56df9a0aab34db4b5c5b3429d0dc039c058158"
+      ],
+      "site/scan/sandstone_cracks_nor.jpg": [
+        4545235,
+        "904e852268e1fb1bd5c0d035382f6a0e64c98dceea784fe957b1983d98b0231a"
+      ],
+      "site/scan/sandstone_cracks_rgh.jpg": [
+        1569280,
+        "45347870225f1f1b223968e8fc0ac2125374c0b1e0907cda7ad93b1c5dda39f4"
+      ],
+      "site/scan/weathered_planks_nor.jpg": [
+        3184832,
+        "d851c42bb0dbcf21012e9ca1ac308b04bc9071a4e87118ccd79eec762fd030dc"
+      ],
+      "site/shrubs.npy": [
+        216128,
+        "60ee6a08bc861a50271332d81efd924bf0e37385459fe12e34194a7996cf3e15"
+      ],
+      "site/stars.npy": [
+        50331776,
+        "a3ded2f60bc7669ab480ab7964c6d7b2d72fbfb0e8dd2b7f9747f6b2c3943000"
+      ],
+      "site/title.json": [
+        6107,
+        "3bbd0d7df7a24b162ddf8a6c24597f76ab424c0dee632e39e9b8dfc97c86443b"
+      ],
+      "site/title_clean.json": [
+        34466,
+        "dca43c9f809e76c049b8f0afd61214dd7a2aa62600856f20cd974ae7616b2de2"
+      ]
+    }
+  },
+  "plates": {
+    "bytes": 597760049,
+    "sha256": "b0f6ac3b73743eb6d2adb63da4668f372e2aba5a4aeb3405a11ee0efdbe1f9a7",
+    "files": {
+      "out/film/HB/0006.png": [
+        1717864,
+        "6e6b490ea7ae0207f90f815097d63215a6495813296c142d8092b36fa76c0131"
+      ],
+      "out/film/HB/0007.png": [
+        1715353,
+        "e834a3ab77e883207ef59c7d8512d324192aae85cceb0235f6c5859205593d0b"
+      ],
+      "out/film/HB/0008.png": [
+        1711468,
+        "767f7e96840d968d503e3ff574792725b30869984374a377bcb34ba1bcbbd76b"
+      ],
+      "out/film/HB/0009.png": [
+        1707926,
+        "b6228a06ee4fdce3fe3d5d35155db08206c9d77d75a0324cc05bf8d9c9bc97f0"
+      ],
+      "out/film/HB/0010.png": [
+        1705201,
+        "7fd8aa6425e0031b21b88337c8d0a848d0693e73f0c3acc51fc9e6ba658d64b5"
+      ],
+      "out/film/HB/0011.png": [
+        1701108,
+        "3ea3f3fff74d471f987ac87de2744a993ea93ffcfcaa66e6bbadf6451a8f0d45"
+      ],
+      "out/film/HB/0012.png": [
+        1696858,
+        "4f0a30380620f6647c07fc759d11b3125a03140ebec1efed2e8e956cd9bd5e49"
+      ],
+      "out/film/HB/0013.png": [
+        1693326,
+        "ecd766f7a659c971f6a2a7281490088700899d0dfbcf0f07cd5a184d0a051ffb"
+      ],
+      "out/film/HB/0014.png": [
+        1689501,
+        "b228d2d1a29a2d09fd1f3c2ad15508bd34beb2a8d24c990b4366bb1fee245aaa"
+      ],
+      "out/film/HB/0015.png": [
+        1687444,
+        "8897b0be16f2d1759109bb04058b1f32debb38eb5287aad3deae096c79306aba"
+      ],
+      "out/film/HB/0016.png": [
+        1683037,
+        "ebc62534c801afb76cd815db9913c7675eb883ebc3c522a4be17c9e390fb4cce"
+      ],
+      "out/film/HB/0017.png": [
+        1682581,
+        "b8cbebc0489f002a3b04d42562d275c4337e01201c839a4d1f2ad8bc6c401ca2"
+      ],
+      "out/film/HB/0018.png": [
+        1677597,
+        "feca5f7601b693a42d36ecf98252c9aece6cc37fbf6c0adf06e743ae827d3815"
+      ],
+      "out/film/HB/0019.png": [
+        1676081,
+        "47ea5d820724b28a0ac4157fb5160e8e18b3d64e1e1a9a4f994790109a489c7b"
+      ],
+      "out/film/HB/0020.png": [
+        1672082,
+        "17c77ba8c30805495ee826f5146ecb40d4422728bb6edf686ee205651cab7b0e"
+      ],
+      "out/film/HB/0021.png": [
+        1671133,
+        "358c575e3147b8f912059d064166b53a9d848d74c0dfe5e929202fc0d0eac119"
+      ],
+      "out/film/HB/0022.png": [
+        1666503,
+        "6beba0f03c812241af6835adc8e5e8e41e16a206c0add72fb3e08c16f051c236"
+      ],
+      "out/film/HB/0023.png": [
+        1667154,
+        "64ffe4ac84743c61cb5799fdca2e9d25a462be044a338072f10ac79a2ce5924f"
+      ],
+      "out/film/HB/0024.png": [
+        1662910,
+        "20597c6f08424eb214b0a83c217dd7fc50526dd733eea980b5e3f842cfc32e8c"
+      ],
+      "out/film/HB/0025.png": [
+        1660963,
+        "20060a5872784439bab43485bcc5c199110ee228cf7671c43d2361862190688b"
+      ],
+      "out/film/HB/0026.png": [
+        1658601,
+        "1ee68db0d6804ae7849a599681c3eb58efdc63746467118043c31331338d5556"
+      ],
+      "out/film/HB/0027.png": [
+        1654925,
+        "87ea14ce39c3401975dafa31eef51874d99e0914f17f1af2773ce9ccf9885a57"
+      ],
+      "out/film/HB/0028.png": [
+        1654340,
+        "598a2e2a7a90e8571230499dbdf65293031150ad4217e6484f7e25301bcea92f"
+      ],
+      "out/film/HB/0029.png": [
+        1651850,
+        "6461f11988af6a50bad1346658db06701ced3fa9fe4e1833c684ef7092c48439"
+      ],
+      "out/film/HB/0030.png": [
+        1646788,
+        "9443cdb025f5f0a3eb9223e288234615775b300f77af6ec2e5ccf8c14f01e3ed"
+      ],
+      "out/film/HB/0031.png": [
+        1645312,
+        "0349d43f6b930043279db10adb496e01d5c57954f5ab574a8d4503cf6beab513"
+      ],
+      "out/film/HB/0032.png": [
+        1643804,
+        "c19345ca707cc5db472a97ae5e55f83ed5201a3e0ae0ba80899b8d2a07758857"
+      ],
+      "out/film/HB/0033.png": [
+        1640310,
+        "3ff6ffe4d94b3c21e98812092c48cbc3d35f04a13818347c68be9f2bf993075b"
+      ],
+      "out/film/HB/0034.png": [
+        1639878,
+        "61f52916c914df00e0ea09e79e1b6c54c4f4004636b5ded9620223088aaa0ef1"
+      ],
+      "out/film/HB/0035.png": [
+        1639186,
+        "bc187852d06297f2d3a1675fb783fcf65475ca1506727ff00a14b3b9fbede532"
+      ],
+      "out/film/HB/0036.png": [
+        1636953,
+        "f8888cf905c205e51a680a19643793239a61abad965c5ac0bf13f3a7914df7c9"
+      ],
+      "out/film/HB/0037.png": [
+        1636401,
+        "d341f8ca2e981f19492cb1fdc54a414e8c8adfbb499f59205733ad59b77c67b9"
+      ],
+      "out/film/HB/0038.png": [
+        1632079,
+        "45447d78eaea736d9811e8fa3d1139259bcc3d1207f81790f622765a1aaa2f0c"
+      ],
+      "out/film/HB/0039.png": [
+        1631320,
+        "1e75f5371bd92d0b5f168044270e8e3b743f1e9a9ae0e9c4095b4009f1389a0c"
+      ],
+      "out/film/HB/0040.png": [
+        1630252,
+        "e1b8b609d93bac24a5d1b835d31c5b27e4a6c3c1f30f92d87ac4d6ba7e38027b"
+      ],
+      "out/film/HB/0041.png": [
+        1630855,
+        "819ebeb653195b092e8a23cb550f2669b58ff0204f993540b8e95ae44e4d3b8a"
+      ],
+      "out/film/HB/0042.png": [
+        1627280,
+        "c34763c0eb27d545c39bdee623484e7a5ed993be1cb883ae5cd0e70d01026cdf"
+      ],
+      "out/film/HB/0043.png": [
+        1625624,
+        "7c0fc08d267fc77abf457baba0e186adabbd132d9907b92c9ccf53293849c5fb"
+      ],
+      "out/film/HB/0044.png": [
+        1626175,
+        "74212fe9d356e63f2558f23f45b94bf4d984e2ced8b88c98abf01adc27d2d45a"
+      ],
+      "out/film/HB/0045.png": [
+        1625461,
+        "08164cd7721003c8c212aad5d65b52dae25c188c1af54bab6f563e796cb4255f"
+      ],
+      "out/film/HB/0046.png": [
+        1625046,
+        "cdfb834b2b72683072413581f07cbf1cf6dcd62aad1fa12d585cd83350d57683"
+      ],
+      "out/film/HB/0047.png": [
+        1624190,
+        "c8a96d0b1e062766f88fa0b4889858fd6521e663fef1036800e9d647aeeb04f5"
+      ],
+      "out/film/HB/0048.png": [
+        1625992,
+        "59fd371c988bf02b8ad1abe454f92c31045c9831eea02c62572172ea585950c8"
+      ],
+      "out/film/HB/0049.png": [
+        1624667,
+        "89d940dde01a3ad47309f78859a4eed8316f9c7ad61a86f9348ecc55129b7bdc"
+      ],
+      "out/reprise/art/line-1144.raw": [
+        4608000,
+        "8451b1d55e2797637ca5c88487d8d5d5a42a3b749f7e106d00047854797bb8aa"
+      ],
+      "out/reprise/art/line-1179.raw": [
+        4608000,
+        "813a53ddda4fff000abef95ba42bc5ea24b139a78ea5e34c9c3adc747c3772b6"
+      ],
+      "out/reprise/art/line-146.raw": [
+        4608000,
+        "0ee2ef053eaf6492b7c86b70ae223c41ffb138f277e58b040a8d5c56dfc4c4a2"
+      ],
+      "out/reprise/art/line-16.raw": [
+        4608000,
+        "45ce5f2907f0e85559ff49013e9aaaf26b446c07bb9e6058037a6784991bd3d9"
+      ],
+      "out/reprise/art/line-169.raw": [
+        4608000,
+        "23275ad0b40e74056247f82f83e71e9b491d2e37cc38d55de294547852ee1651"
+      ],
+      "out/reprise/art/line-265.raw": [
+        4608000,
+        "1c1f61b0159bc9658e2e90ab6646814739587ad5f293fb5487eb22222bf43a8e"
+      ],
+      "out/reprise/art/line-279.raw": [
+        4608000,
+        "9045d15aa4a5662d0cb3f3c6baa80ad171f3f6d3bccba449bc46c899276847da"
+      ],
+      "out/reprise/art/line-397.raw": [
+        4608000,
+        "9285baab642ce08b502770c74163ec8bc3d10ecea954676ef86b8f81e304349c"
+      ],
+      "out/reprise/art/line-479.raw": [
+        4608000,
+        "5c4a0b86da1582b0be32c7d76afb74c99a75958b533eb7ee49cae9f3c7518434"
+      ],
+      "out/reprise/art/line-518.raw": [
+        4608000,
+        "d16bfdfff0333ee0c07a19a601cc685127f708c98718f6e925622ee9823c0563"
+      ],
+      "out/reprise/art/line-588.raw": [
+        4608000,
+        "862eef430f2873f49e4fa31a7c561dfc0d3e9d83629fcde4550b76518e40de1d"
+      ],
+      "out/reprise/art/line-640.raw": [
+        4608000,
+        "7f35cba5393245136bdbe63a0166d0826d7b786eeb7e9ebaee9d53aae03ee49d"
+      ],
+      "out/reprise/art/line-69.raw": [
+        4608000,
+        "a1d82706341928c3a9baff9290b114e212f335d364631f683c0ffa38a76c7cd6"
+      ],
+      "out/reprise/art/line-777.raw": [
+        4608000,
+        "bd197163f7c5753e866038ec36215e4ed18bc0ab5d7d1ec916e23d04a0424375"
+      ],
+      "out/reprise/art/line-975.raw": [
+        4608000,
+        "5fe5b8505559e6785b2bdded16e3122d3a33ab4cba568f76f0ae4f4b71de5ab6"
+      ],
+      "out/reprise/art/lines": [
+        1118,
+        "e2a79697bc01df34655757364a2ca1bc1f26b97101632d54c46efefc6788e438"
+      ],
+      "out/reprise/site/edit.txt": [
+        713,
+        "27435f5a0291d8ad0a586e2690fa4bff992161cada35f52334e4dc3d92e674ab"
+      ],
+      "out/v10/art/line-1132.raw": [
+        4608000,
+        "967acc8a696c92f8bcb1ec263ab942758599b94244bc498d4576fc3175adfb4f"
+      ],
+      "out/v10/art/line-1179.raw": [
+        4608000,
+        "89a97ff10c9e6f4a773c9d72f6791f933cb4896927257f5968afc67d1272d922"
+      ],
+      "out/v10/art/line-146.raw": [
+        4608000,
+        "0ee2ef053eaf6492b7c86b70ae223c41ffb138f277e58b040a8d5c56dfc4c4a2"
+      ],
+      "out/v10/art/line-16.raw": [
+        4608000,
+        "45ce5f2907f0e85559ff49013e9aaaf26b446c07bb9e6058037a6784991bd3d9"
+      ],
+      "out/v10/art/line-169.raw": [
+        4608000,
+        "23275ad0b40e74056247f82f83e71e9b491d2e37cc38d55de294547852ee1651"
+      ],
+      "out/v10/art/line-265.raw": [
+        4608000,
+        "1c1f61b0159bc9658e2e90ab6646814739587ad5f293fb5487eb22222bf43a8e"
+      ],
+      "out/v10/art/line-279.raw": [
+        4608000,
+        "9045d15aa4a5662d0cb3f3c6baa80ad171f3f6d3bccba449bc46c899276847da"
+      ],
+      "out/v10/art/line-388.raw": [
+        4608000,
+        "5e52776708159ee1ea7a96ada330c694be5deb98acb3ed1cd6132fff9225cfcf"
+      ],
+      "out/v10/art/line-451.raw": [
+        4608000,
+        "74875cc572b39b2a7761ad0e09b82aa52ed9931d966de5dbf0370d0df5ec0d50"
+      ],
+      "out/v10/art/line-476.raw": [
+        4608000,
+        "670e13d341d5d3818dab10549bb1236bc05eae30ffd82c49b9de0063deb5ae46"
+      ],
+      "out/v10/art/line-640.raw": [
+        4608000,
+        "7f35cba5393245136bdbe63a0166d0826d7b786eeb7e9ebaee9d53aae03ee49d"
+      ],
+      "out/v10/art/line-69.raw": [
+        4608000,
+        "a1d82706341928c3a9baff9290b114e212f335d364631f683c0ffa38a76c7cd6"
+      ],
+      "out/v10/art/line-777.raw": [
+        4608000,
+        "bd197163f7c5753e866038ec36215e4ed18bc0ab5d7d1ec916e23d04a0424375"
+      ],
+      "out/v10/art/line-974.raw": [
+        4608000,
+        "08cddec0b0114cb8b892d43d024a57987137173f545d2f6c899a5a4e3f5e3bdc"
+      ],
+      "out/v10/art/lines": [
+        1050,
+        "3bfc1d2e31f9e33a1520631dd045363e8b26db62f8fa849afc5b7132269118a4"
+      ],
+      "out/v5/typography/1036.dat": [
+        3072000,
+        "7bbdfed654be9de80961f5bfc070ac5e57e1444616ee7be79a6a927553bc2edc"
+      ],
+      "out/v5/typography/1164.dat": [
+        3072000,
+        "a291426e725fb77fcf6605087dbd66e7e96e4f47aca31a6b88ed6259c0758a32"
+      ],
+      "out/v5/typography/1222.dat": [
+        3072000,
+        "40249c31ad5f5b8f1ab6d237b8241fccc5f506824916a88c9f84b1c32e9c23ef"
+      ],
+      "out/v5/typography/150.dat": [
+        3072000,
+        "572575721f9919c42a2b01387bf051df4e4ceddca3ed69596c55329a2136f07c"
+      ],
+      "out/v5/typography/1976.dat": [
+        3072000,
+        "93a383785466181f8215ed725f05d459894dd45f77b196392d98f91b6ac3f279"
+      ],
+      "out/v5/typography/2008.dat": [
+        3072000,
+        "9162f002a0bbc6b5672549bd0b0f4d9874f9acb822bc684f92aafc2efc1e0c2f"
+      ],
+      "out/v5/typography/2118.dat": [
+        3072000,
+        "5aa4825bc828260742de35778944b41b0ea22ff85df1deb98a63ce5dab558f0e"
+      ],
+      "out/v5/typography/2222.dat": [
+        3072000,
+        "8b8577b54b511cdc16637e2eba9df3222188a2ddab6874f728ff4e71163832fc"
+      ],
+      "out/v5/typography/24.dat": [
+        3072000,
+        "86a53094635abe1d6daae33d5063b19047a9f7c6d72231ae8be1901fa0093ea5"
+      ],
+      "out/v5/typography/290.dat": [
+        3072000,
+        "e2b72a0bdc3197af72c7b7a102979ab4693debd05be5454328b6dad5acff0a6b"
+      ],
+      "out/v5/typography/396.dat": [
+        3072000,
+        "6fa3baa4e2a28e981e60eb4809ec6ebd6345f31591b0bb8a9ecc00d38a97c925"
+      ],
+      "out/v5/typography/516.dat": [
+        3072000,
+        "73732d6dc88fb022f5626a0670c30c4a9069d855f2e0bf5e2655ce40714e25d2"
+      ],
+      "out/v5/typography/584.dat": [
+        3072000,
+        "5e9663b3e212098ec4a9d80f06bc025ed7db2244773ab99233826261a3fb9f0a"
+      ],
+      "out/v5/typography/640.dat": [
+        3072000,
+        "8fe369e9fdec541463ca6310a723bc494eaf110760036e6233d1a31e7bf21e3a"
+      ],
+      "out/v5/typography/808.dat": [
+        3072000,
+        "9de23f82217deb4587f35c9807c2d5f87b505dc9eb28bb8d1d60510b808e4d1c"
+      ],
+      "out/v5/typography/961.dat": [
+        3072000,
+        "5c0b576455ef164b1922ffdd0c86d7ccd7afc5cd8bd2271d80d78cb2259db6f9"
+      ],
+      "out/v5/typography/cues": [
+        286,
+        "3d7163bd86e3684f7b252a6749b9df182aeac3d798ded81c843863090d79d6b5"
+      ],
+      "out/v6/finale/quote.dat": [
+        3072000,
+        "403098568aa94562c942b85c210f672312de5deb3a1d0a8346055598a102a581"
+      ],
+      "out/v6/nyc/b0.json": [
+        2699949,
+        "b7eea4f40d578b10687921d4e5d6e33583eddbd1efdd29e90b1175951aeedc9e"
+      ],
+      "out/v6/nyc/b10000.json": [
+        2746709,
+        "2ace73539b3a0bed2271c39f66a00c2841102992dda8a8afc26be18fb918edcf"
+      ],
+      "out/v6/nyc/b15000.json": [
+        717221,
+        "34f1fd3ac52e889e4b5ddf00cc142ce5a27a23977dbf93bd1805daca017622fa"
+      ],
+      "out/v6/nyc/b5000.json": [
+        2516446,
+        "0f0ffd629a4d5b6c80f2d416cd792c5d3e9d10120413db429e17863c17dbdd7b"
+      ],
+      "out/v6/nyc/sky/names": [
+        200,
+        "b8e59b90c67762ccc81754e22dd5db80a2644115b3ff21917b5140727205a954"
+      ],
+      "out/v6/nyc/sky/p00.jpg": [
+        16150434,
+        "a774a5144689e9cd721d6fb34638a29ef9814ff3b7048dcba23a2fee26aefdf4"
+      ],
+      "out/v6/nyc/sky/p07.jpg": [
+        16038282,
+        "8908d7626a47b234bec5e5435061d0cf08fa5276eb19df16a62ba22137cbcae2"
+      ],
+      "out/v6/parts/0384_S03.mp4": [
+        39493348,
+        "30ec321f07c3f997ec4918d2d92c8429ba3d5cd7fd50686499c4a19873f3d8fb"
+      ],
+      "out/v6/parts/0512_SH.mp4": [
+        21258172,
+        "dcb12779e740afb6d00604aa175dfd0a3efb1f33fe0c29b390a73dc7ed56447e"
+      ],
+      "out/v6/parts/0576_S06.mp4": [
+        15327200,
+        "bb39333b6cd2613f97bcf9447f5b8717f76c58a7feb9c7abbcb85f7da43a3e39"
+      ],
+      "out/v6/parts/0668_S07.mp4": [
+        14689665,
+        "fc795efe77faa5f16d51b12eedf5705f390ad41135a18a4295851d8267b1a205"
+      ],
+      "out/v6/parts/0768_RE.mp4": [
+        12443302,
+        "0fb9991d6b3a88363d6c8e174ac7773d4e659f6e58400dcaed503776d2862cec"
+      ],
+      "out/v6/parts/0832_FI.mp4": [
+        11126543,
+        "76f84d460f0c0f6f1b5ed7c30982aafb0c38938457676a340ac360df419df1cb"
+      ],
+      "out/v6/parts/1664_WH.mp4": [
+        10986858,
+        "ef7b625aa4c2d8540fa29f676b24a12de23135f5808a3fc2e7c6b55c568eff30"
+      ],
+      "out/v6/parts/1728_MW.mp4": [
+        7476155,
+        "387b3f72f5518ee247218447369581240eeec015684c7a7f5a81393bc38de683"
+      ],
+      "out/v6/parts/1760_SP.mp4": [
+        7141066,
+        "6dfbfb045e0272c0818842d6937d3a86240cf74a660d5ea7795633d58a6a9b1e"
+      ],
+      "out/v6/typography/line-1135.raw": [
+        4608000,
+        "e69dd908c97182e1592c2951cf799634f48a2757a0ea9abc1d1a0bda313e603c"
+      ],
+      "out/v6/typography/line-1180.raw": [
+        4608000,
+        "a51e553fb6aedc7df3ada8e88d57d525e3800819445005f018f76007f3b4876e"
+      ],
+      "out/v6/typography/line-146.raw": [
+        4608000,
+        "0ee2ef053eaf6492b7c86b70ae223c41ffb138f277e58b040a8d5c56dfc4c4a2"
+      ],
+      "out/v6/typography/line-16.raw": [
+        4608000,
+        "45ce5f2907f0e85559ff49013e9aaaf26b446c07bb9e6058037a6784991bd3d9"
+      ],
+      "out/v6/typography/line-169.raw": [
+        4608000,
+        "23275ad0b40e74056247f82f83e71e9b491d2e37cc38d55de294547852ee1651"
+      ],
+      "out/v6/typography/line-265.raw": [
+        4608000,
+        "1c1f61b0159bc9658e2e90ab6646814739587ad5f293fb5487eb22222bf43a8e"
+      ],
+      "out/v6/typography/line-279.raw": [
+        4608000,
+        "9045d15aa4a5662d0cb3f3c6baa80ad171f3f6d3bccba449bc46c899276847da"
+      ],
+      "out/v6/typography/line-397.raw": [
+        4608000,
+        "9285baab642ce08b502770c74163ec8bc3d10ecea954676ef86b8f81e304349c"
+      ],
+      "out/v6/typography/line-479.raw": [
+        4608000,
+        "5c4a0b86da1582b0be32c7d76afb74c99a75958b533eb7ee49cae9f3c7518434"
+      ],
+      "out/v6/typography/line-518.raw": [
+        4608000,
+        "d16bfdfff0333ee0c07a19a601cc685127f708c98718f6e925622ee9823c0563"
+      ],
+      "out/v6/typography/line-588.raw": [
+        4608000,
+        "862eef430f2873f49e4fa31a7c561dfc0d3e9d83629fcde4550b76518e40de1d"
+      ],
+      "out/v6/typography/line-640.raw": [
+        4608000,
+        "7f35cba5393245136bdbe63a0166d0826d7b786eeb7e9ebaee9d53aae03ee49d"
+      ],
+      "out/v6/typography/line-69.raw": [
+        4608000,
+        "a1d82706341928c3a9baff9290b114e212f335d364631f683c0ffa38a76c7cd6"
+      ],
+      "out/v6/typography/line-777.raw": [
+        4608000,
+        "bd197163f7c5753e866038ec36215e4ed18bc0ab5d7d1ec916e23d04a0424375"
+      ],
+      "out/v6/typography/lines": [
+        1100,
+        "3d34e9d5148715eea99a13f259582308e049ba0cfa8bd4ca900c829f445866dc"
+      ],
+      "out/v7/finale/1920_S22.mp4": [
+        42021689,
+        "7f6f375425a8b239b9926db7df40b48f4310f92f562515c3cce89c9b02e7f1c9"
+      ],
+      "out/v7/finale/name.dat": [
+        3072000,
+        "ef5140aec8fe6c126f480b6af928d46c6950eb127c57e9b02945d2ec2d47558f"
+      ],
+      "out/v7/finale/series.dat": [
+        3072000,
+        "aef6e3c3033d6699689870c8d031d299fca9c4b69815da2ac3e711a7451f2e18"
+      ],
+      "out/v7/launch/1280_S15.mp4": [
+        12385334,
+        "5395136b00882a8f37738af3ecb814ced16dd17b0a0274903cd4a649c31b7798"
+      ],
+      "out/v7/launch/1344_S16.mp4": [
+        10971289,
+        "a72bc0b81b7ad948d4636fb905e1584208a5eb1a7d32184c5cc13273bc488aa2"
+      ],
+      "out/v8/A1.jpg": [
+        5906921,
+        "4e5a1135eb97ffa17067128f278d329ccf8d8819f469c9c4a40ffda7b77c809b"
+      ],
+      "out/v8/B1.jpg": [
+        8388924,
+        "19a3e114e0a3970577813ff54e81e60fe5f32b6c38148468625a8a02f594a33c"
+      ],
+      "out/v8/space/1472_VP.mp4": [
+        8864002,
+        "b0934f4e1b13476ff01b81367aaa3a06568a74c8667bf1584b6f63bfeaa57e31"
+      ],
+      "out/v8/space/1600_LP.mp4": [
+        7393900,
+        "af2a507933bc3f337497fe0c38ebfc5bda9fe5986a3bf9c2b8b6dc65daa9dcae"
+      ],
+      "out/v9/parts/0000_A1.mp4": [
+        42532595,
+        "54d41035b1970dca3b57546864aa280e1a76a51d5cc0a6f3c88185a70905e707"
+      ],
+      "out/v9/parts/0256_NY.mp4": [
+        31831134,
+        "0754b9b8ff7430bc3852959103f28720bd404bceca37576892ac565f708d2a81"
+      ],
+      "out/v9/parts/0876_HB.mp4": [
+        12602800,
+        "5e9a74d8528d1af8a103c5d4cb3c01074fe294bad1fdf909645b7bf1bd801e0c"
+      ],
+      "out/v9/parts/0920_S11.mp4": [
+        16976840,
+        "9663656d9738da20f40fa593d9f68f0cfd1bc7684f13b5a01d3106148ec6cae6"
+      ],
+      "out/v9/parts/0960_S12.mp4": [
+        16476558,
+        "f63011ec66f311e7e742e2564749f339fb8d43346abba508639b7b94b75bf342"
+      ],
+      "out/v9/parts/1024_S14.mp4": [
+        37249508,
+        "50007e5ab261d0314251a0961c1fe0829f4329904d0a5d4b05ec404fd180f628"
+      ],
+      "out/v9/parts/1176_S13.mp4": [
+        26997116,
+        "7a09302ee3d8fe21c01e61e313d1e246c8e33351b08943c4ab735e6a9d73882f"
+      ],
+      "out/v9/parts/1408_S17.mp4": [
+        7919216,
+        "7fe447af6015389d6fdbc8542d9b39de56065ff80008d7374acd85b8eab73417"
+      ],
+      "out/v9/parts/1536_S19.mp4": [
+        13200818,
+        "e62eadf9aa6ba0cfc96ac9f6e55a2e999158554de20739a4c2bb1a2d6a613069"
+      ],
+      "out/v9/parts/1696_WI.mp4": [
+        11897468,
+        "9e4823b235e2e5f1f6131152226b45136ee6f10024d6c506c8de1e92ad27913f"
+      ],
+      "out/v9/parts/1792_S21.mp4": [
+        26047148,
+        "a2361ced1a0dfafbdf84510de75284790f65c6da233ea3d4ddeb86ea6c1e0180"
+      ],
+      "out/v9/site/edit.txt": [
+        800,
+        "8062439f5426919220f78893faf66efd730534ddde0a317e0fa907a523ed89fc"
+      ]
+    }
+  },
+  "scenes": {
+    "bytes": 795016566,
+    "sha256": "34bff9f20d9263bf41bed365468a7c0d9a40d80a2e6fd9768bb1a265fb99eb44",
+    "files": {
+      "scenes/A1.blend": [
+        97650521,
+        "8bfa889372669ad9da622b7ed03a1947cb5a544dc5b7ab12baee9091b5518d4e"
+      ],
+      "scenes/FI.blend": [
+        8763276,
+        "0b973b7f6d833a91bf59ab19f05161cd551ad869d7163eb7c07a5492dbc54d72"
+      ],
+      "scenes/HB.blend": [
+        8154207,
+        "3a6fcd7856635c3d14fdfed230e1051624d4ab2dacfc6a971e1521520dafa10f"
+      ],
+      "scenes/LP.blend": [
+        95002025,
+        "220bbfe72d9de26cc176c13b0b3e31eb59ef21d2555223c9ab0a8ea0ad35bef9"
+      ],
+      "scenes/MW.blend": [
+        171717335,
+        "241320c08476ec5996bb4c799107f12e745a6779cddfb8b8364b36628cf17364"
+      ],
+      "scenes/NY.blend": [
+        21486665,
+        "c003580da841dabf959689622795180231dcaf910cdcece6e2adf4d5edb04f9a"
+      ],
+      "scenes/RE.blend": [
+        272225,
+        "f4d0c28dc55b98c59b9274d9418acb3878eec88ccca4d98e2438975e1eea77dd"
+      ],
+      "scenes/S03.blend": [
+        77157634,
+        "6857a57bad233ba1c261b9e2002cdf6b1041e03e4b9497b6577409035af83284"
+      ],
+      "scenes/S06.blend": [
+        832204,
+        "3a6f337fdb9f76d6b547e5db8e76923413ce43219881b3d29b5331fc8b7bd40b"
+      ],
+      "scenes/S07.blend": [
+        240982,
+        "3f1c2bbe2ac3f56aa37eb05ce7e2374a924cee56d34b9ee99439ea43717e59dd"
+      ],
+      "scenes/S11.blend": [
+        4482810,
+        "54cef34916b1690e2f1637db5ec3dcce146ff1f1dcbea71bfd2603f455951d46"
+      ],
+      "scenes/S12.blend": [
+        36239694,
+        "abf199d29822aeee0eaea64616444377600c6f90352655f385b043de32f5d014"
+      ],
+      "scenes/S13.blend": [
+        266964,
+        "e67604961f7e8c8a5443d95cf91f6e4cfa14a901eb6d44ac4bdc06d0adee98d3"
+      ],
+      "scenes/S14.blend": [
+        81246473,
+        "120225c8ca6ce9e74b5235f112f28f8aa8ca39ba7dd3623ee82ea37904b2bc09"
+      ],
+      "scenes/S15.blend": [
+        271133,
+        "a5bcf821d9276e4f3fcf3b794cc3a2024255f7ba003dccbc48c98abd51d9af5e"
+      ],
+      "scenes/S16.blend": [
+        271307,
+        "c7a06ca8bb7bc9a617c5171b8fd8b87b660305b01da73ef28201ecac453513c9"
+      ],
+      "scenes/S17.blend": [
+        177651,
+        "c127e31d82ab04370a2eccb36fa22df0af99ae8315716021fc9fb915c3ea1a96"
+      ],
+      "scenes/S19.blend": [
+        847275,
+        "aa2f46b8a4dfea5e3108c80a211005bca6dc8da9e0ebd4e538a35c85f6fa755f"
+      ],
+      "scenes/S21.blend": [
+        863558,
+        "1fcf79dfc22ce08bf4f6908c0ba2d0d943abc372673d63e4ae92d96277c18421"
+      ],
+      "scenes/S22.blend": [
+        104444126,
+        "3d734ef747ac1c4b90abc41ce682356569bef7956e246bf5f848d12c91b2bdc1"
+      ],
+      "scenes/SH.blend": [
+        249377,
+        "2a9d38976743c33ccf960cb8c09e86ab4363924cd6bbee49399ff3198dd590a4"
+      ],
+      "scenes/SP.blend": [
+        81750212,
+        "5bc511b264677b9af98d9696f19a4fe83a712dae4a904a089872698ba3540034"
+      ],
+      "scenes/VP.blend": [
+        222500,
+        "5f2599131d2870b53aed3b88069546076c0c219552507916f6d7bcaa059a833e"
+      ],
+      "scenes/WH.blend": [
+        2403820,
+        "a6a9cf38f1e4de5560dd9b031a851d262f471e107fb2ab141bea975e4b2f836c"
+      ]
+    }
+  },
+  "smoke": {
+    "bytes": 306803119,
+    "sha256": "8cb9362ff5e5e0f464fda4bdb0647b6950d4bd6f59f899c73c6aa3490f2268d9",
+    "files": {
+      "out/film/sim/blast/0000.npy": [
+        14930048,
+        "a6d118f4cff2a552cb1861bee54c54cc5ae6f2a5d18bcf47f923b4933125e03b"
+      ],
+      "out/film/sim/blast/0001.npy": [
+        14930048,
+        "75ab7bb96c7c7192667bdb458b03598213be018778c5e4e7ebb7d29f525859b9"
+      ],
+      "out/film/sim/blast/0002.npy": [
+        14930048,
+        "30bb9f09ab7ec9ff86037d1d06bd1898e8deb88c21be9ae6aaa22edc67362b7c"
+      ],
+      "out/film/sim/blast/0003.npy": [
+        14930048,
+        "2b403dd9c6a81987b7dd6d846635f28512af12c6df8fc6d13b47f5682aaa7a72"
+      ],
+      "out/film/sim/blast/0004.npy": [
+        14930048,
+        "11f1dd2cd67741a6e06fd254d4d1004b862251baaaaed9cdbdf8291e75c65eba"
+      ],
+      "out/film/sim/blast/0005.npy": [
+        14930048,
+        "018df2e807e2aabc6a3134441909cb770fb106a97e407dadabb19a4c7b5e0464"
+      ],
+      "out/film/sim/blast/0006.npy": [
+        14930048,
+        "f7b22b9bcb5a01f9ad17cfa06b7f71453365c046a1437ee2cf8b3d239ab201dc"
+      ],
+      "out/film/sim/blast/0007.npy": [
+        14930048,
+        "c8fe4631d93bfbc8d5a6aa4781d92bdf8f3c69c87f572fc3378f8ec901577b75"
+      ],
+      "out/film/sim/blast/0008.npy": [
+        14930048,
+        "07f9b02cd1f92d3d373885035c82adbabd2e5759242abbcaf85972b5d63ed8e9"
+      ],
+      "out/film/sim/blast/0009.npy": [
+        14930048,
+        "d40dfe711259f547f917ab600d23a3adff98a808a7e63d37df9eae08bb043b9c"
+      ],
+      "out/film/sim/blast/0010.npy": [
+        14930048,
+        "cb6fc8e329ff5b39548202134407820c80c44d2b5f844dfdad7922e141b9f290"
+      ],
+      "out/film/sim/blast/0011.npy": [
+        14930048,
+        "aad9d7f187cdb470a48230b41562032a1dafad910457fdfe87f81f2d7d3c36ba"
+      ],
+      "out/film/sim/blast/0012.npy": [
+        14930048,
+        "f0df48650f633719f9b51b5064d8c2f71a24a8ac41aae059b8175a440ef9af1d"
+      ],
+      "out/film/sim/blast/0013.npy": [
+        14930048,
+        "bf48d3012f7b4376b49505bc45515cab7f3fe7c6b4c42a822d840f3d25cef9a8"
+      ],
+      "out/film/sim/blast/0014.npy": [
+        14930048,
+        "695bd43dfdf993234418601af67d6b3fcc4c66386872c48b758a0bff4173a85e"
+      ],
+      "out/film/sim/blast/0015.npy": [
+        14930048,
+        "e2b2d83477043f94bbbfc95a0798b5e446c7031caff23d3df065926f60b33ca1"
+      ],
+      "out/film/sim/blast/0016.npy": [
+        14930048,
+        "4aa278c4073535b64837979344af81ace561b2a1eac6541782504d9540fcae26"
+      ],
+      "out/film/sim/blast/0017.npy": [
+        14930048,
+        "9c5bffe7e00e526edb71e507b37e620beb6f43cd8440000e7dc5280385bbc0cf"
+      ],
+      "out/film/sim/blast/0018.npy": [
+        14930048,
+        "0e2bf2dc8eefd0428d805e0ff91d8a274c09dea0c6c4fcc35a7f0f24bdb0d1b5"
+      ],
+      "out/film/sim/blast/0019.npy": [
+        14930048,
+        "52772478bc05cdfe4e498d42028121ca4e121400b11145a38e78e433c9e6039b"
+      ],
+      "out/film/sim/blast/0020.npy": [
+        14930048,
+        "6cff5bfa35fc370c5df935025c6a24aa6586813d9b0486f0ee9bfbe63d8dff16"
+      ],
+      "out/film/sim/blast/0021.npy": [
+        14930048,
+        "41cb1eb9419da81d013cabfd32d47c4affb8ebb703bbbb6146f07d3486e7f74c"
+      ],
+      "out/film/sim/blast/0022.npy": [
+        14930048,
+        "79615fd2a523d70af16d224b44283a05761e1acf9d1fd4e770acd120f2e44938"
+      ],
+      "out/film/sim/blast/0023.npy": [
+        14930048,
+        "e23cb56e3ab528500ea5f6d49cb62ffe0c0a53844663a1a7d880ae8316b35570"
+      ],
+      "out/film/sim/blast/0024.npy": [
+        14930048,
+        "da0b2f3a77905c5c9e9f88d481d691ef721ec98e5446d223acfe05e9a02af150"
+      ],
+      "out/film/sim/blast/0025.npy": [
+        14930048,
+        "191d687ca9b2cb30080e274d17299ddd183c95c6d7d3ff90e850eebfd94906a7"
+      ],
+      "out/film/sim/blast/0026.npy": [
+        14930048,
+        "10ca85b5a53840f8a32ad590fea9dcdc8cf93caf692de311dd1e10d3e595aeb5"
+      ],
+      "out/film/sim/blast/0027.npy": [
+        14930048,
+        "fc5429ecfd813c19c52f98bc3d8b2bad9ffda61bd41318c6ac2197065d4e0540"
+      ],
+      "out/film/sim/blast/0028.npy": [
+        14930048,
+        "388b220cb526fda54cdd699ae19fc8281c23e562fb229878248ef5d5d10d819c"
+      ],
+      "out/film/sim/blast/0029.npy": [
+        14930048,
+        "4fa6358b4a45b9fdd32e024d6e97c208d5c2ff81fdfec28db5d5f411a749e9b9"
+      ],
+      "out/film/sim/blast/0030.npy": [
+        14930048,
+        "145855c997492e216f5c62b73b4c04dcee2b671bb3bacfb4a207c69741179d24"
+      ],
+      "out/film/sim/blast/0031.npy": [
+        14930048,
+        "55eb9c84dacc1bea50d8e348ac8b144ea4ecdaa005162623aa2a66c5a8bb2935"
+      ],
+      "out/film/sim/blast/0032.npy": [
+        14930048,
+        "b240b212986fce1dee5505deb5b07b1875a010f188bc90c82d66270df52a5a42"
+      ],
+      "out/film/sim/blast/0033.npy": [
+        14930048,
+        "136de85c2eb39349660b2d7685cb57739dd99aff22b9ebd60002c62317f0d2c8"
+      ],
+      "out/film/sim/blast/0034.npy": [
+        14930048,
+        "5228be297320b3be71ce5d108ef5892ed23537a6b8c77eb7891a67ae5311100d"
+      ],
+      "out/film/sim/blast/0035.npy": [
+        14930048,
+        "cbe97d1429ba82a31a6266b1b1c60fbc8c8cf6a73f72dee64abd7ddb2da0c702"
+      ],
+      "out/film/sim/blast/0036.npy": [
+        14930048,
+        "8cffae7318e0b2b825333e6aac7f1dc19bba822c510530936ea0ecab66a0d8ba"
+      ],
+      "out/film/sim/blast/0037.npy": [
+        14930048,
+        "bd4fb3f9f73d4f2a8e270c3400f3a828b49c97b34f259fec79a5b5be21fa788e"
+      ],
+      "out/film/sim/blast/0038.npy": [
+        14930048,
+        "ee6a2d62cf7cba8b2f176d9c59ebb5d0f1b0c5b20823186009f5f8e08ec250e1"
+      ],
+      "out/film/sim/blast/0039.npy": [
+        14930048,
+        "c42c9db5dbe4b5381c54dd6f27519ca8979ac3b168195b8ab9ff242e7ec3a008"
+      ],
+      "out/film/sim/blast/0040.npy": [
+        14930048,
+        "1f5934742a909d6c94456d6f1bf666085087f4a8118b4a0927b21a1291bb709e"
+      ],
+      "out/film/sim/blast/0041.npy": [
+        14930048,
+        "c6962f1ba16687c1e63ae24001858633f5ff6aa10464a2024ce42739805f743c"
+      ],
+      "out/film/sim/blast/0042.npy": [
+        14930048,
+        "c2c5e03a1bebcc51bbcad52fb863cadd0d587cd0f550b0c00ee2553511d755f2"
+      ],
+      "out/film/sim/blast/0043.npy": [
+        14930048,
+        "d1f93640a172b137a437c8e9149e2e7b122dc1f80ad84e4df3e998a363b7f5ca"
+      ],
+      "out/film/sim/blast/grid.json": [
+        115,
+        "74d03f66e49c3cf36410550fb5a9495b540eb9cb2df989ed45f2cbbdec754d7c"
+      ],
+      "out/film/sim/depot/0000.npy": [
+        26542208,
+        "c154e477ae15feccf1113fba4af671979d7732eeb84d35d6e33256daa12c1e3e"
+      ],
+      "out/film/sim/depot/0001.npy": [
+        26542208,
+        "561eb0402740b796e37aaec34e24c356722179448ee00e0cb43b626b6c62e844"
+      ],
+      "out/film/sim/depot/0002.npy": [
+        26542208,
+        "5f3da45d97bb8ddaa1988b505021263a3f4eff0a5655dcfce10765c9061df0a1"
+      ],
+      "out/film/sim/depot/0003.npy": [
+        26542208,
+        "3206768be0199084eef62fd9595f873e58f97629ce267c494176da71b97c0172"
+      ],
+      "out/film/sim/depot/0004.npy": [
+        26542208,
+        "6b7d3ffd4afacf0b80998282c0641906d55db7e5ebe089ad178c22c75524a6c8"
+      ],
+      "out/film/sim/depot/0005.npy": [
+        26542208,
+        "77d59b9745b141a8c80ab595f9ef0f3755a10b467e410540e0ef12106bbad1ea"
+      ],
+      "out/film/sim/depot/0006.npy": [
+        26542208,
+        "2050d6c036b82499e911993be6de0c6a613f7c2c7c1e4150e6e086bbcad553b4"
+      ],
+      "out/film/sim/depot/0007.npy": [
+        26542208,
+        "e55b3632bee285ae825b7efa7aae5c120b6c131bb96c6edd58d755fc838205f0"
+      ],
+      "out/film/sim/depot/0008.npy": [
+        26542208,
+        "e07025fb7fb1486d6aeb44e0e7f0316e131a367c59b6d040cc327b442fc09d38"
+      ],
+      "out/film/sim/depot/0009.npy": [
+        26542208,
+        "ab7674e52543bfa7c52227dc2a132324a11415c927c73d2ddba44666dbc9984b"
+      ],
+      "out/film/sim/depot/0010.npy": [
+        26542208,
+        "6fe11f9d65cf844d60d0bba442965ad208531edd9f06f8238859ab0e58dfa5da"
+      ],
+      "out/film/sim/depot/0011.npy": [
+        26542208,
+        "a6c7624f8bacbb83b4ae2ff4b66852c9cf82d3c8d5afb63428f6b4edf96cd74d"
+      ],
+      "out/film/sim/depot/0012.npy": [
+        26542208,
+        "6d0fc07ac49b582c98e682d3215fd4fa60e7f0c52606f9fba785e87b10f72b3d"
+      ],
+      "out/film/sim/depot/0013.npy": [
+        26542208,
+        "0cef1f0dd59472ec1cdffa431a62a51bf33b314f3f586c7e529492d3f27b6ba6"
+      ],
+      "out/film/sim/depot/0014.npy": [
+        26542208,
+        "7ec5ef571ea5da5a5d1d478f0d7ac417b476b10bfaa2f978f54bdecf0a8fee0d"
+      ],
+      "out/film/sim/depot/0015.npy": [
+        26542208,
+        "e79e897d0f459a6d897f247ee8a6d2ad3264db7d3f7232c67e9c43bf3747c845"
+      ],
+      "out/film/sim/depot/0016.npy": [
+        26542208,
+        "216e9d47fe36b78b27ce5ac096a55ef7603f685ecbd9a60545c7177c01abf5c7"
+      ],
+      "out/film/sim/depot/0017.npy": [
+        26542208,
+        "0a6aac27c09d81a4aa39da1215dcbf21e7107c36e397e9ea320ba55c1414a7ca"
+      ],
+      "out/film/sim/depot/0018.npy": [
+        26542208,
+        "cbae50b8850bb98fe09bc2f4f7e39428e6cd531b81442457284ad670230f2107"
+      ],
+      "out/film/sim/depot/0019.npy": [
+        26542208,
+        "dab1d528aee12e29d0272d9c62e26dd04c99adce83a1022791e04d2c4df610c9"
+      ],
+      "out/film/sim/depot/0020.npy": [
+        26542208,
+        "13b7e85f0e6132653d38d217becd7d04a6d81502986e50aecf78733e7c5b2621"
+      ],
+      "out/film/sim/depot/0021.npy": [
+        26542208,
+        "435150591ef7953d10de4d921262cab81274543a3597a09c24d27245da2a0eac"
+      ],
+      "out/film/sim/depot/0022.npy": [
+        26542208,
+        "c43fd39b4ba8e6f06e2d0c23d38d93deb38a38e02c7346202b018fc15f5760a3"
+      ],
+      "out/film/sim/depot/0023.npy": [
+        26542208,
+        "d15d398ac0033299376c5f95f2adb796d1d8c5186dc975bf1d196259468c3667"
+      ],
+      "out/film/sim/depot/0024.npy": [
+        26542208,
+        "68d73f7485661cd640c111f231e3b5a5e489756d6661205e999c4b70543e4ca4"
+      ],
+      "out/film/sim/depot/0025.npy": [
+        26542208,
+        "a75a723985403f448c5f1adfbb52dd529379ce37185d051f9ba55810b176c27f"
+      ],
+      "out/film/sim/depot/0026.npy": [
+        26542208,
+        "218363bdf7afe0067a2451a6fdf4b63fe5667944e765d1d62bb59f23615b82f4"
+      ],
+      "out/film/sim/depot/0027.npy": [
+        26542208,
+        "13b284989cda91efa2e5a10f59a5c1dabc201085ba8b50071973aec3b1de3be2"
+      ],
+      "out/film/sim/depot/0028.npy": [
+        26542208,
+        "edd3508904d09cb4e97838aa0e92a14067ef94d80cc6b3c51a12d74f7db98dae"
+      ],
+      "out/film/sim/depot/0029.npy": [
+        26542208,
+        "28fd00f66a79ac6d9e87033d64406f68a314a20aa4c68a85d91f71fc369cca2e"
+      ],
+      "out/film/sim/depot/0030.npy": [
+        26542208,
+        "44d1ca17ec54c0d2874c92f0f5c321faafc4f534c06bb35df523a7b540e67324"
+      ],
+      "out/film/sim/depot/0031.npy": [
+        26542208,
+        "c9b22b78d2ae3a2e91e5782c04acf6193e2dbc378a5320ab3f3c7223e7dfd796"
+      ],
+      "out/film/sim/depot/0032.npy": [
+        26542208,
+        "13a8a23238528ec79cfd24e0b3ed61ef18516bac7ae9e3088284842e1a96e45b"
+      ],
+      "out/film/sim/depot/0033.npy": [
+        26542208,
+        "3d62fc41af74e056e91d14ad8d92bc7956a82407792551b73dd351c159fdd47e"
+      ],
+      "out/film/sim/depot/0034.npy": [
+        26542208,
+        "3ed9aa051763bfa4b4d493b68560df66317e418b8193fce75ba04f3bf5507a7f"
+      ],
+      "out/film/sim/depot/0035.npy": [
+        26542208,
+        "10c6dd78f2220357cd20aae830a7e427c799e364afb0841c47b2448020d9f56b"
+      ],
+      "out/film/sim/depot/0036.npy": [
+        26542208,
+        "2e3f82f9280ed0308f6b61a13df23233488fc151c37a690eeda3e6137c488696"
+      ],
+      "out/film/sim/depot/0037.npy": [
+        26542208,
+        "3dd665ed3c00dd37bfb2adfadc052d1f4fcbe8e0c99e3c2628a570b59b5e6b20"
+      ],
+      "out/film/sim/depot/0038.npy": [
+        26542208,
+        "8be8fb50d0bca84ce77edc0a5ff28be34fa75a70aa3038203dcf05d6efde65e9"
+      ],
+      "out/film/sim/depot/0039.npy": [
+        26542208,
+        "2850d02956f5110282d29a10db650993551ed4ba6e8afe5a3d3ec6958fa64272"
+      ],
+      "out/film/sim/depot/0040.npy": [
+        26542208,
+        "9528652ba0ba272929ee9efe609ae9067ba32e38d0825503ba37aec4bcd96211"
+      ],
+      "out/film/sim/depot/0041.npy": [
+        26542208,
+        "3340c55ff4404ef8dcadb9d077e77406cc597862e82347a44c07368a13854061"
+      ],
+      "out/film/sim/depot/0042.npy": [
+        26542208,
+        "684e8b620f4e7364c3b057002b99b3dff741a8b51ad12a1d946b1175ed4a689a"
+      ],
+      "out/film/sim/depot/0043.npy": [
+        26542208,
+        "4b38bed84021117539ea7c97f0b35602191c6678b650ddeb4a454867bc5cb916"
+      ],
+      "out/film/sim/depot/0044.npy": [
+        26542208,
+        "e341a9c350b7e1b923b91e5259abdeadef879b82d051e4cdb5d94cebbc992754"
+      ],
+      "out/film/sim/depot/0045.npy": [
+        26542208,
+        "fc8fb62613f1b97fb491c7ebb162d0f760d1115c07e74c6dcaa279ae5569e062"
+      ],
+      "out/film/sim/depot/0046.npy": [
+        26542208,
+        "9a339de1286f5e5ec9c33877becd504bfc647af4d72d2c3c3270edf16b10b491"
+      ],
+      "out/film/sim/depot/0047.npy": [
+        26542208,
+        "ef1d9dbc32a9393c5d58e7c7cec2ea56371ab86e55ddb2e26b92e03b6398743c"
+      ],
+      "out/film/sim/depot/grid.json": [
+        89,
+        "21ced9f29d4683cb4da3e1a1ea97ac28af9508ab09ad462f6e651e2a353783fc"
+      ]
+    }
+  },
+  "pad": {
+    "bytes": 681160905,
+    "sha256": "e47ada46ffa138e17c8b7631c53657bc8c78da04f678721d628e66bc46e87248",
+    "files": {
+      "out/v10/clean/pad13_000.png": [
+        6308474,
+        "895a494a6e64aa525bf12278f4cb73d3843e9f9e71b1edf798149c04751a6579"
+      ],
+      "out/v10/clean/pad13_001.png": [
+        6309144,
+        "ce81843b0e63cc29546e88cffefc5ce280586c070802309de28bdcd6b0ff4b02"
+      ],
+      "out/v10/clean/pad13_002.png": [
+        6320584,
+        "7cbc70a9a2ea29d0c05e62931ccc2cdeb414a4aa6aa1daf4722db8406e6c94d8"
+      ],
+      "out/v10/clean/pad13_003.png": [
+        6334208,
+        "37ea176b8429376f10b500ac930ecc02b8b861053e3979767d2360569ea71663"
+      ],
+      "out/v10/clean/pad13_004.png": [
+        6337490,
+        "c5884bc5dd6920ddbe344f3b94afb16541992d29f0ece7f20767ef4c96903624"
+      ],
+      "out/v10/clean/pad13_005.png": [
+        6339005,
+        "c702cf4039baa8aab479690f03da3e400aa257eb7a9797c23d6d8e5e7660b98e"
+      ],
+      "out/v10/clean/pad13_006.png": [
+        6338089,
+        "fa6bc25da829cf3837c43bd359694fcc99448e67e6a144b90138ede10287d964"
+      ],
+      "out/v10/clean/pad13_007.png": [
+        6341436,
+        "35f7df3a6499920092e2485e2d8790d7d726fef346b60b959385b3dd0cbe90f2"
+      ],
+      "out/v10/clean/pad13_008.png": [
+        6345889,
+        "46331c314d7725163019d9c662132c6b8b18b18315420b073372878ddee7cab6"
+      ],
+      "out/v10/clean/pad13_009.png": [
+        6350972,
+        "1c347d131d97153020dc4512079c3f226a14897f18da38b8b3743fd555da5e4e"
+      ],
+      "out/v10/clean/pad13_010.png": [
+        6358533,
+        "04b971582a35f176e5017dd6dc1a67c9758b007d8d35b429efed63e341681c54"
+      ],
+      "out/v10/clean/pad13_011.png": [
+        6357612,
+        "8d0d5f93c1455b82af8a0e7fcdd513404eceb62a54b1f78456a8916d61ee06d5"
+      ],
+      "out/v10/clean/pad13_012.png": [
+        6362059,
+        "75e9acb09fcde703cbb8a4ba3b198d6347f892e22729e7d4724f6436f535579c"
+      ],
+      "out/v10/clean/pad13_013.png": [
+        6373152,
+        "76fe55436b2c50707888cb33ff285f5f8ff4a8a9d1036db0240b1917e518d38d"
+      ],
+      "out/v10/clean/pad13_014.png": [
+        6376163,
+        "f4e5754cdee35af15f1ce7e5530841e173c346e4b913952d2d053ad94d8460c3"
+      ],
+      "out/v10/clean/pad13_015.png": [
+        6374687,
+        "e3644be27103da7929ad9c3cced9b312db2a445f010f8d73e2f41919911b4e40"
+      ],
+      "out/v10/clean/pad13_016.png": [
+        6392000,
+        "8b402e96ea487e04d06c9b679e7faaf651aa79f0b8e7cde924736599b8e390e5"
+      ],
+      "out/v10/clean/pad13_017.png": [
+        6379413,
+        "0124308957e6e845130ab59d22a1d8df4f0347f97b617dd75f02f4b8638cf833"
+      ],
+      "out/v10/clean/pad13_018.png": [
+        6388783,
+        "4169c506ef83194acd6d89efb4c89fec3f24a5de51d161d089827681bb6ff488"
+      ],
+      "out/v10/clean/pad13_019.png": [
+        6401860,
+        "50a41a2d6e664b15ce37875da5c99a5556071ba2c0c8dc32b779eaffb6af71ba"
+      ],
+      "out/v10/clean/pad13_020.png": [
+        6406124,
+        "b814a0b0af84d3889eeb28c324bba598338693f4a040750b851744958e6ae30d"
+      ],
+      "out/v10/clean/pad13_021.png": [
+        6405238,
+        "f32a1580115a5169fcd3e8ea458056315ac506ca85fbe9df10ac1e144236f1e8"
+      ],
+      "out/v10/clean/pad13_022.png": [
+        6423616,
+        "24def5e1c19d14019151a24ab9c0f9f1bee4f7fd01e7eade934e189fa46cfb34"
+      ],
+      "out/v10/clean/pad13_023.png": [
+        6425227,
+        "4b2c77fd5351467a934b124f5345a261ea241eff568b35d923c0898dc4b77061"
+      ],
+      "out/v10/clean/pad13_024.png": [
+        6430019,
+        "501650b67681718d3018cf17ff6fd6da99081d464f2c7e8538a38c0fe9ca79a7"
+      ],
+      "out/v10/clean/pad13_025.png": [
+        6431983,
+        "027b858b87bf7bdc19889b8aabace11470fe418cf461e284145f653b7916f783"
+      ],
+      "out/v10/clean/pad13_026.png": [
+        6437268,
+        "070ee541ecbd6ff96cada4dcfe366b2ea1e9180273e6a7e0d552d65834046f0d"
+      ],
+      "out/v10/clean/pad13_027.png": [
+        6453120,
+        "2482a088e6825b1e7fc56ad82f0cbe4c90e5d84a788e2df76f7df6ab9d02beba"
+      ],
+      "out/v10/clean/pad13_028.png": [
+        6455430,
+        "98ff46caf72df9630d9416a09f1f5a0f091282291acfa89044fa164768163612"
+      ],
+      "out/v10/clean/pad13_029.png": [
+        6464222,
+        "634aeaa4237a21d04396801b693eebe100e15a462535c97965d74fd9da2a0a96"
+      ],
+      "out/v10/clean/pad13_030.png": [
+        6480079,
+        "e88832f8a608a8af8512716d03eb6390f48e059cb3ee8528f6030339bac17ddb"
+      ],
+      "out/v10/clean/pad13_031.png": [
+        6494072,
+        "935945a14ab2dc8fc188b9520d3febafcab9d0180141eaaaf7410d769d3ce607"
+      ],
+      "out/v10/clean/pad13_032.png": [
+        6486651,
+        "cca87dcacb91ad545798a41501106ccb91acf1fe414a2c8f903f8fedc9fc90b1"
+      ],
+      "out/v10/clean/pad13_033.png": [
+        6487924,
+        "952a7d2b5df59820355e6cea0d132778c5ff2aeec0f0bc12a8b25758e06dbb67"
+      ],
+      "out/v10/clean/pad13_034.png": [
+        6490032,
+        "440dbffc165e9c60a945affcd15d241670a77f023dd003f69b7c0af39bdcb53e"
+      ],
+      "out/v10/clean/pad13_035.png": [
+        6493443,
+        "47b3baaf7b569340ee9fdc0457cf7b4ec295a055ee4efcda2f457f17c2a8b145"
+      ],
+      "out/v10/clean/pad13_036.png": [
+        6499742,
+        "092a8934c341d14397f9f945f6e161cdf76fca34bc94923fcd29d227c259beeb"
+      ],
+      "out/v10/clean/pad13_037.png": [
+        6518698,
+        "2e19bb92c0ac926cb922085c8a8bc8a03014552d31739a73d91d627fd31d27d0"
+      ],
+      "out/v10/clean/pad13_038.png": [
+        6534484,
+        "befa65c811c430f490002ce4c344d51e658932e7382376df0f9bc251bdbccf40"
+      ],
+      "out/v10/clean/pad13_039.png": [
+        6537130,
+        "498585160f74cf2e90dbadffa1e28b336e625a8c380dc3b32a682d7c5efe48da"
+      ],
+      "out/v10/clean/pad13_040.png": [
+        6538878,
+        "c5589e2554606d3eaaadeb49961737cd83ee99a4338005da9f1a664424b9e449"
+      ],
+      "out/v10/clean/pad13_041.png": [
+        6545353,
+        "bb6b33531d609e34a1b5fe0d3d73d6e33316ecb8a0856e21a293e79f1c31a5b2"
+      ],
+      "out/v10/clean/pad13_042.png": [
+        6550272,
+        "7dc6d9bb2558fdfa2cad220269fbf89338b0991ce96a9f6b9640b5d9ea4374c8"
+      ],
+      "out/v10/clean/pad13_043.png": [
+        6565387,
+        "6f5a452ea31a89021f04ed9122eb4a8e7748199ddbbd4ae197f65b02d0cac9e6"
+      ],
+      "out/v10/clean/pad13_044.png": [
+        6585054,
+        "ea2d7ce249fed53e82483b9c8b7e44d71f8e62a627e0a58997a69c85fb4332f3"
+      ],
+      "out/v10/clean/pad13_045.png": [
+        6588836,
+        "f8a9cb6d12c26cc8de86027c2274a256a9e660ab7779e5a6262fc29911cc35c5"
+      ],
+      "out/v10/clean/pad13_046.png": [
+        6600682,
+        "93062843f2e1277299c0f8a9a0992f65de25a0e33d3124e05f5bc8f894628b87"
+      ],
+      "out/v10/clean/pad13_047.png": [
+        6617560,
+        "2430a2db0f6cb9129e57c4b4d88981e9e550e5f488cdc045d2032d25b7fb422e"
+      ],
+      "out/v10/clean/pad13_048.png": [
+        6615809,
+        "a3a8d90cc0319c9dc4fa3f1dd6da16b4d9f038b250c507b2486b241440b692d5"
+      ],
+      "out/v10/clean/pad13_049.png": [
+        6617369,
+        "418123694d5e5794d02206c7eeeab7a22b4afc794a5cff3f2049f504f9f3cd45"
+      ],
+      "out/v10/clean/pad13_050.png": [
+        6623574,
+        "45a6c6b8b356f08dbc4fc0da2dfee4e9ac7ac8e3df02aaf8d005b3e1449ffc23"
+      ],
+      "out/v10/clean/pad13_051.png": [
+        6617976,
+        "622e3c9b2a49f26c49399a7f5355d8689abe3bd2bc92a735b6a07b1c2002502a"
+      ],
+      "out/v10/clean/pad13_052.png": [
+        6610789,
+        "8c10142be7d26a9f4514fad81bbdbd6e2ff1985a2a360e51dc256c59cd0f844c"
+      ],
+      "out/v10/clean/pad13_053.png": [
+        6618170,
+        "7f295e3eb8380440fb8ae4b828f0a21e0d746cd93b3ad15939f9c712b34b40e0"
+      ],
+      "out/v10/clean/pad13_054.png": [
+        6623992,
+        "b9642c2f39aa39bd224cccb6bdf70e0a31774dcebf9a1b64ff24ae8121a53271"
+      ],
+      "out/v10/clean/pad13_055.png": [
+        6618088,
+        "55a2ae88fe129d17fc9b73d262405d5f53c1535fc3178a4dfbef5eb226ab6c6b"
+      ],
+      "out/v10/clean/pad13_056.png": [
+        6624572,
+        "1d2464e56699b3eafac2e523e5dc0f94704ca19d75987271ecb90bbc495569a4"
+      ],
+      "out/v10/clean/pad13_057.png": [
+        6626542,
+        "11a91e1dab9da3e50f82026ea05b07f6fe05f7adcfd616644d0fb9db8744d8fa"
+      ],
+      "out/v10/clean/pad13_058.png": [
+        6629078,
+        "12ef40620e89e19f691a7ddaf46c8dee957004156ba90eaf06b145e3bec0dda9"
+      ],
+      "out/v10/clean/pad13_059.png": [
+        6632181,
+        "5dd38f6b1226cd3f07dd398d6e45383eea31d7d54796324f5cf39c7b09f206c3"
+      ],
+      "out/v10/clean/pad13_060.png": [
+        6623809,
+        "31508464f9f3bf28e6a3b56f0e4ba4eb1b22c2c718a9aa5a16fed407abc47373"
+      ],
+      "out/v10/clean/pad13_061.png": [
+        6624602,
+        "ec82091bb941822f225e6785786bc62c304593f173a8d05cc87df7be5216b33b"
+      ],
+      "out/v10/clean/pad13_062.png": [
+        6621082,
+        "27620937d38ce5d8e994e8dd08f9ff5c11d1796d416b5748e4d509a8c46b92a6"
+      ],
+      "out/v10/clean/pad13_063.png": [
+        6624268,
+        "6ee1ca2a49dc3b36332e36d0f2bcd1e4eb5d7ba4c7b46f8aee5b033ad408b60a"
+      ],
+      "out/v10/clean/pad13_064.png": [
+        6623711,
+        "f12d5f11e29da9d15bab97e564b8b2daa869c8f45a598ec1e967c2fdb6cf13e8"
+      ],
+      "out/v10/clean/pad13_065.png": [
+        6626440,
+        "948b46ebeb2028486765cfd669d856be9fcd71f44b3ae5865564f36bba9eaf87"
+      ],
+      "out/v10/clean/pad13_066.png": [
+        6609248,
+        "7c3802b42983c405bbd447c1e12df5d47c2ea365b54e35af86bcbced7c0f6d78"
+      ],
+      "out/v10/clean/pad13_067.png": [
+        6586953,
+        "29aaf0852b73a4691a80599b1a385b0a63b07d21f176924af89bf1750b774bd8"
+      ],
+      "out/v10/clean/pad13_068.png": [
+        6587526,
+        "43143b03a43265444f3664fdad70c893d45b412eaf2ad67738607e6cd4b4c49a"
+      ],
+      "out/v10/clean/pad13_069.png": [
+        6590487,
+        "21a95fa6495143fbc8db3aa7437d8269208ba71426bac2880c11ba69235f22c3"
+      ],
+      "out/v10/clean/pad13_070.png": [
+        6590296,
+        "0fb74c19e12a926e930d3d6c6b29ea9cbe02aa0e045f403c66de9383231e7a8b"
+      ],
+      "out/v10/clean/pad13_071.png": [
+        6595490,
+        "d16f0129a9f515031b58356dd6732dd76642a1695e27666593daaa91cb720845"
+      ],
+      "out/v10/clean/pad13_072.png": [
+        6605109,
+        "e7f65cb0867ef7f85db0875b61954c0973829e774a61ba45c9fbc650fbedde3b"
+      ],
+      "out/v10/clean/pad13_073.png": [
+        6620301,
+        "36618e93b0097c9992a65f9422651ea0e7fa0db9261617df4bddd16d6c817829"
+      ],
+      "out/v10/clean/pad13_074.png": [
+        6621320,
+        "07cc4fd1de5a4dab84b213ad80ad7d3c802daabb0bf3292a49cef7e878e8d481"
+      ],
+      "out/v10/clean/pad13_075.png": [
+        6625179,
+        "043d45311ea173a0e351015848bc3cbc568cb616fbffecf7a07bc28518f5e87c"
+      ],
+      "out/v10/clean/pad13_076.png": [
+        6631512,
+        "c1a8e34898608609fec9558db37e92979ee28354143dba3de1ea0267bece1329"
+      ],
+      "out/v10/clean/pad13_077.png": [
+        6629736,
+        "606da5de8a9d610d5990a1559ac49c94d656792ecf796f51f259505ec7652985"
+      ],
+      "out/v10/clean/pad13_078.png": [
+        6630484,
+        "5074836a3c28adaa4e8cbdbf564700201ea0918ca4255e1d3d5cc15f9697ea4a"
+      ],
+      "out/v10/clean/pad13_079.png": [
+        6638890,
+        "170e6fcec2ef6cda6b2fb7e6ecc6786c2d7ef99a61b39767bb757347fea7223d"
+      ],
+      "out/v10/clean/pad13_080.png": [
+        6650893,
+        "2edaacfbe8cfef699438b4c768c101faba90eb4db6eaed4c3c0d7fed8765e9e8"
+      ],
+      "out/v10/clean/pad13_081.png": [
+        6643262,
+        "8c08984fe3f7739f318227d9073067cea4d0155c47234ab3ade942ecc412b4f8"
+      ],
+      "out/v10/clean/pad13_082.png": [
+        6640727,
+        "a6d2a4c134182d4c1c590854f28ee1ab4f11b76bcc2ec94c125f03cd9b77ea04"
+      ],
+      "out/v10/clean/pad13_083.png": [
+        6647928,
+        "f09ca1f65b4b450e3e1579b9337e55dbfbfc6dc44201454a2018100ee938930e"
+      ],
+      "out/v10/clean/pad13_084.png": [
+        6648335,
+        "dce68cea62b78146e106220e910cd665c9ac68e12fc20ad0ecc83d9b6e2ddade"
+      ],
+      "out/v10/clean/pad13_085.png": [
+        6640783,
+        "31639c1f008ae9fcc389f9968dfb13f6f210b28f6b4d96d2d54d7d726ee01206"
+      ],
+      "out/v10/clean/pad13_086.png": [
+        6643034,
+        "fa3d139eb241c23c8f874ce7cf27217377142bfeea1dcf04d9d4fbbfc2fcd58c"
+      ],
+      "out/v10/clean/pad13_087.png": [
+        6647452,
+        "d179eb8ac54debeb5d791ab43f4c535e64e296a5fa9fc7c6c92a579b28976ea3"
+      ],
+      "out/v10/clean/pad13_088.png": [
+        6650981,
+        "f25be1b7bd21529ab6beb8dbd0a2d29ed9eefcc7aaf375a43e53e84118bd0d69"
+      ],
+      "out/v10/clean/pad13_089.png": [
+        6653857,
+        "f2f1b97aede54adbb6626380da1ae1763e178c9bee11a895f53e3c34b841a5eb"
+      ],
+      "out/v10/clean/pad13_090.png": [
+        6655681,
+        "d6c91f1208ae1d09312169e87e92292e6ce296ea2af539fdace609c8ffd32a7e"
+      ],
+      "out/v10/clean/pad13_091.png": [
+        6664457,
+        "56f7260f85c1ddc9518fab9fa8e7c60e5da5eb2bdac1da269c91dbc9994f2773"
+      ],
+      "out/v10/clean/pad13_092.png": [
+        6664032,
+        "ab347a1496ae494bb4e9e0a5cb883fede304de8a8927fc9b7103a4c4a4988493"
+      ],
+      "out/v10/clean/pad13_093.png": [
+        6676349,
+        "08d5f06994c7b1bbbf7b8ffddfd1b4ed00f79d3c2ca0c98725d4e3eeefce58a4"
+      ],
+      "out/v10/clean/pad13_094.png": [
+        6685495,
+        "6a5b64232eb3957fd8932a4e1975f99db0447cd5bf80c68f029ef38699fee2b3"
+      ],
+      "out/v10/clean/pad13_095.png": [
+        6695893,
+        "8a514bc94566d99104ab8cb1e721d9832504c1bcc4219eecbbd826677059857b"
+      ],
+      "out/v10/clean/pad13_096.png": [
+        6704338,
+        "0432c71d3e33e3c439984b8f855b53f786c22edab92ce282fcd224760647e393"
+      ],
+      "out/v10/clean/pad13_097.png": [
+        6711669,
+        "e4113b48bee26af4a37a9ad7325bdc08e2d46fb9e512bb8146449ce0836b8b3e"
+      ],
+      "out/v10/clean/pad13_098.png": [
+        6719938,
+        "af67ba9f9fc9b5cee4bb7119636dcc81991a93787b20c51f53a0ea5751e6d8c4"
+      ],
+      "out/v10/clean/pad13_099.png": [
+        6730001,
+        "e1e1e48f3a463e1b48d5ae0f9fc65ea767810f9034e46f418fb11b0f1064e675"
+      ],
+      "out/v10/clean/pad13_100.png": [
+        6737418,
+        "d322f152e9573f8e765123f8c794c1036680255b07844b08644c472402d36157"
+      ],
+      "out/v10/clean/pad13_101.png": [
+        6739415,
+        "ffeab775bc5117a9849eedd9463917d5b4dc55a77f0a32fd0ef510e83236b23d"
+      ],
+      "out/v10/clean/pad13_102.png": [
+        6744359,
+        "4ad722978ac06ddf9189f6679d684f70804cc0b0e3c1d9e64a2906733b1a8379"
+      ],
+      "out/v10/clean/pad13_103.png": [
+        6750406,
+        "dabb5d90adae81575dbe6f3b769f72e89f06c50743efc53afbe36ecd2c0c9948"
+      ]
+    }
+  }
+}

@@ -4,6 +4,10 @@ This is the complete reader website for the first ColonyX novel. It includes the
 
 **For Dan.** Give [this prompt](AGENT-PROMPT.md) to an agent with access to the repository. Ask to see the reader edition on a phone and computer before changing the existing site.
 
+## Edit or render the trailer
+
+Open [Sparrow.blend](production/Sparrow.blend) in Blender 5.3 for the full edit with three audio tracks. The [production guide](production/README.md) explains how to edit a 3D scene, rebuild the convoy blast and render the full film from source. Large scene files and simulation inputs are in the [private production release](https://github.com/tjagdish/sparrow-colonyx/releases/tag/sparrow-v13-production). Leave these files out of the published site.
+
 ## Preview the website on your computer
 
 Use Python 3.9 or later. No package installation, account, build service or media host is required after checkout. Run these commands from the repository root.
@@ -46,6 +50,7 @@ Publish **only the contents of `dist/`**. Keep the repository private. The defau
 | [site/](site/) | Editable pages, fonts, player, press kit, panoramas and all three video streams |
 | [gift/](gift/) | Preview-only files and menu changes |
 | [social-kit/](social-kit/) | Research and production materials for future posts |
+| [production/](production/) | Editable Blender timeline, raw environments, film source code, audio and verified asset installer |
 | [master/](master/) | Original MP4 container, packet order and file inventories |
 | `dist/` | Generated reader site, ready for an approved host |
 | `gift-preview/` | Generated local preview including the gallery |

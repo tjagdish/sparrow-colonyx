@@ -15,7 +15,7 @@ Save edits to the source files. Build folders are disposable. The original `SHA2
 
 ## Film and imagery
 
-The 96-second trailer runs at 24 frames per second. Its delivery frame is 3840 × 2160. The finished film includes material rendered at several resolutions. This package carries the delivered film, its adaptive streams and the social production examples. It excludes unpublished manuscript files, raw scene libraries and the feature's Blender working files.
+The 96-second trailer runs at 24 frames per second. Its delivery frame is 3840 × 2160. The finished film includes material rendered at several resolutions. This package carries the delivered film, its adaptive streams and the social production examples. The [production guide](../production/README.md) covers the three raw environments, the shot projects, the full timeline, audio stems, code and source packs. The unpublished manuscript stays outside the repository.
 
 The film's production notes credit NASA Earth, Moon and star maps, USGS terrain, NYC Open Data building footprints and Poly Haven surface scans. The original score uses orchestral samples. The title lettering and emblem draw on Dan English's cover. The illustrations interpret the book. No author's endorsement of any tool or service is implied.
 

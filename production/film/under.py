@@ -1,0 +1,41 @@
+"""Below ground: S04 lights wake down a hall, S07 they die toward us and the blue strips come on, S08 the reactor reads 95."""
+from kit import *
+shot, args = sys.argv[1], sys.argv[2:]; reset(['hall', 'lights', 'hidden', 'furn']); C['hidden'].hide_render = True; r = random.Random(3)
+w = bpy.data.worlds.new('w'); bpy.context.scene.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[1].default_value = 0
+if shot in ('S04', 'S07'):
+    B, N, HW, H = 2.6, 17, .98, 2.16                       # bay length, bays, half width, height: narrow and low (ch 1)
+    wall = soften(vary(bump(pm('wall', (.60, .595, .57), .42), 38, .12, dist=.002), (.50, .49, .46), (.66, .655, .63), .9, detail=7), .006); trim = soften(vary(pm('trim', (.30, .305, .31), .4, .55), (.22, .225, .23), (.38, .385, .39), 2, detail=6), .003); floor = vary(bump(pm('floor', (.17, .172, .17), .22), 120, .12, dist=.001), (.11, .112, .11), (.24, .24, .232), .8, detail=9); dark = pm('dk', (.03, .031, .033), .5); pipe = soften(vary(pm('pipe', (.42, .40, .36), .35, .6), (.30, .28, .25), (.52, .50, .46), 1.5, detail=6), .002); door = soften(vary(pm('door', (.33, .36, .37), .45), (.27, .30, .31), (.39, .42, .43), 1.2, detail=6), .004); sign = pm('sign', (.05, .052, .055), .6); yel = pm('yel', (.62, .43, .07), .5)
+    b = floor.node_tree.nodes['Principled BSDF']; nt = floor.node_tree; nz = nt.nodes.new('ShaderNodeTexNoise'); nz.inputs['Scale'].default_value = 2.2; nz.inputs['Detail'].default_value = 8; mr = nt.nodes.new('ShaderNodeMapRange'); mr.inputs['To Min'].default_value = .10; mr.inputs['To Max'].default_value = .42; nt.links.new(nz.outputs[0], mr.inputs[0]); nt.links.new(mr.outputs[0], b.inputs['Roughness'])
+    L = B * N; box('floor', (-HW - .1, -4, -.1), (HW + .1, L, 0), floor, 'hall'); box('ceil', (-HW - .1, -4, H), (HW + .1, L, H + .1), wall, 'hall')
+    for i in range(-1, N):
+        y = i * B
+        for s in (-1, 1):
+            dr = (i * 7 + (s > 0) * 3) % 5 == 0 and i > 0
+            box('skirt', (s * HW - .02, y, 0), (s * HW + .02, y + B, .16), trim, 'hall'); box('strip', (min(s * (HW - .035), s * (HW - .02)), y + .06, .165), (max(s * (HW - .035), s * (HW - .02)), y + B - .06, .180), bpy.data.materials.get('blue') or emit('blue', (.10, .36, 1.0), 0), 'hall')
+            if dr: box('door', (min(s * (HW + .02), s * (HW + .06)), y + .55, 0), (max(s * (HW + .02), s * (HW + .06)), y + 1.50, 1.98), door, 'hall', .01); [box('jamb', (min(s * HW, s * (HW + .1)) - .005, a, 0), (max(s * HW, s * (HW + .1)) + .005, b_, 2.04), trim, 'hall', .008) for a, b_ in ((y + .46, y + .55), (y + 1.50, y + 1.59))]; box('w1', (s * (HW + .05) - .05, y + 1.59, .16), (s * (HW + .05) + .05, y + B - .02, H), wall, 'hall', .02); box('w0', (s * (HW + .05) - .05, y + .02, .16), (s * (HW + .05) + .05, y + .46, H), wall, 'hall', .02); box('pad', (min(s * (HW - .02), s * HW), y + 1.68, 1.12), (max(s * (HW - .02), s * HW), y + 1.78, 1.28), dark, 'hall', .004); letters('no', f'3-{20 + i}', .11, (s * (HW + .015), y + 1.02, 1.62), math.radians(-90 * s), sign, 'hall', depth=.002)
+            else: box('panel', (s * (HW + .05) - .05, y + .02, .16), (s * (HW + .05) + .05, y + B - .02, 1.02), wall, 'hall', .02); box('panel2', (s * (HW + .05) - .05, y + .02, 1.05), (s * (HW + .05) + .05, y + B - .02, H), wall, 'hall', .02); tube('hand', [(s * (HW - .07), y + .1, .98), (s * (HW - .07), y + B - .1, .98)], .016, trim, 'hall', 10); [tube('br', [(s * HW, y + q, .94), (s * (HW - .07), y + q, .98)], .008, trim, 'hall', 6) for q in (.4, 2.2)]
+        box('rib', (-HW, y - .05, H - .07), (HW, y + .05, H), trim, 'hall', .01); [box('ribv', (min(s * HW, s * (HW - .05)), y - .05, 0), (max(s * HW, s * (HW - .05)), y + .05, H), trim, 'hall', .01) for s in (-1, 1)]
+        m = emit(f'lamp{i}', (1.0, .88, .72), 0); box('lampbox', (-.36, y + .55, H - .05), (.36, y + 2.05, H), trim, 'hall', .006); quads(f'lampq{i}', [([(-.31, y + 2.0, H - .052), (.31, y + 2.0, H - .052), (.31, y + .6, H - .052), (-.31, y + .6, H - .052)], (0, 0, 1, 1))], m, 'hall')
+    for k, (x, z, q) in enumerate(((-.86, 2.05, .045), (-.76, 2.08, .03), (.84, 2.03, .055), (.70, 2.09, .022))): tube('pipe', [(x, -4, z), (x, L, z)], q, pipe, 'hall', 14); [lathe_ring for lathe_ring in ()]; boxes('clip', [((x, j * 1.3, z + q * .4), (q * 2.6, .04, q * 2.4), 0) for j in range(-2, int(L / 1.3))], trim, 'hall')
+    box('end', (-HW - .1, L - .02, 0), (HW + .1, L + .1, H), door, 'hall'); boxes('cross', [((0, L - .04, z), (1.7, .03, .06), 0) for z in (.5, 1.0, 1.5)], trim, 'hall'); [letters('sec', 'SECTOR 3', .16, (s * (HW - .002), 7.0, 1.52), math.radians(-90 * s), sign, 'hall', depth=.002) for s in (-1, 1)]; blue = bpy.data.materials['blue']; LV = 9.0
+    if shot == 'S04':
+        n = 64; stage(.05, 80, .015)
+        for i in range(-1, N): on = 5 + max(0, i) * 2.7 + (i % 3) * .7; glow(bpy.data.materials[f'lamp{i}'], [(-2, 0), (on - 1, 0), (on, LV * 1.6), (on + 2, LV * .25), (on + 4, LV)])
+        glow(blue, [(-2, 5), (18, 5), (40, .6)]); fly(n, lambda t, f: dict(pos=(mix(-.18, .05, ease(t)), mix(-1.4, 2.6, t), mix(.62, 1.05, ease(t))), to=(0, L, 1.12), roll=mix(-2, 0, t)), lens=22)
+    else:
+        n = 96; stage(.10, 80, .015)
+        for i in range(-1, N): off = 10 + (N - 1 - i) * 3.1 + (i * 5 % 3) * .5; glow(bpy.data.materials[f'lamp{i}'], [(-2, LV), (off - 1, LV), (off, LV * .1), (off + 1.5, LV * .8), (off + 3, 0)])
+        glow(blue, [(-2, .4), (62, .4), (68, 9), (71, 3), (75, 13), (96, 13)]); fly(n, lambda t, f: dict(pos=tuple(a + b for a, b in zip((0, mix(1.2, 2.9, ease(t)), 1.38), shake(f, .006 + .012 * (f > 58)))), to=(0, L, 1.10), roll=0), lens=24)
+if shot == 'S08':
+    from PIL import Image, ImageDraw, ImageFont, ImageFilter
+    F = lambda s, i=0: ImageFont.truetype('/System/Library/Fonts/HelveticaNeue.ttc', s, index=i); n = 48
+    for v in (93, 94, 95):
+        im = Image.new('RGB', (2000, 900), (5, 4, 5)); d = ImageDraw.Draw(im); c = {93: (255, 176, 84), 94: (255, 120, 60), 95: (255, 52, 38)}[v]; dim = tuple(int(q * .42) for q in c); d.text((90, 70), 'REACTOR CORE', font=F(62, 1), fill=c); d.text((90, 150), 'manual control', font=F(46), fill=dim); d.text((960, 210), str(v), font=F(560, 1), fill=c, anchor='ma'); d.text((1330, 560), 'percent', font=F(96), fill=c)
+        for k in range(60): h = 40 + (k * 37 % 23) + max(0, k - 34) * 5 + (v - 93) * 14; x = 90 + k * 31; d.rectangle([x, 860 - h, x + 18, 860], fill=c if k > 46 - (v - 93) * 6 else dim)
+        d.text((1910, 70), 'SHUTDOWN AT 95', font=F(50, 1), fill=c if v == 95 else dim, anchor='ra'); im.save(f'{W}/site/core{v}.png')
+    blk = soften(vary(bump(pm('blk', (.035, .036, .04), .42, .3), 160, .15, dist=.0006), (.025, .026, .029), (.05, .052, .056), 6, detail=6), .002); stage(.2, 96, .015); box('panel', (-.9, .02, -.5), (.9, .10, .8), blk, 'hall', .01); box('bezel', (-.43, -.005, -.20), (.43, .03, .20), pm('bez', (.02, .02, .022), .25), 'hall', .012)
+    for v, a, b_ in ((93, -2, 15), (94, 15, 31), (95, 31, 60)): o = panel(f'v{v}', (0, -.0065 - .0002 * (v - 93), 0), .80, .36, 0, emit_image(f'core{v}', f'{W}/site/core{v}.png', 1.15), 'hall'); [(setattr(o, 'hide_render', h), o.keyframe_insert('hide_render', frame=f)) for f, h in ((-2, a > -2), (a, False), (b_, b_ < 60))]
+    for i in range(9): cyl('knob', (-.4 + .1 * i, 0), .017, 0, .02, blk, 'hall', 28, .002).matrix_world = Matrix.Translation((-.4 + .1 * i, .02, -.29)) @ Matrix.Rotation(math.radians(90), 4, 'X') @ Matrix.Translation((.4 - .1 * i, 0, 0)); box('led', (-.405 + .1 * i, .012, -.245), (-.395 + .1 * i, .02, -.240), emit(f'l{i}', (1, .10, .04) if i % 3 else (1, .6, .15), 12), 'hall')
+    l = area('beacon', (.9, -1.0, .7), 12, .3, (1, .06, .03), rot=(math.radians(60), 0, math.radians(40))); key(l.data, 'energy', [(f, 26 * max(0, math.sin(f * .32)) ** 3 + 1) for f in range(-2, 62, 2)]); area('fillc', (-1.2, -1.4, .9), 5, .8, (.5, .65, 1), rot=(math.radians(55), 0, math.radians(-40)))
+    fly(n, lambda t, f: dict(pos=tuple(a + b for a, b in zip(mix((-.42, -.78, .11), (-.16, -.62, .05), ease(t)), shake(f, .0035 + .006 * (f > 31)))), to=mix((-.02, 0, .0), (.03, 0, -.01), t), roll=mix(5, 1.5, t), focus=mix(.84, .64, ease(t))), lens=34, dof=2.4)
+roll_film(shot, n, args)

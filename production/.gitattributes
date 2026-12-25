@@ -1,0 +1,5 @@
+*.blend binary
+*.npy binary
+*.m4a binary
+*.tif binary
+*.exr binary

@@ -1,0 +1,12 @@
+# Production packs, local render environments, experiments and caches.
+out/
+site/
+scenes/
+overrides/
+renders/
+*.blend[0-9]*
+/*.blend
+*.partial
+*.log
+*.pyc
+__pycache__/
