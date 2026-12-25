@@ -148,13 +148,40 @@ const scenes={
 };
 let yaw=0,pitch=0,zoom=1,scene='tower',origin,moveToken=0,loadToken=0,focal=500;
 const clamp=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
+// Clip before projection. Some WebKit compositors paint the opposite
+// wall over the scene when a transformed image crosses the camera plane.
+// At the widest field of view the nearest visible point is over 260px
+// deep. A 96px near plane is safely outside every visible part of a wall.
+function trimFace(img,orientation){
+ const side=1025,half=side/2;
+ const m=orientation.multiply(img.faceMatrix);
+ const depth=([x,y])=>512*m.m33-(x-half)*m.m13-(y-half)*m.m23-96;
+ const corners=[[0,0],[side,0],[side,side],[0,side]];
+ const points=[];
+ for(let i=0;i<4;i++){
+  const a=corners[i],b=corners[(i+1)%4],da=depth(a),db=depth(b);
+  if(da>=0)points.push(a);
+  if((da>=0)!==(db>=0)){
+   const t=da/(da-db);
+   points.push([a[0]+t*(b[0]-a[0]),a[1]+t*(b[1]-a[1])]);
+  }
+ }
+ const visible=points.length>=3;
+ if(img.hidden===visible)img.hidden=!visible;
+ img.style.clipPath=visible&&points.some(p=>!corners.includes(p))?
+  'polygon('+points.map(([x,y])=>x.toFixed(2)+'px '+y.toFixed(2)+'px').join(',')+')':'';
+}
 function draw(){
  pitch=clamp(pitch,-85,85);
  focal=Math.max(view.clientWidth*.43,view.clientHeight*.68)*zoom;
  // Project each face in one transform. WebKit can flatten a nested cube
  // whose origin sits on the eye plane, obscuring the scene with its rear wall.
  const camera='translate(-50%,-50%) perspective('+focal+'px) translateZ('+focal+'px) rotateX('+pitch+'deg) rotateY('+yaw+'deg) ';
- for(const face of cube.children)face.style.transform=camera+face.dataset.rotation+' translateZ(-512px)';
+ const orientation=new DOMMatrix().rotate(pitch,0,0).rotate(0,yaw,0);
+ for(const face of cube.children){
+  trimFace(face,orientation);
+  face.style.transform=camera+face.dataset.rotation+' translateZ(-512px)';
+ }
 }
 function aim(num,instant=false){
  const [,bearing,x,z,copy]=scenes[scene][num];
@@ -183,7 +210,7 @@ async function room(name){
  const transforms={pz:'rotateY(0deg)',px:'rotateY(-90deg)',nx:'rotateY(90deg)',nz:'rotateY(180deg)',py:'rotateX(-90deg)',ny:'rotateX(90deg)'};
  const faces=Object.entries(transforms).map(([face,rotation])=>{
   const img=new Image();img.alt='';img.draggable=false;
-  img.dataset.rotation=rotation;
+  img.dataset.rotation=rotation;img.faceMatrix=new DOMMatrix(rotation);
   img.src='media/'+name+'/'+(Math.min(screen.width,screen.height)<700?'half':'hi')+'/'+face+'.webp';
   return img;
  });
@@ -220,7 +247,7 @@ addEventListener('resize',()=>{if(pano.open)draw()});
 // No video request, sound, storage or tracking until a visitor presses Play.
 if(new URLSearchParams(location.search).get('muted')==='1')v.muted=true;
 const quality=$('#quality'),streamed=!!v.dataset.stream;
-let player=null,prevSource='',loading,failed=false;
+let player=null,prevSource='',loading,startup,failed=false;
 const nativeHLS=!!v.canPlayType('application/vnd.apple.mpegurl') && (/Apple/.test(navigator.vendor)||!window.Hls||!Hls.isSupported());
 const hlsJS=()=>window.Hls&&Hls.isSupported();
 const canStream=streamed&&(nativeHLS||hlsJS());
@@ -231,10 +258,16 @@ function play(){
  alertText('');
  clearTimeout(loading);
  loading=setTimeout(()=>{if(cinema.open&&v.readyState<3)alertText('Loading trailer…')},1200);
+ // A manifest request can hang without generating a fatal player error.
+ // Retain the current cue and retry once with the progressive MP4.
+ clearTimeout(startup);
+ if(canStream&&!failed)startup=setTimeout(()=>{
+  if(cinema.open&&!failed&&!v.paused&&v.readyState<3)fallback();
+ },8000);
  const p=v.play();
  if(p)p.catch(e=>{
   if(e.name==='AbortError'||!cinema.open)return;
-  clearTimeout(loading);
+  clearTimeout(loading);clearTimeout(startup);
   if(e.name==='NotAllowedError')alertText('Press play to start the film.');
   else if(streamed&&!failed)fallback();
   else alertText('The film couldn’t load. Close the trailer and try again.');
@@ -295,7 +328,7 @@ $('#full').onclick=fullscreen;
 v.onpointerdown=event=>{hadHiddenControls=event.pointerType==='touch'&&screenArea.classList.contains('clean')};
 v.onclick=()=>{if(hadHiddenControls){restore();hadHiddenControls=false}else press()};
 v.onplaying=()=>{
- clearTimeout(loading);alertText('');displayButton('#toggle','Pause','stop');
+ clearTimeout(loading);clearTimeout(startup);alertText('');displayButton('#toggle','Pause','stop');
  restore();
 };
 v.onwaiting=()=>{if(!v.paused&&cinema.open){clearTimeout(loading);loading=setTimeout(()=>alertText('Loading trailer…'),1450)}};
@@ -303,7 +336,7 @@ v.onpause=()=>{clearTimeout(loading);displayButton('#toggle','Play','go');restor
 v.onended=()=>{$('#playlabel').textContent='Replay trailer';cinema.close()};
 cinema.onclose=()=>{
  if(document.fullscreenElement===screenArea||document.webkitFullscreenElement===screenArea)fullscreen();
- clearTimeout(idle);clearTimeout(loading);started=false;dragging=false;bar.hidden=true;
+ clearTimeout(idle);clearTimeout(loading);clearTimeout(startup);started=false;dragging=false;bar.hidden=true;
  v.pause();if(player){player.destroy();player=null}
  v.removeAttribute('src');v.load();restore();
  // The browser can otherwise anchor to the playback button after a rotation.

@@ -50,10 +50,15 @@ async function run(profile){
       await part('tours',async()=>{
         await p.locator('[data-room=tower]').click();
         await p.waitForFunction(()=>document.querySelectorAll('#panorama[open] #cube img').length===6);
-        await p.waitForTimeout(500);await shot('tower');
+        const checkFacing=async()=>{
+          const front=p.locator('#cube img[src$="/pz.webp"]'),back=p.locator('#cube img[src$="/nz.webp"]');
+          assert(await front.isVisible(),'Front face is missing');
+          assert(await back.isHidden(),'Rear face intersects the opening view');
+        };
+        await p.waitForTimeout(500);await shot('tower');await checkFacing();
         await p.locator('#zoom-in').click();await p.locator('[data-scene=dome]').click();
         await p.waitForFunction(()=>document.querySelectorAll('#cube img[src*="dome/"]').length===6);
-        await p.waitForTimeout(500);await shot('dome');
+        await p.waitForTimeout(500);await shot('dome');await checkFacing();
         await p.locator('#places button').last().click();await p.waitForTimeout(950);await shot('notebook');
         await p.locator('#reset').click();await p.waitForTimeout(950);
         const center=await p.locator('#view').boundingBox();
@@ -74,6 +79,22 @@ async function run(profile){
         await p.keyboard.press('Escape');
       });
     }
+    if(profile==='phone')await part('backup',async()=>{
+      let release;
+      const held=new Promise(resolve=>release=resolve);
+      const pattern='**/stream/master.m3u8';
+      const stall=async route=>{await held;await route.abort().catch(()=>{})};
+      await p.route(pattern,stall);
+      try{
+        await home();await p.locator('#start').click();
+        await p.waitForFunction(()=>{
+          const v=document.querySelector('#feature');
+          return v.currentSrc.endsWith('/stream/mobile.mp4')&&v.currentTime>.6;
+        },null,{timeout:30000});
+        note('backup','MP4 played with streaming playlist held');
+        await p.keyboard.press('Escape');
+      }finally{release();await p.unroute(pattern,stall)}
+    });
     await part('gallery',async()=>{
       await home('social.html#strategy');await p.locator('#strategy').waitFor();
       await p.waitForTimeout(400); await shot('strategy');await check('strategy');
