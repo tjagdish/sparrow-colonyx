@@ -9,7 +9,7 @@ process.chdir(fileURLToPath(new URL('.',import.meta.url)))
 fs.mkdirSync('export',{recursive:true})
 const faces=[]
 for (const [name,font] of [['news','BookNews'],['dm','BookDM']]) faces.push(GlobalFonts.register(Buffer.from(await decompress(fs.readFileSync('../../site/fonts/'+name+'.woff2'))),font))
-const [book,sky,photo,farm,city,night,birds,desert]=await Promise.all(['cover.png','stars','dan','clover','ny','earth','birds','desert'].map(f=>loadImage(f.endsWith('png')?f:'../../site/media/'+f+'.webp')))
+const [book,sky,photo,farm,city,night,birds,desert]=await Promise.all(['cover.png','stars','dan','clover','ny','story-earth.webp','birds','desert'].map(f=>loadImage(f.includes('.')?f:'../../site/media/'+f+'.webp')))
 const ivory='#f8f4e9', ink='#151c20'
 let g,c,h
 function start(height=1350){h=height;c=createCanvas(2160,2*h);g=c.getContext('2d');g.scale(2,2);g.imageSmoothingQuality='high';g.fillStyle=ink;g.fillRect(0,0,1080,h)}

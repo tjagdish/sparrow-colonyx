@@ -27,15 +27,9 @@ const [cover,bird]=await Promise.all(['book.webp','bird.webp'].map(media))
 const shot=film(site)
 async function photo(file){
   if(typeof file==='string')return media(file)
-  const p=join(base,'work','test-'+file+'.png')
-  if(proof&&existsSync(p)) return loadImage(p)
-  const im=await shot(file)
-  if(proof) {
-    const cc=createCanvas(im.width,im.height)
-    cc.getContext('2d').drawImage(im,0,0)
-    writeFileSync(p,cc.toBuffer('image/png'))
-  }
-  return im
+  const supplied=join(base,'media','frame-'+file+'.png')
+  if(!process.env.SPARROW_SITE && existsSync(supplied))return loadImage(supplied)
+  return shot(file)
 }
 const W=1080,H=1350
 const sheet=createCanvas(1420,730),demo=sheet.getContext('2d')

@@ -73,10 +73,9 @@ A [2025 study of 663 people who follow BookTok creators](https://doi.org/10.1007
 
 ## Rebuild privately
 
-Run these commands from the repository root with Python 3, Node.js 20 or later, npm, FFmpeg with libx264 and ffprobe. The first command reconstructs the original film locally. The renderer takes picture only from that master. The two included 48 kHz stereo WAVs are edits of the trailer’s existing effects track. The clips contain no music or speech.
+Run these commands from the repository root with Node.js 20 or later, npm, FFmpeg with libx264 and ffprobe. The default inputs are twelve silent crops and two 48 kHz stereo effects mixes in `media/`. They preserve the original social edits even as the feature changes. The clips contain no music or speech.
 
 ```sh
-python3 restore.py
 cd social-kit/shorts
 npm ci --ignore-scripts
 npm run render
@@ -86,3 +85,5 @@ npm run check
 The renderer writes four files in export/. Temporary pictures go into work/. Set SHORT_OUT to put the exports in a different folder. To inspect a text change quickly, use `node render.mjs proof reuse` after a render. Omit `reuse` after changing the cuts. Individual names are accepted, for example `node render.mjs four-names`. Run `node audit.mjs four-names` for that export.
 
 The cut list in compose.mjs uses the original film at 24 frames per second. The timed captions and end card are in render.mjs. Delivery is 1080 × 1920 at 30 frames per second, H.264 video with stereo AAC. The audit checks all 480 frames per short, timestamps, cover size, loudness, maximum level and file size. Compare the review sheets in work/ with the final phone preview. Check the right-side controls, the caption area and the profile crop before posting.
+
+To recut from the [current film](../../docs/TRAILER.md), restore the MP4 in the repository root first. Then, from this folder, run `SPARROW_MASTER=../../Sparrow-4K.mp4 SHORT_OUT=work/alternate npm run render`. Check the new convoy and rabbit shots and adjust crop positions as needed. Omit the override to use the original crops again.

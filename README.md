@@ -35,6 +35,8 @@ python3 restore.py
 
 This reconstructs `Sparrow-4K.mp4` in the repository root. It reorders the original packets without re-encoding them and verifies the exact file against the original SHA-256. Allow about 500 MB for the MP4.
 
+For a new cut, open the [trailer guide](docs/TRAILER.md) and [edit decision list](docs/Sparrow.edl). They identify 28 sections of the finished film, including the convoy strike, Chelsea’s rabbit and the return to Janet’s name.
+
 ## Put the reader site online
 
 Publish **only the contents of `dist/`**. Keep the repository private. The default build discourages search indexing while the site is under review. The [launch guide](docs/PUBLISH.md) covers staging, search settings, domain changes and rollback. The [source notes](docs/ORIGINS.md) identify the files to edit and their origins.

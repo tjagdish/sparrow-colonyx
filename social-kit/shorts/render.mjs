@@ -1,5 +1,5 @@
 /** Marketing copy only. No manuscript text appears in either cut.
- * Run from a copy of the Sparrow site with a restored 4K master.
+ * Run with the included clips. Set SPARROW_MASTER to recut from a 4K MP4.
  * Caption times are [first source frame, end-exclusive, center Y, maximum size, lines, shadow].
  */
 import {createCanvas,loadImage,GlobalFonts} from '@napi-rs/canvas'

@@ -1,4 +1,4 @@
-/** Cut two 16-second vertical films from the 24 fps Sparrow master.
+/** Assemble two 16-second films from the supplied silent crops or a new 24 fps master.
  * Each entry is [first source frame, length, crop center X, width].
  * All original numbers reference the 3840 by 2160 release. No score is read.
  */
@@ -13,14 +13,20 @@ export const reels={
  'inside-job':[[876,44,1880,900],[920,40,1720,900],[832,44,1860,900],[1536,64,1930,900],[712,48,1920,900],[1600,60,1910,900],[1792,84,1600,900]]
 }
 export const work=path.resolve(process.env.SPARROW_WORK||'work')
-export const master=path.resolve(process.env.SPARROW_MASTER||'../../Sparrow-4K.mp4')
+export const master=process.env.SPARROW_MASTER ? path.resolve(process.env.SPARROW_MASTER) : null
 export const ff=(...args)=>execFileSync('ffmpeg',['-v','error','-nostdin','-y',...args],{stdio:'inherit'})
 fs.mkdirSync(work,{recursive:true});fs.mkdirSync('media',{recursive:true})
 export function compose(id){
  const cuts=reels[id]
- assert(fs.existsSync(master),'Run python3 restore.py in the repository root, or set SPARROW_MASTER to your original file.')
+ if(master)assert(fs.existsSync(master),'Check the path in SPARROW_MASTER.')
  assert(cuts.reduce((s,c)=>s+c[1],0)===384)
  for(const [i,[head,n,x,w]] of cuts.entries()){
+  if(!master){
+   const clip=path.join('media','crop-'+[head,n,x,w].join('-')+'.mp4')
+   assert(fs.existsSync(clip),'Missing '+clip+'. Set SPARROW_MASTER to recut from a 4K MP4.')
+   fs.copyFileSync(clip,path.join(work,id+'-'+i+'.mp4'))
+   continue
+  }
   const h=w===900?1920:520
   const filter='crop='+w+':1600:'+(x-w/2)+':280,scale=1080:'+h+':flags=lanczos+accurate_rnd,pad=1080:1920:0:'+(h===1920?0:734)+':black,setsar=1'
   ff('-ss',String(head/24),'-threads','2','-i',master,'-map','0:v','-an','-filter_threads','1','-vf',filter,'-frames:v',String(n),'-c:v','libx264','-threads','3','-crf','10','-preset','veryfast','-bf','0','-g','36','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-video_track_timescale','24000',path.join(work,id+'-'+i+'.mp4'))
