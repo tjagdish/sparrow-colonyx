@@ -36,7 +36,7 @@ Edit the five entries in the **frames** array in carousel.mjs. Each holds a zero
 | Photo | Frame | Crop left | Subject |
 | --- | ---: | ---: | --- |
 | 01 | 379 | 808 | Manhattan |
-| 02 | 394 | 1450 | New Mexico |
+| 02 | 387 | 1450 | New Mexico |
 | 03 | 915 | 1450 | Convoy |
 | 04 | 1364 | 1292 | Liftoff |
 | 05 | 1745 | 1030 | Night sky with title from frame 2100 |

@@ -15,7 +15,7 @@ const widescreen = [1484,1591,1650,1884].map((frame,i)=>[frame,0,'Sparrow-Orbit-
 const frames = wide ? widescreen : [
   // Frame index (zero based), left edge of the 1280 × 1600 crop, output name
   [379, 808, 'Sparrow-01-Manhattan.jpg'],
-  [394, 1450, 'Sparrow-02-New-Mexico.jpg'],
+  [387, 1450, 'Sparrow-02-New-Mexico.jpg'],
   [915, 1450, 'Sparrow-03-Convoy.jpg'],
   [1364, 1292, 'Sparrow-04-Liftoff.jpg'],
   [1745, 1030, 'Sparrow-05-Night-Sky.jpg']

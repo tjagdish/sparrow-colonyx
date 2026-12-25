@@ -11,7 +11,7 @@
 
 Start with the [market review and retail priorities](plan/market.md). The gift preview contains four views at social.html, social.html#strategy, social.html#calendar and social.html#measure. The campaign holds twelve posts, two additional Stories and nine writing drafts. The calendar and tracking sheet download as CSV. The comparison form runs entirely in the browser. Keep actual figures and reader details out of version control.
 
-The [family and convoy films](shorts/README.md), [two illustrated slide sets](slides/README.md) and [six still designs](cards/README.md) have separate reproducible recipes. Their finished media is in gift/. Run the new films against the restored v9 master. The original reels use their own existing material. Retain the original files if the exact compressed bytes matter.
+The [family and convoy films](shorts/README.md), [two illustrated slide sets](slides/README.md) and [six still designs](cards/README.md) have separate reproducible recipes. Their finished media is in gift/. The two 16-second films use the v9 edit. This checkout restores v10, which has new lettering over the train. Keep the supplied finished shorts for posting. To reproduce their original shots, restore the master separately from commit `6232d169` and point `SPARROW_MASTER` at that file when running the shorts recipe. The original reels use their own existing material.
 
 Edit plan/posts.mjs for captions, plan/letters.mjs for the additional drafts and plan/strategy.html for the guide. From the repository root run `node social-kit/plan/build.mjs ../../review/campaign`. Output paths are relative to social-kit/plan. Review the three generated files before copying them to gift/. Rebuild the preview. Update the handoff's post index if you change copy.
 
