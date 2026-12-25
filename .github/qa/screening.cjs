@@ -37,7 +37,14 @@ async function run(profile){
       await home(); await p.locator('#start').waitFor();
       await p.waitForTimeout(1400);await shot('home');await check('home');
       const r=await p.locator('#start').boundingBox();assert(r.y+r.height<=options.viewport.height,'Play is below fold');
-      await p.locator('#book').scrollIntoViewIfNeeded();await p.waitForTimeout(450);await shot('book');
+      assert.equal(await p.locator('meta[property="og:image"]').getAttribute('content'),base+'media/dawn.jpg');
+      if(mobile)await p.locator('#menu').click();
+      await p.locator('#links [href="#book"]').click();
+      await p.waitForFunction(()=>Math.abs(document.querySelector('#book').getBoundingClientRect().top-document.querySelector('#mast').offsetHeight)<3);
+      await shot('book');
+      await p.locator('#mast [data-get]').click();
+      await p.locator('#retail[open]').waitFor();await p.waitForTimeout(400);await shot('stores');
+      await p.locator('#retail [data-close]').first().click();
     });
     if(profile!=='small'){
       await part('tours',async()=>{
@@ -46,7 +53,13 @@ async function run(profile){
         await p.waitForTimeout(500);await shot('tower');
         await p.locator('#zoom-in').click();await p.locator('[data-scene=dome]').click();
         await p.waitForFunction(()=>document.querySelectorAll('#cube img[src*="dome/"]').length===6);
-        await p.waitForTimeout(500);await shot('dome');note('tours','both loaded');
+        await p.waitForTimeout(500);await shot('dome');
+        await p.locator('#places button').last().click();await p.waitForTimeout(950);await shot('notebook');
+        await p.locator('#reset').click();await p.waitForTimeout(950);
+        const center=await p.locator('#view').boundingBox();
+        await p.mouse.move(center.width*.8,center.height/2);await p.mouse.down();
+        await p.mouse.move(center.width*.12,center.height/2,{steps:8});await p.mouse.up();
+        await p.waitForTimeout(200);await shot('pan');note('tours','both loaded, zoomed, selected and panned');
         await p.locator('#panorama [data-close]').click();
       });
       await part('film',async()=>{

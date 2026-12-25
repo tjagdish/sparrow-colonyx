@@ -34,6 +34,7 @@ jobs:
       - name: Verify the film and prepare only the selected website
         env:
           EDITION: ${{ inputs.edition }}
+          REPOSITORY: ${{ github.repository }}
         run: |
           set -eu
           python3 -B verify.py --edited
@@ -46,7 +47,16 @@ jobs:
           from pathlib import Path
           import os
           root = Path('public-pages')
-          assert (root/'index.html').is_file()
+          home = root/'index.html'
+          owner, project = os.environ['REPOSITORY'].split('/')
+          base = f'https://{owner.lower()}.github.io/{project}/'
+          # Messaging apps need an absolute HTTPS image on a project site.
+          page = home.read_text(encoding='utf-8')
+          assert (root/'media/dawn.jpg').is_file() and 'content="media/desert.webp"' in page
+          page = page.replace('content="media/desert.webp"', f'content="{base}media/dawn.jpg"')
+          page = page.replace('The three domes of Sparrow at sunset in New Mexico', 'Sunrise over Earth seen from space')
+          page = page.replace('<meta property="og:type"', f'<meta property="og:url" content="{base}">\n<meta property="og:type"')
+          home.write_text(page, encoding='utf-8')
           assert (root/'social.html').is_file() == (os.environ['EDITION'] == 'handoff')
           for page in root.rglob('*.html'):
               assert 'noindex' in page.read_text(encoding='utf-8'), page

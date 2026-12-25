@@ -151,8 +151,10 @@ const clamp=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
 function draw(){
  pitch=clamp(pitch,-85,85);
  focal=Math.max(view.clientWidth*.43,view.clientHeight*.68)*zoom;
- view.style.perspective=focal+'px';
- cube.style.transform='translateZ('+focal+'px) rotateX('+pitch+'deg) rotateY('+yaw+'deg)';
+ // Project each face in one transform. WebKit can flatten a nested cube
+ // whose origin sits on the eye plane, obscuring the scene with its rear wall.
+ const camera='translate(-50%,-50%) perspective('+focal+'px) translateZ('+focal+'px) rotateX('+pitch+'deg) rotateY('+yaw+'deg) ';
+ for(const face of cube.children)face.style.transform=camera+face.dataset.rotation+' translateZ(-512px)';
 }
 function aim(num,instant=false){
  const [,bearing,x,z,copy]=scenes[scene][num];
@@ -181,7 +183,7 @@ async function room(name){
  const transforms={pz:'rotateY(0deg)',px:'rotateY(-90deg)',nx:'rotateY(90deg)',nz:'rotateY(180deg)',py:'rotateX(-90deg)',ny:'rotateX(90deg)'};
  const faces=Object.entries(transforms).map(([face,rotation])=>{
   const img=new Image();img.alt='';img.draggable=false;
-  img.style.transform='translate(-50%,-50%) '+rotation+' translateZ(-512px)';
+  img.dataset.rotation=rotation;
   img.src='media/'+name+'/'+(Math.min(screen.width,screen.height)<700?'half':'hi')+'/'+face+'.webp';
   return img;
  });

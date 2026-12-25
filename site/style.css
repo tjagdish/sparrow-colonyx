@@ -176,8 +176,8 @@ dialog[open]{animation:appear .22s ease-out}
 #quality{appearance:none;cursor:pointer;background:#0c0c0fbb;border:1px solid #ffffff57;border-radius:6px;min-height:35px;padding:5px 10px;color:white;font:500 .875rem DM,Arial,sans-serif;text-align:center;text-align-last:center}
 #view{position:absolute;inset:0;overflow:hidden;cursor:grab;touch-action:none;outline:0;background:#101216}
 #view:active{cursor:grabbing}
-#cube{position:absolute;top:50%;left:50%;width:0;height:0;transform-style:preserve-3d}
-#cube img{position:absolute;width:1025px;height:1025px;max-width:none;pointer-events:none;user-select:none;backface-visibility:hidden}
+#cube{position:absolute;top:50%;left:50%;width:0;height:0}
+#cube img{position:absolute;top:0;left:0;width:1025px;height:1025px;max-width:none;pointer-events:none;user-select:none;backface-visibility:hidden}
 .vtop,.vbottom{position:absolute;left:0;right:0;padding:22px 4vw;justify-content:space-between;pointer-events:none}
 .vtop{top:0;justify-content:center;background:linear-gradient(#000a,transparent);padding-top:max(16px,env(safe-area-inset-top));padding-bottom:60px}
 .vbottom{bottom:0;background:linear-gradient(transparent,#000b 60%,#000d);align-items:end;padding-top:6rem;padding-bottom:max(3.9vh,env(safe-area-inset-bottom),20px)}
