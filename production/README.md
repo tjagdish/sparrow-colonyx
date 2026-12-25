@@ -12,15 +12,15 @@ Open [Sparrow.blend](Sparrow.blend) in Blender 5.3 to edit the 96-second trailer
 
 ## Get the raw materials
 
-Run all commands below from `production/`. A regular checkout includes the timeline, all 25 finished clips, the original three environment projects with their textures, the rabbit scene, the sound mix and stems, and the production code. These work privately. No production files are included in a website build.
+Run all commands below from `production/`. A regular checkout includes the timeline, all 25 finished clips, the original three environment projects with their textures, the rabbit scene, the sound mix and stems, and the production code. The timeline works offline after checkout. No production files are included in a website build.
 
-For scene rendering, install GitHub CLI and sign in with an account that can read this private repository. Then run the following command. The installer downloads only missing packs, checks every file against [the manifest](packs.json) and leaves local changes intact.
+For scene rendering, install GitHub CLI and sign in with an account that can read this repository. Then run the following command. The installer downloads only missing packs, checks every file against [the manifest](packs.json) and leaves local changes intact.
 
 ```sh
 python3 assets.py
 ```
 
-The [private production release](https://github.com/tjagdish/sparrow-colonyx/releases/tag/sparrow-v13-production) contains five ZIPs totaling 2.77 GB. It adds about 4.74 GB after extraction. If you downloaded the ZIPs in a browser, use `python3 assets.py --local /path/to/downloads`. For a fully unpacked offline copy, use `python3 assets.py --check`. No Git LFS setup is required.
+The [production release](https://github.com/tjagdish/sparrow-colonyx/releases/tag/sparrow-v13-production) contains five ZIPs totaling 2.77 GB. It adds about 4.74 GB after extraction. If you downloaded the ZIPs in a browser, use `python3 assets.py --local /path/to/downloads`. For a fully unpacked offline copy, use `python3 assets.py --check`. No Git LFS setup is required.
 
 | Pack | Contents |
 | --- | --- |

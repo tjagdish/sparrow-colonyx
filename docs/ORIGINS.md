@@ -8,7 +8,7 @@
 | Reading guide, press sheet and print action | `site/guide.html`, `site/press.html`, `site/sections.js` |
 | Press downloads | `site/press/`. Update the ZIP contents together with the two individual photographs and fact sheet. |
 | Hero, book covers, film frames and cube faces | `site/media/`. Keep the six matching faces at both resolutions for each location. |
-| Private gallery examples | `gift/`. This folder overrides reader files of the same name only when --gift is used. Mirror later edits to shared pages in both copies. |
+| Handoff gallery examples | `gift/`. This folder overrides reader files of the same name only when --gift is used. Mirror later edits to shared pages in both copies. |
 | Film delivery | `site/stream/`. Each rendition has its own initialization file and numbered segments. The mobile MP4 covers browsers without adaptive playback. |
 
 Save edits to the source files. Build folders are disposable. The original `SHA256SUMS` and `master/trees.json` describe the handoff snapshot. Keep the original commit available for comparison. After editing, use `python3 verify.py --edited` and rebuild both views. For a replacement film, archive the original first and regenerate all streams, the fallback, timing checks and restoration metadata together.

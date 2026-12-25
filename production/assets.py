@@ -1,4 +1,4 @@
-"""Fetch the private render materials beside the production code, or verify a local copy."""
+"""Fetch the render materials beside the production code, or verify a local copy."""
 import argparse,hashlib,json,shutil,subprocess as sp,tempfile,zipfile
 from pathlib import Path
 

@@ -1,10 +1,24 @@
 # Moving Sparrow to the author's website
 
-The source repository and the website serve different audiences. Keep the repository private. Configure any build integration with `dist` as the only publish directory. Disable automatic deployments until the author approves a release. Never serve the project root.
+## Temporary GitHub Pages handoff
+
+[The handoff website](https://tjagdish.github.io/sparrow-colonyx/) includes the gallery and [strategy](https://tjagdish.github.io/sparrow-colonyx/social.html#strategy). Its HTML requests search exclusion. The site, source, repository history and [release downloads](https://github.com/tjagdish/sparrow-colonyx/releases/tag/sparrow-v13-production) are public during the handoff. Anyone may save a copy.
+
+To update the preview after an approved change, push the tested edits to `main`, open [Publish Sparrow](https://github.com/tjagdish/sparrow-colonyx/actions/workflows/pages.yml), select **Run workflow**, choose **main**, then choose **handoff** for the full preview or **reader** to omit the gallery. A normal push does not publish the website. Both options retain search exclusion. The workflow deploys only the selected build. Reopen the deployed URL and check playback and page links after it succeeds.
+
+### Finish the handoff
+
+1. Save a clone including the tags and the five production ZIPs. A standard clone does not include release downloads. Run `python3 verify.py` in a clean checkout and `python3 assets.py --check` under `production/` after installing the packs.
+2. Give the author access to the destination repository. Check that the author can edit, run the build and restore the film before removing the temporary link. If ownership changes, update repository references in the documentation and `production/assets.py`. Check the new Pages URL and send it to the author through an approved channel.
+3. When the owner is ready, unpublish the site under **Settings → Pages**. Disable the publishing workflow to prevent a new deployment. Make the repository private under **Settings → General → Danger Zone** if it is staying with its current owner. Verify both URLs in a signed-out session. Making the repository private preserves the original work. It cannot recall downloaded files or public forks.
+
+## Prepare the permanent reader site
+
+For a long-term reader launch, keep the source files separate from the public reader site. Configure any build integration with `dist` as the only publish directory. Disable automatic deployments until the author approves a release. Never serve the project root.
 
 ## Prepare a preview
 
-1. Use an authorized checkout of the private repository. A private invitation or an owner-provided source archive works. Never place access tokens in a prompt or source file.
+1. Use a current checkout or the source archive from the owner. Never place access tokens in a prompt or source file.
 2. Run `python3 verify.py` once before editing. It compares original files, checks the site and recovers the full trailer in memory. Use `python3 verify.py --edited` to run functional checks after intentional edits.
 3. Run `python3 build.py`. This writes a fresh reader edition to `dist/` without the gallery. The local build performs no network operations.
 4. Run `python3 preview.py` for a local review. To test a subdirectory, run `python3 preview.py --mount /books/sparrow/` and open http://127.0.0.1:8000/books/sparrow/. The player needs HTTP for adaptive streaming.

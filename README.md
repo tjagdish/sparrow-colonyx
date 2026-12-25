@@ -2,11 +2,15 @@
 
 This is the complete reader website for the first ColonyX novel. It includes the trailer, the two 360° scenes, the reading guide and press downloads. The separate gift preview adds a [marketing plan](social-kit/plan/market.md), four short films, four albums, four individual posts and two Stories. All of the media travels with the repository.
 
+[Open Sparrow on GitHub Pages](https://tjagdish.github.io/sparrow-colonyx/) · [Social strategy](https://tjagdish.github.io/sparrow-colonyx/social.html#strategy) · [Handoff and removal instructions](docs/PUBLISH.md)
+
+This repository is temporarily public for the author handoff. Anyone can read the files, including the film production sources and social examples. Keep credentials, reader details and real sales data outside this project.
+
 **For Dan.** Give [this prompt](AGENT-PROMPT.md) to an agent with access to the repository. Ask to see the reader edition on a phone and computer before changing the existing site.
 
 ## Edit or render the trailer
 
-Open [Sparrow.blend](production/Sparrow.blend) in Blender 5.3 for the full edit with three audio tracks. The [production guide](production/README.md) explains how to edit a 3D scene, rebuild the convoy blast and render the full film from source. Large scene files and simulation inputs are in the [private production release](https://github.com/tjagdish/sparrow-colonyx/releases/tag/sparrow-v13-production). Leave these files out of the published site.
+Open [Sparrow.blend](production/Sparrow.blend) in Blender 5.3 for the full edit with three audio tracks. The [production guide](production/README.md) explains how to edit a 3D scene, rebuild the convoy blast and render the full film from source. Large scene files and simulation inputs are in the [production release](https://github.com/tjagdish/sparrow-colonyx/releases/tag/sparrow-v13-production). Leave these files out of the published site.
 
 ## Preview the website on your computer
 
@@ -43,7 +47,7 @@ For a new cut, open the [trailer guide](docs/TRAILER.md) and [edit decision list
 
 ## Put the reader site online
 
-Publish **only the contents of `dist/`**. Keep the repository private. The default build discourages search indexing while the site is under review. The [launch guide](docs/PUBLISH.md) covers staging, search settings, domain changes and rollback. The [source notes](docs/ORIGINS.md) identify the files to edit and their origins.
+Publish **only the contents of `dist/`**. For a long-term reader launch, keep the production sources private. The default build discourages search indexing while the site is under review. The [launch guide](docs/PUBLISH.md) covers staging, search settings, domain changes and rollback. The [source notes](docs/ORIGINS.md) identify the files to edit and their origins.
 
 | Folder | What it holds |
 | --- | --- |
